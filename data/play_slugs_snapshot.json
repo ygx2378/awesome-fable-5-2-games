@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "slugs": [
     "apex-lap",
     "apex-lap-blender",
@@ -25,6 +25,7 @@
     "daedalus",
     "duel-knights",
     "dusk-depths",
+    "dusk-rotor",
     "dusk-runner",
     "duskline-vxn7rh",
     "dustfall",
@@ -117,6 +118,7 @@
     "tidemark",
     "transport-ship-3d",
     "tuktuk",
+    "turbo-critters",
     "turbo-pals-grand-prix",
     "undertow-y8xvs5",
     "unwritten",
@@ -125,6 +127,7 @@
     "what-the-water-keeps",
     "wukong-tiger-vanguard",
     "wusuo-shanmen",
-    "xiyang-youhang-astra"
+    "xiyang-youhang-astra",
+    "zoomie-dash-grand-prix"
   ]
 }

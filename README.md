@@ -1,18 +1,18 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 游戏合集
 
-**192 款游戏与交互作品 · 119 个游戏仓库 · 4 份社区合集 · 130 款附浏览器试玩链接 · 附录另有 25 款补充作品**
+**199 款游戏与交互作品 · 126 个游戏仓库 · 4 份社区合集 · 135 款附浏览器试玩链接 · 附录另有 25 款补充作品**
 
 Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Carbon、Gemini 4 Neon 与 GLM-5.4 带来的游戏作品，已经从小型 demo 延伸到开放世界、3D 竞速、第一人称恐怖与多人格斗。
 
 这个仓库把它们整理成一份可检索的清单：**每款都有源码地址、玩法说明、模型归属和真实技术栈；有在线试玩的附链接，没有试玩页的写清本地运行方式**。多模型协作和同一仓库里的不同模型版本分开标注，方便比较不同模型做出的作品。
 
-按作者披露的模型归属分：**112 款由 Claude Fable 5.2 独立完成，41 款由 GPT-6.2 Astra 独立完成，4 款是 Claude Opus 5.5 的同款对照版本，Gemini 4 Carbon 独立作品 2 款、Gemini 4 Neon 独立作品 14 款、GLM-5.4 独立作品 2 款，另有 17 款多模型协作**。同一仓库、同一提示词下的不同模型版本分别列出；版本未注明的 GPT-6 Astra 不计入 GPT-6.2 Astra。
+按作者披露的模型归属分：**116 款由 Claude Fable 5.2 独立完成，42 款由 GPT-6.2 Astra 独立完成，4 款是 Claude Opus 5.5 的同款对照版本，Gemini 4 Carbon 独立作品 2 款、Gemini 4 Neon 独立作品 16 款、GLM-5.4 独立作品 2 款，另有 17 款多模型协作**。同一仓库、同一提示词下的不同模型版本分别列出；版本未注明的 GPT-6 Astra 不计入 GPT-6.2 Astra。
 
 同款对照现在有了一条完整的对照链：Model Arena 的屋顶跑酷有 Fable 5.2、Astra、Opus 5.5、Sol 四个实现，Mall Action 有 Fable、Astra、Opus 三个分支，Lantern Drift 是 Fable 与 Astra 各跑一轮。编号相邻，可以直接比较各家模型在同一任务上的完成度和耗时。
 
 | 文档 | 内容 |
 | --- | --- |
-| [TECH_STACK.md](TECH_STACK.md) | 119 个仓库的技术栈、模型归属、构建方式、交付体积、生成成本横向对比 |
+| [TECH_STACK.md](TECH_STACK.md) | 126 个仓库的技术栈、模型归属、构建方式、交付体积、生成成本横向对比 |
 | [PROMPTS.md](PROMPTS.md) | 可复现的原始提示词：一句话 FPS、21 句 RTS、三句需求做出三个游戏 |
 | [GAME_DEV_SKILLS.md](GAME_DEV_SKILLS.md) | 12 个游戏制作 Skill：对应作品、试玩入口与公开情况 |
 | [data/games.csv](data/games.csv) | 含模型归属的结构化数据，方便二次加工或做站 |
@@ -25,6 +25,7 @@ Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Carbon、Gemini 4 Neon 与 GLM-5.4 �
 > **2026-11-24** 新增 3 款、3 个新仓库：GPT-6.2 Astra 新作《Solar Drift》1 款；Gemini 4 Neon 新作《Token 花园》《PrimeWordle》2 款。Solar Drift 的浏览器试玩页返回 HTTP 200，仅核验可访问性；《Token 花园》需 Godot 4.7.2 本地启动，《PrimeWordle》可运行 `python run_web.py` 启动本地网页。Fable 5.2 与 Gemini 4 Carbon 本轮未发现符合收录条件的新仓库。另发现两组共 12 款 Astra 小游戏展示页带 `noindex,nofollow`，本轮未纳入公开目录；Neon 的 Heartwood Hollow 仓库说明尚无实际玩法，也未收录。
 > **2026-11-25** 新增 39 款、15 个新仓库：Claude Fable 5.2 独立作品 18 款、GPT-6.2 Astra 18 款、Gemini 4 Neon/Fable/Opus 协作 1 款、GLM-5.4 2 款；Gemini 4 Carbon 本轮无新增。Fable Flight 仓库今日有更新，但作品已在清单中，没有重复添加。18 个试玩页均返回 HTTP 200，仅核验可访问性，未逐款完整游玩；其余作品按作者文档提供本地浏览器、CLI、Unity 或桌面运行方式。另见 Astra 展示集声明 `noindex,nofollow`，未纳入。Atlantis 与 Last Light Arcade 四款为前次 48 小时重叠窗口内发现的补录。
 > **2026-11-27** 新增 3 款、3 个新仓库：Claude Fable 5.2《Red Clay Chase》1 款，Gemini 4 Neon《Apex Lap — Solaris Circuit》《石根 STONEROOT》2 款；GPT-6.2 Astra、Gemini 4 Carbon 与 GLM-5.4 无新增符合收录条件的作品。Red Clay Chase 与 Apex Lap 的作者试玩页均返回 HTTP 200；StoneRoot 按作者说明运行 `npm install && npm run dev`。本轮仅核验页面可访问性，未完整游玩。
+> **2026-11-29** 新增 7 款、7 个新仓库：Claude Fable 5.2 4 款（Firefly Jar、Cogspire、Flight of the Fenghuang、Rolling Rob 3D），GPT-6.2 Astra 1 款（DrawItBlind），Gemini 4 Neon 2 款（Minecraft by Neon、AI-GD 1.0）；Gemini 4 Carbon 与 GLM-5.4 无符合条件的新增。5 个试玩页返回 HTTP 200，仅核验可访问性，未逐款完整游玩；DrawItBlind 可直接打开单文件 HTML，AI-GD 1.0 按 Vite 项目本地启动。AI-GD 的 GitHub Pages 地址虽返回 HTTP 200，但页面直接引用未构建的 TSX 源文件，因此不作为试玩链接收录。Rolling Rob 3D 的作者说明原游戏逻辑保持原样，Fable 5.2 制作的是 3D 展示层与声音。
 > **2026-11-16 试玩链接迁移**：站内托管试玩由 fable52.games 统一换成 **aiarcade.games**（同站新域名，页面 slug 不变），覆盖站上全部 **42 款**，逐一实测返回 HTTP 200；Riftline 此前标注「无在线版本」，已在站上找到试玩页并补上；《潮汐战线》《The County》《MAKINAMON》改为站点试玩优先、作者站备份。
 > **2026-11-16 夜间补链**：aiarcade.games 试玩页由 42 个增至 **61 个**，清单里此前只有作者站或本地运行的 **18 款**作品找到站内页面（含 ONE PROMPT WORLDS 全 8 作、Last Return、Duel Knights、SHUTTERPINE、Mini RPG、Escape the Fable 等），已统一改为站点试玩优先、作者站备份；附录新增 1 款站点独占作品《太阳系三维沙盘》。61 个页面逐一实测返回 HTTP 200。
 > 作品包含开发中游戏、交互体验与多人原型；没有浏览器试玩链接的 61 款，需按条目说明本地运行、构建或下载作者发布包。
@@ -47,10 +48,10 @@ Claude Fable 5.2、GPT-6.2 Astra、Gemini 4 Carbon、Gemini 4 Neon 与 GLM-5.4 �
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（40 款）](#五claude-fable-52-新作40-款)
-- [六、GPT-6.2 Astra 作品（41 款）](#六gpt62-astra-作品41-款)
+- [五、Claude Fable 5.2 新作（44 款）](#五claude-fable-52-新作44-款)
+- [六、GPT-6.2 Astra 作品（42 款）](#六gpt62-astra-作品42-款)
 - [七、Gemini 4 Carbon 作品（3 款）](#七gemini-4-carbon-作品3-款)
-- [八、Gemini 4 Neon 作品（15 款）](#八gemini-4-neon-作品15-款)
+- [八、Gemini 4 Neon 作品（17 款）](#八gemini-4-neon-作品17-款)
 - [九、GLM-5.4 作品（2 款）](#九glm-54-作品2-款)
 - [十、值得收藏的社区合集](#十值得收藏的社区合集)
 - [十一、技术栈速查表](#十一技术栈速查表)
@@ -396,9 +397,9 @@ Claude Fable 5.2 创作的 Цугцванг 对战 Gemini 4 Carbon 创作的 К�
 
 ---
 
-## 五、Claude Fable 5.2 新作（40 款）
+## 五、Claude Fable 5.2 新作（44 款）
 
-本节收录 40 款涉及 Claude Fable 5.2 的作品；多模型协作按作者公开说明标注。《Papertrails》是自由漫游体验，没有关卡目标。
+本节收录 44 款涉及 Claude Fable 5.2 的作品；多模型协作按作者公开说明标注。《Papertrails》是自由漫游体验，没有关卡目标。
 
 **87 · Port Fable (Low)** — 低多边形岛屿开放世界，含车辆、船只、飞机、武器与通缉系统 · Claude Fable 5.2（Low） · [Windows 下载](https://github.com/Cryptopiy/Claude-Fable-5.2-Effort-Test-Open-World/releases/download/v1.0/PortFable-Low-Windows-x64.zip) · [源码](https://github.com/Cryptopiy/Claude-Fable-5.2-Effort-Test-Open-World/tree/main/games/1-low-port-fable) ⭐ 0（2026-11-19）
 `Godot 4.7.2` · Windows x64 可执行文件与 Godot 源码
@@ -521,6 +522,18 @@ Claude Fable 5.2 创作的 Цугцванг 对战 Gemini 4 Carbon 创作的 К�
 **190 · Red Clay Chase** — GTA 风格警察追逐驾驶游戏：提升通缉等级，达到五星后撑过倒计时即可甩脱警察 · Claude Fable 5.2 · [浏览器试玩](https://noclipepe.com/chase/) · [源码与模型说明](https://github.com/noclipepe/red-clay-chase) ⭐ 1（2026-11-27）
 `Three.js + Web Audio` · 无构建 · 多文件静态站点；作者 README 提供 `python -m http.server` 本地运行方式
 
+**193 · Firefly Jar** — 在夏夜草地里捉到二十只萤火虫，并在天黑前放走 · Claude Fable 5.2 · [浏览器试玩](https://starknightt.github.io/firefly-jar/) · [源码与模型说明](https://github.com/StarKnightt/firefly-jar#readme) ⭐ 6（2026-11-29）
+`Three.js 0.187 + WebGPU TSL（回退 WebGL 2）` · Vite 构建 · 浏览器静态站点
+
+**195 · Cogspire** — 攀登钟楼、逐层击败五名钟表守卫的 Boss Rush · Claude Fable 5.2 · [浏览器试玩](https://games.gradedprompts.com/cogspire/) · [源码与模型说明](https://github.com/gradedprompts/cogspire#readme) ⭐ 0（2026-11-29）
+`HTML + Three.js（CDN）` · 无构建 · 单文件 HTML
+
+**198 · Flight of the Fenghuang** — 驾驶凤凰穿越浮岛与风暴海，点亮灯塔并飞越天门 · Claude Fable 5.2 · [浏览器试玩](https://yc-e.github.io/flight-of-the-fenghuang/) · [源码与模型说明](https://github.com/yc-e/flight-of-the-fenghuang/blob/main/index.html) ⭐ 0（2026-11-29）
+`Three.js r128 + WebGL` · 无构建 · 单文件 HTML
+
+**199 · Rolling Rob 3D** — 用 3D 场景呈现滚落山坡、通过十个关卡的滚球游戏；仓库提供 medium 与 high 两版 · Claude Fable 5.2 · [浏览器试玩](https://advies-ruit.github.io/rolling-rob-fable/) · [源码与制作说明](https://github.com/advies-ruit/rolling-rob-fable#readme) ⭐ 0（2026-11-29）
+`Three.js + WebGL + Web Audio` · 无构建 · medium 单文件 HTML、high ES modules 与素材目录
+
 ### 附：同款对照中的 Claude Opus 5.5 版本（4 款）
 
 以下作品与本清单已收录的 Claude Fable 5.2 / GPT-6.2 Astra 版本使用同一提示词，单独记录以便对照。
@@ -539,7 +552,7 @@ Claude Fable 5.2 创作的 Цугцванг 对战 Gemini 4 Carbon 创作的 К�
 
 ---
 
-## 六、GPT-6.2 Astra 作品（41 款）
+## 六、GPT-6.2 Astra 作品（42 款）
 
 **102 · 夕阳邮航（GPT-6.2 Astra 版）** — 2D 邮航游戏 · [源码](https://github.com/jambocoder159/ai-game-duel) ⭐ 0（2026-11-18）
 与同仓库的《柑仔的晚霞航空信》（Claude Fable 5.2 版）使用同一组素材，是独立的 Astra 模型版本。`Canvas 2D` · 无构建 · [试玩 GPT-6.2 Astra 版](https://jambocoder159.github.io/ai-game-duel/#astra)
@@ -667,6 +680,9 @@ Claude Fable 5.2 创作的 Цугцванг 对战 Gemini 4 Carbon 创作的 К�
 **186 · Weirlight** — 在泄洪道布置防御塔并控制水流，守住 20 波敌人 · GPT-6.2 Astra · [源码与说明](https://github.com/Itckt/token-burn-games/tree/main/games/111) ⭐ 0（2026-11-25）
 `终端字符界面 · Python · Python CLI · 本地指令见子目录 README`
 
+**197 · DrawItBlind** — 限时依据每日提示画图，揭晓隐藏笔迹并查看评分 · GPT-6.2 Astra（仓库 About 明确标注） · [源码与本地运行方式](https://github.com/tadjievayrton-commits/DrawItBlind) ⭐ 0（2026-11-29）
+`HTML + Canvas 2D` · 无构建 · 单文件 `index.html`，可直接在浏览器打开
+
 ## 七、Gemini 4 Carbon 作品（3 款）
 
 作者明确披露 Gemini 4 Carbon 的独立作品与协作作品分别列出；《After the Tide》中的 GPT-6 Astra 未注明 6.2，不归入 Astra 作品统计。
@@ -680,7 +696,7 @@ Claude Fable 5.2 创作的 Цугцванг 对战 Gemini 4 Carbon 创作的 К�
 **139 · 林间血战 · 剑盾怒气** — 3D 森林战斗 demo：近战积攒怒气，使用三种技能击败半兽人和首领 · Gemini 4 Carbon（High） · [浏览器试玩](https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/) · [源码与模型说明](https://github.com/chan-yuu/forest-warrior-3d-gemini-4-carbon-high) ⭐ 0（2026-11-23）
 `HTML5 + Three.js（CDN）` · 无构建 · 单文件 HTML
 
-## 八、Gemini 4 Neon 作品（15 款）
+## 八、Gemini 4 Neon 作品（17 款）
 
 **132 · Kurogane III** — 3D 格斗游戏，含锦标赛、双人本地对战与 CPU 对手；源码另含联机房间 · Gemini 4 Neon（仓库定位为模型开发评估；生成日志、原始提示词和模型设置未披露） · [浏览器试玩](https://gemini-4-neon-3d-game-benchmark.vercel.app/) · [源码与说明](https://github.com/HaroonBadshahAI/gemini-4-neon-3d-game-benchmark) ⭐ 0（2026-11-21）
 `TypeScript + Next.js + React + Three.js + WebSocket` · `npm run dev`，默认使用 `http://localhost:3000`；README 说明 Vercel 部署的 WebSocket 联机还需单独服务，作者报告的移动端试玩不代表我们已独立验证全部模式
@@ -728,6 +744,12 @@ Claude Fable 5.2 创作的 Цугцванг 对战 Gemini 4 Carbon 创作的 К�
 
 **192 · 石根 STONEROOT** — 第一人称体素生存沙盒：探索随机世界、采集、合成、建造与耕种，并在夜间抵御生物 · Gemini 4 Neon（仓库 About 称由单条提示词生成） · [源码、模型归属与玩家手册](https://github.com/GYC-Debug-create/minecraft-gemini-4-neon) · ⌨️ Node.js 18+ 本地运行 `npm install && npm run dev` ⭐ 0（2026-11-27）
 `TypeScript + Three.js + Web Worker` · Vite 6 · 支持中文与英语
+
+**194 · Minecraft by Neon** — 浏览器 3D 方块沙盒，包含三维世界、采集建造、合成、怪物与合作玩法 · Gemini 4 Neon（仓库 About 称完全由该模型创建） · [浏览器试玩](https://minecraft-by-neon.ai.studio) · [源码与模型说明](https://github.com/artyrroma35-wq/Minecraft-by-Neon) ⭐ 1（2026-11-29）
+`TypeScript + React 19 + Three.js + WebGL 2 + Web Workers` · Vite + Express · 支持单人本地运行与 Docker
+
+**196 · AI-GD 1.0 — Geometry Dash Recreation** — 复刻 Geometry Dash 1.0，包含七个关卡、练习模式与关卡编辑器 · Gemini 4 Neon（仓库 About 标注） · [源码与本地运行方式](https://github.com/The5xcuber/AI-GD-1.0) ⭐ 0（2026-11-29）
+`TypeScript + React 19 + Canvas 2D` · Vite · 本地启动 `npm install && npm run dev`；GitHub Pages 只提供未构建的源码入口，未列作试玩页
 
 ## 九、GLM-5.4 作品（2 款）
 
@@ -884,7 +906,7 @@ Three.js 场景、Canvas 动画、动效片段 + 提示词指南与模型对比�
 
 ## 附录：站上还有这 25 款
 
-以下作品不在上面的 192 款里（多数没有公开仓库，或不在最初流传的清单中），一并列出；除特别注明外均在 aiarcade.games 上可以直接玩。🆕 为 2026-11-16 新增，✨ 为 2026-11-18 新增，✦ 为 2026-11-20 新增，★ 为 2026-11-21 新增，◆ 为 2026-11-25 新增，● 为 2026-11-29 新增。
+以下作品不在上面的 199 款里（多数没有公开仓库，或不在最初流传的清单中），一并列出；除特别注明外均在 aiarcade.games 上可以直接玩。🆕 为 2026-11-16 新增，✨ 为 2026-11-18 新增，✦ 为 2026-11-20 新增，★ 为 2026-11-21 新增，◆ 为 2026-11-25 新增，● 为 2026-11-29 新增。
 
 | 作品 | 一句话 | 试玩 |
 | --- | --- | --- |

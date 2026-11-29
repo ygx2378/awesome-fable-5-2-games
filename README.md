@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 游戏合集
 
-**199 款游戏与交互体验 · 135 款有浏览器试玩链接 · 附录另有 25 款**
+**202 款游戏与交互体验 · 137 款有浏览器试玩链接 · 附录另有 25 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -13,10 +13,10 @@
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
 - [五、Claude Fable 5.2 新作（44 款）](#五claude-fable-52-新作44-款)
-- [Claude Opus 5.5 同款对照（4 款）](#附同款对照中的-claude-opus-55-版本4-款)
+- [Claude Opus 5.5 同款对照（5 款）](#附同款对照中的-claude-opus-55-版本5-款)
 - [六、GPT-6.2 Astra 作品（42 款）](#六gpt-62-astra-作品42-款)
 - [七、Gemini 4 Carbon 作品（3 款）](#七gemini-4-carbon-作品3-款)
-- [八、Gemini 4 Neon 作品（17 款）](#八gemini-4-neon-作品17-款)
+- [八、Gemini 4 Neon 作品（19 款）](#八gemini-4-neon-作品19-款)
 - [九、GLM-5.4 作品（2 款）](#九glm-54-作品2-款)
 - [十、值得收藏的社区合集](#十值得收藏的社区合集)
 - [附录（25 款）](#附录站上还有这-25-款)
@@ -216,7 +216,7 @@
 | 162 · **Zoomie Dash Grand Prix** | 在限时制作挑战的十分钟版本里驾驶卡丁车竞速。 | [试玩](https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/) · [源码](https://github.com/ModelBehaviorYT/claude-ai-kart-racer) |
 | 163 · **Turbo Pals Grand Prix** | 在限时制作挑战的一小时版本里驾驶卡丁车竞速。 | [试玩](https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/) · [源码](https://github.com/ModelBehaviorYT/claude-ai-kart-racer) |
 
-### 附：同款对照中的 Claude Opus 5.5 版本（4 款）
+### 附：同款对照中的 Claude Opus 5.5 版本（5 款）
 
 这些作品与清单中的其他模型版本使用同一提示词。
 
@@ -226,6 +226,7 @@
 | 125 · **The Tallow Deep** | 提灯探索十层地牢，在第一人称恐怖关卡里求生。 | [试玩](https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html) · [源码](https://github.com/chojondocho/single-html-game-bench/blob/main/claudecode-opus-5-5-max.html) |
 | 127 · **Mall Action（Claude Opus 5.5 版）** | 潜入多层商场，在横版关卡中行动并从俯视角搜查店铺。 | [试玩](https://rlorca.github.io/mall-action/opus-5.5/) · [源码](https://github.com/rlorca/mall-action/tree/opus-5-5) |
 | 136 · **Blockhaven** | 在方块世界里收集资源、建造并生存。 | [试玩](https://modelbehavioryt.github.io/fable-vs-opus-block-game/opus/) · [源码](https://github.com/ModelBehaviorYT/fable-vs-opus-block-game/tree/main/opus) |
+| 201 · **Last Light: a Vesperra story** | 在犯罪题材的开放城市中驾驶与探索。 | [试玩](https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/) · [源码](https://github.com/KostiKoNeuro/neon-vs-opus-gta#readme) |
 
 ## 六、GPT-6.2 Astra 作品（42 款）
 
@@ -299,7 +300,7 @@
 | 131 · **After the Tide**（协作） | 在海岸观测站录下并播放声音，引开水下怪物后取回潮汐图。 | [源码与运行说明](https://github.com/MichaelCao1/after-the-tide)<br>启动本地 Vite 服务 |
 | 139 · **林间血战 · 剑盾怒气** | 在林间近战积攒怒气，再用剑盾技能击败半兽人和首领。 | [试玩](https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/) · [源码](https://github.com/chan-yuu/forest-warrior-3d-gemini-4-carbon-high) |
 
-## 八、Gemini 4 Neon 作品（17 款）
+## 八、Gemini 4 Neon 作品（19 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -320,6 +321,8 @@
 | 192 · **石根 STONEROOT** | 在随机生成的方块世界里采集、建造和耕种，入夜后抵御怪物。 | [源码与运行说明](https://github.com/GYC-Debug-create/minecraft-gemini-4-neon)<br>`npm install && npm run dev` |
 | 194 · **Minecraft by Neon** | 在浏览器的三维方块世界里采集、合成和建造，也能与朋友合作。 | [试玩](https://minecraft-by-neon.ai.studio) · [源码](https://github.com/artyrroma35-wq/Minecraft-by-Neon) |
 | 196 · **AI-GD 1.0 — Geometry Dash Recreation** | 在七个节奏跳跃关卡里躲障碍，也能用编辑器自制关卡。 | [源码与运行说明](https://github.com/The5xcuber/AI-GD-1.0)<br>`npm install && npm run dev` |
+| 200 · **Solmara: Sun & Sirens** | 在开放城市里驾驶、探索并完成犯罪任务。 | [试玩](https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/) · [源码](https://github.com/KostiKoNeuro/neon-vs-opus-gta#readme) |
+| 202 · **TerraFlight VR** | 在城市、行星与宇宙间飞行探索；也可切换 Ring Run 模式收集航线光环。 | [源码与运行说明](https://github.com/madrinth0/TerraEarth)<br>`npm install && npm run dev` |
 
 ## 九、GLM-5.4 作品（2 款）
 

@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 游戏合集
 
-**202 款游戏与交互体验 · 137 款有浏览器试玩链接 · 附录另有 26 款**
+**212 款游戏与交互体验 · 147 款有浏览器试玩链接 · 附录另有 26 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,12 +12,12 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（44 款）](#五claude-fable-52-新作44-款)
+- [五、Claude Fable 5.2 新作（46 款）](#五claude-fable-52-新作46-款)
 - [Claude Opus 5.5 同款对照（5 款）](#附同款对照中的-claude-opus-55-版本5-款)
 - [六、GPT-6.2 Astra 作品（42 款）](#六gpt-62-astra-作品42-款)
 - [七、Gemini 4 Carbon 作品（3 款）](#七gemini-4-carbon-作品3-款)
-- [八、Gemini 4 Neon 作品（19 款）](#八gemini-4-neon-作品19-款)
-- [九、GLM-5.4 作品（2 款）](#九glm-54-作品2-款)
+- [八、Gemini 4 Neon 作品（23 款）](#八gemini-4-neon-作品23-款)
+- [九、GLM-5.4 作品（6 款）](#九glm-54-作品6-款)
 - [十、值得收藏的社区合集](#十值得收藏的社区合集)
 - [附录（26 款）](#附录站上还有这-26-款)
 
@@ -150,7 +150,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（44 款）
+## 五、Claude Fable 5.2 新作（46 款）
 
 ### 开放世界与恐怖对照
 
@@ -215,6 +215,13 @@
 | 161 · **Turbo Critters** | 在限时制作挑战的一分钟版本里驾驶卡丁车竞速。 | [试玩](https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/) · [源码](https://github.com/ModelBehaviorYT/claude-ai-kart-racer) |
 | 162 · **Zoomie Dash Grand Prix** | 在限时制作挑战的十分钟版本里驾驶卡丁车竞速。 | [试玩](https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/) · [源码](https://github.com/ModelBehaviorYT/claude-ai-kart-racer) |
 | 163 · **Turbo Pals Grand Prix** | 在限时制作挑战的一小时版本里驾驶卡丁车竞速。 | [试玩](https://modelbehavioryt.github.io/claude-ai-kart-racer/1-hour/) · [源码](https://github.com/ModelBehaviorYT/claude-ai-kart-racer) |
+
+### 近期新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 203 · **DEAD SUMMER** | 在开放世界末日里探索建筑与地铁、搜集物资并躲避追来的丧尸。 | [试玩](https://tetriss22.github.io/dead-summer/) · [源码](https://github.com/Tetriss22/dead-summer) |
+| 204 · **Emberwick** | 操控提灯人探索地下遗迹、点亮灯盏、战斗并解锁能力。 | [试玩](https://xikhar.github.io/emberwick-demo/) · [源码](https://github.com/xikhar/emberwick-demo) · [作者制作说明](https://x.com/xikhar/status/2127443467651747840) |
 
 ### 附：同款对照中的 Claude Opus 5.5 版本（5 款）
 
@@ -300,7 +307,7 @@
 | 131 · **After the Tide**（协作） | 在海岸观测站录下并播放声音，引开水下怪物后取回潮汐图。 | [源码与运行说明](https://github.com/MichaelCao1/after-the-tide)<br>启动本地 Vite 服务 |
 | 139 · **林间血战 · 剑盾怒气** | 在林间近战积攒怒气，再用剑盾技能击败半兽人和首领。 | [试玩](https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/) · [源码](https://github.com/chan-yuu/forest-warrior-3d-gemini-4-carbon-high) |
 
-## 八、Gemini 4 Neon 作品（19 款）
+## 八、Gemini 4 Neon 作品（23 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -323,13 +330,21 @@
 | 196 · **AI-GD 1.0 — Geometry Dash Recreation** | 在七个节奏跳跃关卡里躲障碍，也能用编辑器自制关卡。 | [源码与运行说明](https://github.com/The5xcuber/AI-GD-1.0)<br>`npm install && npm run dev` |
 | 200 · **Solmara: Sun & Sirens** | 在开放城市里驾驶、探索并完成犯罪任务。 | [试玩](https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/neon/) · [源码](https://github.com/KostiKoNeuro/neon-vs-opus-gta#readme) |
 | 202 · **TerraFlight VR** | 在城市、行星与宇宙间飞行探索；也可切换 Ring Run 模式收集航线光环。 | [源码与运行说明](https://github.com/madrinth0/TerraEarth)<br>`npm install && npm run dev` |
+| 205 · **Mind the Gap** | 在循环延伸的伦敦地铁里寻找三条正确换乘路线，抵达地面出口。 | [试玩](https://waitlens.github.io/mind-the-gap-gemini/) · [源码](https://github.com/waitlens/mind-the-gap-gemini) |
+| 206 · **Arcane Crystal Forge**（协作） | 操纵挡板击碎三座水晶关卡，并利用爆裂、棱镜和装甲水晶效果。 | [试玩](https://klvnblst.github.io/forja-de-cristais-arcanos/) · [源码与模型分工](https://github.com/klvnblst/forja-de-cristais-arcanos#readme) |
+| 207 · **Star-Cat Skatepark** | 操控滑板猫在屋顶公园做空翻、磨杆和连招。 | [试玩](https://fanhhh1103.github.io/star-cat-skatepark/) · [源码](https://github.com/fanhhh1103/star-cat-skatepark) |
+| 208 · **SNOWBRAWL** | 布置雪墙、陷阱和投石机，守住营地并击退五波对手。 | [试玩](https://snowbrawl.vercel.app/) · [源码](https://github.com/tyler-lemke/neon-test-game-2) |
 
-## 九、GLM-5.4 作品（2 款）
+## 九、GLM-5.4 作品（6 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
 | 188 · **NEON PINBALL // CYBER ARCADE** | 用键盘控制霓虹弹珠台的挡板，挑战更高分。 | [试玩](https://neon-pinball-263.netlify.app/) · [源码](https://github.com/iceplantengineering/neon-pinball) |
 | 189 · **Pelican on a Bicycle · 3D** | 操纵鹈鹕在乡间公路上骑单车，尽量躲开路障骑得更远。 | [试玩](https://unlinearity.github.io/pelican-bike-3d/) · [源码](https://github.com/UNLINEARITY/pelican-bike-3d) |
+| 209 · **The Crocodile Dentist** | 轮流按下牙齿，找出坏牙并避开鳄鱼合嘴。 | [试玩](https://kostikoneuro.github.io/glm-5-4-solo/1-svg/?lang=en) · [源码与模型记录](https://github.com/KostiKoNeuro/glm-5-4-solo#readme) |
+| 210 · **The Hamster Alarm** | 启动物理机关的十二步连锁反应，把熟睡的仓鼠叫醒。 | [试玩](https://kostikoneuro.github.io/glm-5-4-solo/2-goldberg/?lang=en) · [源码与模型记录](https://github.com/KostiKoNeuro/glm-5-4-solo#readme) |
+| 211 · **Wormhole Cove** | 调整击球方向和力度，避开风车与水池，把球送进洞。 | [试玩](https://kostikoneuro.github.io/glm-5-4-solo/4-minigolf/game/?lang=en) · [源码与模型记录](https://github.com/KostiKoNeuro/glm-5-4-solo#readme) |
+| 212 · **Hamster Hollow** | 照料仓鼠族群、补充食水并布置活动设施，完成成长成就。 | [试玩](https://kostikoneuro.github.io/glm-5-4-solo/5-hamsters/game/?lang=en) · [源码与模型记录](https://github.com/KostiKoNeuro/glm-5-4-solo#readme) |
 
 ## 十、值得收藏的社区合集
 

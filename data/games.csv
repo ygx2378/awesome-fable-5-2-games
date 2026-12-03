@@ -211,3 +211,4 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 210,The Hamster Alarm,KostiKoNeuro/glm-5-4-solo,GLM-5.4,https://kostikoneuro.github.io/glm-5-4-solo/2-goldberg/?lang=en,,Canvas 2D + Matter.js,无构建,单文件 HTML,HTML,0,物理连锁互动,2026-12-02
 211,Wormhole Cove,KostiKoNeuro/glm-5-4-solo,GLM-5.4,https://kostikoneuro.github.io/glm-5-4-solo/4-minigolf/game/?lang=en,,Canvas 2D,无构建,单文件 HTML,HTML,0,迷你高尔夫,2026-12-02
 212,Hamster Hollow,KostiKoNeuro/glm-5-4-solo,GLM-5.4,https://kostikoneuro.github.io/glm-5-4-solo/5-hamsters/game/?lang=en,,Three.js + WebGL,无构建,单文件 HTML,HTML,0,仓鼠族群模拟,2026-12-02
+213,MUFFLED,SirPenguintheSecond/MUFFLED,Gemini 4 Neon; Gemini 4 Argon; Gemini 4 Hydrogen; Gemini 4 Carbon,,https://github.com/SirPenguintheSecond/MUFFLED#readme,Pygame 2D,Python 3.9 + pygame + numpy,多文件 Python 游戏；`python3 main.py`,Python,0,像素动作 RPG,2026-12-03

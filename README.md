@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 游戏合集
 
-**212 款游戏与交互体验 · 147 款有浏览器试玩链接 · 附录另有 26 款**
+**213 款游戏与交互体验 · 147 款有浏览器试玩链接 · 附录另有 26 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -16,7 +16,7 @@
 - [Claude Opus 5.5 同款对照（5 款）](#附同款对照中的-claude-opus-55-版本5-款)
 - [六、GPT-6.2 Astra 作品（42 款）](#六gpt-62-astra-作品42-款)
 - [七、Gemini 4 Carbon 作品（3 款）](#七gemini-4-carbon-作品3-款)
-- [八、Gemini 4 Neon 作品（23 款）](#八gemini-4-neon-作品23-款)
+- [八、Gemini 4 Neon 作品（24 款）](#八gemini-4-neon-作品24-款)
 - [九、GLM-5.4 作品（6 款）](#九glm-54-作品6-款)
 - [十、值得收藏的社区合集](#十值得收藏的社区合集)
 - [附录（26 款）](#附录站上还有这-26-款)
@@ -307,7 +307,7 @@
 | 131 · **After the Tide**（协作） | 在海岸观测站录下并播放声音，引开水下怪物后取回潮汐图。 | [源码与运行说明](https://github.com/MichaelCao1/after-the-tide)<br>启动本地 Vite 服务 |
 | 139 · **林间血战 · 剑盾怒气** | 在林间近战积攒怒气，再用剑盾技能击败半兽人和首领。 | [试玩](https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/) · [源码](https://github.com/chan-yuu/forest-warrior-3d-gemini-4-carbon-high) |
 
-## 八、Gemini 4 Neon 作品（23 款）
+## 八、Gemini 4 Neon 作品（24 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -334,6 +334,7 @@
 | 206 · **Arcane Crystal Forge**（协作） | 操纵挡板击碎三座水晶关卡，并利用爆裂、棱镜和装甲水晶效果。 | [试玩](https://klvnblst.github.io/forja-de-cristais-arcanos/) · [源码与模型分工](https://github.com/klvnblst/forja-de-cristais-arcanos#readme) |
 | 207 · **Star-Cat Skatepark** | 操控滑板猫在屋顶公园做空翻、磨杆和连招。 | [试玩](https://fanhhh1103.github.io/star-cat-skatepark/) · [源码](https://github.com/fanhhh1103/star-cat-skatepark) |
 | 208 · **SNOWBRAWL** | 布置雪墙、陷阱和投石机，守住营地并击退五波对手。 | [试玩](https://snowbrawl.vercel.app/) · [源码](https://github.com/tyler-lemke/neon-test-game-2) |
+| 213 · **MUFFLED**（多模型协作） | 操控 Loom 探索记忆扭曲的像素世界，击败各区域的 Boss 并推进到终局。 | [源码与运行说明](https://github.com/SirPenguintheSecond/MUFFLED#readme)<br>`python3 main.py`（Python 3.9+、pygame、numpy） |
 
 ## 九、GLM-5.4 作品（6 款）
 

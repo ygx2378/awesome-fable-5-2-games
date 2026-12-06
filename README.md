@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 游戏合集
 
-**221 款游戏与交互体验 · 151 款有浏览器试玩链接 · 附录另有 26 款**
+**221 款游戏与交互体验 · 151 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -19,7 +19,7 @@
 - [八、Gemini 4 Neon 作品（26 款）](#八gemini-4-neon-作品26-款)
 - [九、GLM-5.4 作品（7 款）](#九glm-54-作品7-款)
 - [十、值得收藏的社区合集](#十值得收藏的社区合集)
-- [附录（26 款）](#附录站上还有这-26-款)
+- [附录（28 款）](#附录站上还有这-28-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -364,7 +364,7 @@
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 26 款
+## 附录：站上还有这 28 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -394,6 +394,8 @@
 | **EMBER DAWN · 烬晓行动（GLM-5.4）** | 在雨夜小镇守住三个路口，击退一波波来袭的敌人。 | [试玩](https://aiarcade.games/play/ember-dawn-k7q2vd) |
 | **LAST WATCH（Tencent Hy4）** | 在浓雾中选择地图和难度，守到撑不住为止。 | [试玩](https://aiarcade.games/play/last-watch-0fbngp) |
 | **我們的小小星球 Our Little Planet（GPT-6.2 Astra，作者自述）** | 和一位朋友共享一颗小森林星球：种地、钓鱼、装修小屋，夜里到夜市玩骰盅和 21 点。 | [试玩](https://aiarcade.games/play/game-twpolz) |
+| **刘季权的世界·重庆山城** | 在重庆山坡的小岛上挖方块、按提示顺序点亮火把，修好水渠、石阶、码头与索道等七处设施。 | [试玩](https://aiarcade.games/play/game-ngmd0o) |
+| **MIRE — THE LIVING NIGHTMARE（OpenAI ChatGPT）** | 扛着摄像机穿过每局重排的夜森林，用手电扫到九种异象，直到录像带走到尽头。 | [试玩](https://aiarcade.games/play/mire-the-living-nightmare-yh4c1e) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -489,5 +491,6 @@
 - **模型归属**以作者公开说明为准，具体模型见[游戏数据 CSV](data/games.csv)。
 - **试玩核验**只检查页面能否打开，完整游玩流程未逐款验证。
 - **aiarcade 巡检**：2026-12-01 复查站点 130 个在线试玩页，无新增可补入主榜的链接（新增 2 页中 1 页为 #190 的镜像页），附录新增 1 款站点独占作品《我們的小小星球》。
+- **aiarcade 巡检**：2026-12-06 复查站点 138 个在线试玩页，新增 2 页均不属于清单待补的 70 款作品，主榜试玩链接数不变，附录新增 2 款站点独占作品《刘季权的世界·重庆山城》《MIRE — THE LIVING NIGHTMARE》。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

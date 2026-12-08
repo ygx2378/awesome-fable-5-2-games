@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 游戏合集
 
-**221 款游戏与交互体验 · 151 款有浏览器试玩链接 · 附录另有 28 款**
+**234 款游戏与交互体验 · 159 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,12 +12,12 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（49 款）](#五claude-fable-52-新作49-款)
+- [五、Claude Fable 5.2 新作（53 款）](#五claude-fable-52-新作53-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
-- [六、GPT-6.2 Astra 作品（43 款）](#六gpt-62-astra-作品43-款)
-- [七、Gemini 4 Carbon 作品（3 款）](#七gemini-4-carbon-作品3-款)
-- [八、Gemini 4 Neon 作品（26 款）](#八gemini-4-neon-作品26-款)
-- [九、GLM-5.4 作品（7 款）](#九glm-54-作品7-款)
+- [六、GPT-6.2 Astra 作品（44 款）](#六gpt-62-astra-作品44-款)
+- [七、Gemini 4 Carbon 作品（5 款）](#七gemini-4-carbon-作品5-款)
+- [八、Gemini 4 Neon 作品（31 款）](#八gemini-4-neon-作品31-款)
+- [九、GLM-5.4 作品（8 款）](#九glm-54-作品8-款)
 - [十、值得收藏的社区合集](#十值得收藏的社区合集)
 - [附录（28 款）](#附录站上还有这-28-款)
 
@@ -150,7 +150,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（49 款）
+## 五、Claude Fable 5.2 新作（53 款）
 
 ### 开放世界与恐怖对照
 
@@ -225,6 +225,10 @@
 | 214 · **The Last Lantern** | 在八片不同主题的土地上布置防御塔，运用地形技能和法术守住灯塔。 | [试玩](https://kevintngo.github.io/last-lantern/) · [源码](https://github.com/kevintngo/last-lantern) · [作者模型说明](https://x.com/kevin_t_ngo/status/2128480691809890782) |
 | 215 · **Sky Escape Runner（Claude Fable 5.2 版）** | 控制飞行器穿越移动障碍，闯过八个关卡。 | [源码与运行说明](https://github.com/wcorderolara/coding-agents-batle-un-dev-chapin/tree/main/competitors/claude-fable)<br>打开 `index.html` 或运行 `npx http-server competitors -p 8080` |
 | 220 · **Horizon Run（第二版）**（协作） | 驾驶穿越夕阳公路，躲开车流并用氮气、漂移和任务冲高分。 | [试玩](https://oorbitproductivity-oss.github.io/horizon-run/) · [源码与模型分工](https://github.com/oorbitproductivity-oss/horizon-run#readme) |
+| 224 · **HOLLOWCORE** | 深入沉没城市的九层地牢，逐层清理敌人并摧毁核心。 | [试玩](https://kevintngo.github.io/hollowcore/) · [源码](https://github.com/kevintngo/hollowcore#readme) · [作者模型说明](https://x.com/kevin_t_ngo/status/2129620714445844975) |
+| 230 · **Templo do Véu**（协作） | 深入银河下方的神庙，与高达十二米的守卫者战斗。 | [试玩](https://viktorkav.com.br/apoio/templo-do-veu/) · [源码与模型分工](https://github.com/viktorkav/templo-do-veu/blob/main/docs/PROCESSO.md) |
+| 231 · **Sushi Parade**（多模型协作） | 在寿司传送带溢出前按订单送餐，闯过二十关并赚取装饰餐厅的金币。 | [试玩](https://iantutunaru.itch.io/sushi-parade) · [源码与模型说明](https://github.com/iantutunaru/Project-Sushi-Belt#built-with-ai) |
+| 232 · **Static**（协作） | 在五个夜晚里驾驶并完成差事、躲避警方，偿还海岛城市的债务。 | [试玩](https://static-brine-key.vercel.app/) · [源码与模型分工](https://github.com/SebAustin/static-brine-key#how-ai-is-used) |
 
 ### 附：同款对照中的 Claude Opus 5.5 版本（6 款）
 
@@ -239,7 +243,7 @@
 | 201 · **Last Light: a Vesperra story** | 在犯罪题材的开放城市中驾驶与探索。 | [试玩](https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/) · [源码](https://github.com/KostiKoNeuro/neon-vs-opus-gta#readme) |
 | 216 · **Sky Escape Runner（Claude Opus 5.5 版）** | 控制飞行器穿越移动障碍，闯过八个关卡。 | [源码与运行说明](https://github.com/wcorderolara/coding-agents-batle-un-dev-chapin/tree/main/competitors/claude-opus)<br>打开 `index.html` 或运行 `npx http-server competitors -p 8080` |
 
-## 六、GPT-6.2 Astra 作品（43 款）
+## 六、GPT-6.2 Astra 作品（44 款）
 
 ### 冒险、动作与竞速
 
@@ -303,16 +307,19 @@
 | 185 · **Study Break Blackjack** | 在终端里用基本策略机器人和六副牌的庄家打二十一点。 | [源码与运行说明](https://github.com/Itckt/token-burn-games/tree/main/games/085)<br>Python 命令行 |
 | 186 · **Weirlight** | 在泄洪道布置防御塔并调节水流，抵御二十波敌人。 | [源码与运行说明](https://github.com/Itckt/token-burn-games/tree/main/games/111)<br>Python 命令行 |
 | 217 · **Sky Escape Runner（GPT-6.2 Astra 版）** | 控制飞行器穿越移动障碍，闯过八个关卡。 | [源码与运行说明](https://github.com/wcorderolara/coding-agents-batle-un-dev-chapin/tree/main/competitors/codex-astra)<br>打开 `index.html` 或运行 `npx http-server competitors -p 8080` |
+| 233 · **Last Call on Pelican FM**（GPT-6.2 Sol / Astra 协作） | 驾车完成电台差事，利用六秒轨迹回放甩开警察并送达磁带。 | [试玩](https://zephyer-zhang.github.io/pelican-fm/) · [源码与模型说明](https://github.com/zephyer-zhang/pelican-fm#how-it-was-made) |
 
-## 七、Gemini 4 Carbon 作品（3 款）
+## 七、Gemini 4 Carbon 作品（5 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
 | 130 · **NIGHTSHIFT: Survive the Midnight（Gemini 4 Carbon 版）** | 在雨夜高速公路上穿车流、用氮气加速并躲开油罐车事故。 | [试玩](https://eddizege.github.io/nightshift/) · [源码](https://github.com/EddizEge/nightshift) |
 | 131 · **After the Tide**（协作） | 在海岸观测站录下并播放声音，引开水下怪物后取回潮汐图。 | [源码与运行说明](https://github.com/MichaelCao1/after-the-tide)<br>启动本地 Vite 服务 |
 | 139 · **林间血战 · 剑盾怒气** | 在林间近战积攒怒气，再用剑盾技能击败半兽人和首领。 | [试玩](https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/) · [源码](https://github.com/chan-yuu/forest-warrior-3d-gemini-4-carbon-high) |
+| 222 · **Apex Lap（Gemini 4 Carbon 版）** | 驾驶 Helion RS-7 在 Sundial Autodrome 进行计时赛，也可挑战 AI 车手。 | [试玩](https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/) · [源码与运行说明](https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender#readme) |
+| 234 · **Tiny Glade** | 搭建中世纪小景观，铺路筑墙并自由漫步欣赏。 | [试玩](https://cdn.firetable.tech/file/tiny-glade-aaa.html) · [源码](https://github.com/FireTable/tiny-glade#readme) |
 
-## 八、Gemini 4 Neon 作品（26 款）
+## 八、Gemini 4 Neon 作品（31 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -343,7 +350,13 @@
 | 218 · **Moon in Conflict** | 在地球与月球地图上采矿、建造基地并指挥部队，与电脑或其他玩家进行即时战略对战。 | [源码与运行说明](https://github.com/LifeL1ne753/Moon-in-conflict#readme)<br>`npm install && npm run dev:full` |
 | 221 · **Horizon Run（第一版）**（六模型协作） | 驾驶穿越夕阳公路，躲开交通车辆并尽量驶得更远。 | [试玩](https://oorbitproductivity-oss.github.io/horizon-run/v1/) · [源码与模型分工](https://github.com/oorbitproductivity-oss/horizon-run#readme) |
 
-## 九、GLM-5.4 作品（7 款）
+| 223 · **GridRunner: Autonomous Precinct** | 操控潜行配送员避开巡逻单位，把货物送到信标并完成合约。 | [源码与运行说明](https://github.com/noodlestack/gridrunner-ai-game#readme)<br>`npx serve .` |
+| 226 · **arXiv vs snarXiv: Agents Edition** | 判断 arXiv 论文标题真伪，完成十轮答题或无尽挑战。 | [源码与运行说明](https://github.com/ariccio/arxiv-vs-snarxiv-agents-neon#readme)<br>`python3 -m http.server 8000` |
+| 227 · **NEONDELVE**（Gemini 4 Neon 与 Claude Opus 5.5 协作） | 挖掘矿物、制作工具并建造信标，穿越四种生物群系抵御夜间生物。 | [试玩](https://hatedeb19-sudo.github.io/neondelve/) · [源码](https://github.com/hatedeb19-sudo/neondelve#readme) |
+| 228 · **Neon Coaster XR** | 在霓虹夜城与魔导城堡两条 VR 过山车轨道中骑乘、射击施法并挑战四种模式。 | [源码与运行说明](https://github.com/Boulea7/neon-coaster-xr#readme)<br>`cd game && npm install && npm run dev`；另提供 PICO 离线 APK |
+| 229 · **Haruko Waits**（Gemini 4 Neon 参与优化） | 在第一人称心理冒险中探索房间、调查异常并完成谜题，推进故事。 | [源码与运行说明](https://github.com/deqwreew-oss/haruko-waits#readme)<br>`python -m http.server 8000` |
+
+## 九、GLM-5.4 作品（8 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -354,6 +367,7 @@
 | 211 · **Wormhole Cove** | 调整击球方向和力度，避开风车与水池，把球送进洞。 | [试玩](https://kostikoneuro.github.io/glm-5-4-solo/4-minigolf/game/?lang=en) · [源码与模型记录](https://github.com/KostiKoNeuro/glm-5-4-solo#readme) |
 | 212 · **Hamster Hollow** | 照料仓鼠族群、补充食水并布置活动设施，完成成长成就。 | [试玩](https://kostikoneuro.github.io/glm-5-4-solo/5-hamsters/game/?lang=en) · [源码与模型记录](https://github.com/KostiKoNeuro/glm-5-4-solo#readme) |
 | 219 · **万象天枢 · 天枢坠尘** | 探索十二座城邦、收集十二枚枢印，并通过战斗、解谜和 Boss 试炼推进 36 个关卡。 | [试玩](https://nurburgring-zhang.github.io/an-infinite-world-exploration-and-fighting-game-glm-5.4/) · [源码](https://github.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4) |
+| 225 · **Pong（GLM-5.4 版）** | 与电脑或另一名玩家对打，先得七分者获胜。 | [源码与运行说明](https://github.com/AliMHD1377/Pong-Game#readme)<br>直接打开 `index.html` |
 
 ## 十、值得收藏的社区合集
 

@@ -1,6 +1,6 @@
-# Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 游戏合集
+# Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**234 款游戏与交互体验 · 159 款有浏览器试玩链接 · 附录另有 28 款**
+**242 款游戏与交互体验 · 165 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,13 +12,14 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（53 款）](#五claude-fable-52-新作53-款)
+- [五、Claude Fable 5.2 新作（56 款）](#五claude-fable-52-新作56-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
-- [六、GPT-6.2 Astra 作品（44 款）](#六gpt-62-astra-作品44-款)
+- [六、GPT-6.2 Astra 作品（45 款）](#六gpt-62-astra-作品45-款)
 - [七、Gemini 4 Carbon 作品（5 款）](#七gemini-4-carbon-作品5-款)
 - [八、Gemini 4 Neon 作品（31 款）](#八gemini-4-neon-作品31-款)
-- [九、GLM-5.4 作品（8 款）](#九glm-54-作品8-款)
-- [十、值得收藏的社区合集](#十值得收藏的社区合集)
+- [九、GLM-5.4 作品（11 款）](#九glm-54-作品11-款)
+- [十、Claude Opus 5.6 作品（1 款）](#十claude-opus-56-作品1-款)
+- [十一、值得收藏的社区合集](#十一值得收藏的社区合集)
 - [附录（28 款）](#附录站上还有这-28-款)
 
 ## 一、开放世界与动作（9 款）
@@ -150,7 +151,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（53 款）
+## 五、Claude Fable 5.2 新作（56 款）
 
 ### 开放世界与恐怖对照
 
@@ -229,6 +230,9 @@
 | 230 · **Templo do Véu**（协作） | 深入银河下方的神庙，与高达十二米的守卫者战斗。 | [试玩](https://viktorkav.com.br/apoio/templo-do-veu/) · [源码与模型分工](https://github.com/viktorkav/templo-do-veu/blob/main/docs/PROCESSO.md) |
 | 231 · **Sushi Parade**（多模型协作） | 在寿司传送带溢出前按订单送餐，闯过二十关并赚取装饰餐厅的金币。 | [试玩](https://iantutunaru.itch.io/sushi-parade) · [源码与模型说明](https://github.com/iantutunaru/Project-Sushi-Belt#built-with-ai) |
 | 232 · **Static**（协作） | 在五个夜晚里驾驶并完成差事、躲避警方，偿还海岛城市的债务。 | [试玩](https://static-brine-key.vercel.app/) · [源码与模型分工](https://github.com/SebAustin/static-brine-key#how-ai-is-used) |
+| 236 · **Guess the Meme: anime Japanese** | 玩十题日语动漫梗竞猜，猜短句的含义或出处，最后查看排名。 | [试玩](https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/) · [源码与运行说明](https://github.com/OgrodMichal/advent-of-slop-08-learning-languages#readme) |
+| 237 · **Ge mig sill!** | 根据瑞典语食材提示选料，完成六道菜并查看答对词与待练词。 | [试玩](https://gkapusta.github.io/advent-of-slop-08-learning-languages/) · [源码与运行说明](https://github.com/gkapusta/advent-of-slop-08-learning-languages#readme) |
+| 238 · **The Long Way Home** | 带着孩子和狗穿过四处手绘章节，沿途收集亮点并回家。 | [源码与运行说明](https://github.com/AliaksandrTarashkevich/storybook-game#readme)<br>直接打开 `index.html` 或运行 `python3 -m http.server 8771` |
 
 ### 附：同款对照中的 Claude Opus 5.5 版本（6 款）
 
@@ -243,7 +247,7 @@
 | 201 · **Last Light: a Vesperra story** | 在犯罪题材的开放城市中驾驶与探索。 | [试玩](https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/) · [源码](https://github.com/KostiKoNeuro/neon-vs-opus-gta#readme) |
 | 216 · **Sky Escape Runner（Claude Opus 5.5 版）** | 控制飞行器穿越移动障碍，闯过八个关卡。 | [源码与运行说明](https://github.com/wcorderolara/coding-agents-batle-un-dev-chapin/tree/main/competitors/claude-opus)<br>打开 `index.html` 或运行 `npx http-server competitors -p 8080` |
 
-## 六、GPT-6.2 Astra 作品（44 款）
+## 六、GPT-6.2 Astra 作品（45 款）
 
 ### 冒险、动作与竞速
 
@@ -280,6 +284,7 @@
 | 121 · **The Patient Egg** | 调整平衡梁的坡度，让滚动的鸡蛋在窝里停稳两秒。 | [试玩](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html) · [源码](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files/blob/main/074-egg-balance.html) |
 | 122 · **The Keyless Works** | 转动黄铜齿轮，对齐两处标线后锁住定位销。 | [试玩](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/097-lockstep.html) · [源码](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files/blob/main/097-lockstep.html) |
 | 197 · **DrawItBlind** | 跟着每日题目限时盲画，画完再揭晓笔迹和分数。 | [源码与运行说明](https://github.com/tadjievayrton-commits/DrawItBlind)<br>打开 `index.html` |
+| 235 · **Learning languages** | 拖动冰箱磁贴排列句子，再用图形、石子和数字完成组合谜题。 | [试玩](https://p.migdal.pl/advent-of-slop-08-learning-languages/) · [源码与运行说明](https://github.com/stared/advent-of-slop-08-learning-languages#readme) |
 
 ### Token Burn 网页游戏
 
@@ -356,7 +361,7 @@
 | 228 · **Neon Coaster XR** | 在霓虹夜城与魔导城堡两条 VR 过山车轨道中骑乘、射击施法并挑战四种模式。 | [源码与运行说明](https://github.com/Boulea7/neon-coaster-xr#readme)<br>`cd game && npm install && npm run dev`；另提供 PICO 离线 APK |
 | 229 · **Haruko Waits**（Gemini 4 Neon 参与优化） | 在第一人称心理冒险中探索房间、调查异常并完成谜题，推进故事。 | [源码与运行说明](https://github.com/deqwreew-oss/haruko-waits#readme)<br>`python -m http.server 8000` |
 
-## 九、GLM-5.4 作品（8 款）
+## 九、GLM-5.4 作品（11 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -368,8 +373,19 @@
 | 212 · **Hamster Hollow** | 照料仓鼠族群、补充食水并布置活动设施，完成成长成就。 | [试玩](https://kostikoneuro.github.io/glm-5-4-solo/5-hamsters/game/?lang=en) · [源码与模型记录](https://github.com/KostiKoNeuro/glm-5-4-solo#readme) |
 | 219 · **万象天枢 · 天枢坠尘** | 探索十二座城邦、收集十二枚枢印，并通过战斗、解谜和 Boss 试炼推进 36 个关卡。 | [试玩](https://nurburgring-zhang.github.io/an-infinite-world-exploration-and-fighting-game-glm-5.4/) · [源码](https://github.com/Nurburgring-Zhang/an-infinite-world-exploration-and-fighting-game-glm-5.4) |
 | 225 · **Pong（GLM-5.4 版）** | 与电脑或另一名玩家对打，先得七分者获胜。 | [源码与运行说明](https://github.com/AliMHD1377/Pong-Game#readme)<br>直接打开 `index.html` |
+| 239 · **TUBE RUSH（GLM-5.4 版）** | 坐雪圈沿雪坡下滑、躲避障碍并冲上跳台，刷新最佳距离。 | [试玩](https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/1-sled/glm/) · [源码与模型记录](https://github.com/KostiKoNeuro/minimax-m4-vs-glm-5-4#readme) |
+| 240 · **Calypso City — Episode 1: Duchess（GLM-5.4 版）** | 在开放城市完成偷车、甩开警察并把 Duchess 送到灯塔的剧情任务。 | [试玩](https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/2-gta/glm/) · [源码与模型记录](https://github.com/KostiKoNeuro/minimax-m4-vs-glm-5-4#readme) |
+| 241 · **Cosmic Zoo（GLM-5.4 版）** | 自由行走或跟随导览探索动物园，并投喂会活动的外星生物。 | [试玩](https://kostikoneuro.github.io/minimax-m4-vs-glm-5-4/4-zoo/glm/) · [源码与模型记录](https://github.com/KostiKoNeuro/minimax-m4-vs-glm-5-4#readme) |
 
-## 十、值得收藏的社区合集
+## 十、Claude Opus 5.6 作品（1 款）
+
+Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claude/model-deprecations)截至 2026-12-09 尚未列出 Claude Opus 5.6；本条依据作者 README 对测试路由的明确自述标注，不等同于官方发布确认。
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 242 · **The Last Adventure** | 在 Minecraft 冒险地图中完成六项挑战，再迎战两场 Boss 战。 | [游戏文件、源码与安装说明](https://github.com/jannispkz/mc-the-last-adventure#readme) |
+
+## 十一、值得收藏的社区合集
 
 | 合集 | 内容 |
 | --- | --- |

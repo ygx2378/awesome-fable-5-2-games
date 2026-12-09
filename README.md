@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**242 款游戏与交互体验 · 165 款有浏览器试玩链接 · 附录另有 28 款**
+**249 款游戏与交互体验 · 172 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,11 +12,11 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（56 款）](#五claude-fable-52-新作56-款)
+- [五、Claude Fable 5.2 新作（61 款）](#五claude-fable-52-新作61-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
-- [六、GPT-6.2 Astra 作品（45 款）](#六gpt-62-astra-作品45-款)
+- [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
 - [七、Gemini 4 Carbon 作品（5 款）](#七gemini-4-carbon-作品5-款)
-- [八、Gemini 4 Neon 作品（31 款）](#八gemini-4-neon-作品31-款)
+- [八、Gemini 4 Neon 作品（32 款）](#八gemini-4-neon-作品32-款)
 - [九、GLM-5.4 作品（11 款）](#九glm-54-作品11-款)
 - [十、Claude Opus 5.6 作品（1 款）](#十claude-opus-56-作品1-款)
 - [十一、值得收藏的社区合集](#十一值得收藏的社区合集)
@@ -151,7 +151,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（56 款）
+## 五、Claude Fable 5.2 新作（61 款）
 
 ### 开放世界与恐怖对照
 
@@ -233,6 +233,11 @@
 | 236 · **Guess the Meme: anime Japanese** | 玩十题日语动漫梗竞猜，猜短句的含义或出处，最后查看排名。 | [试玩](https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/) · [源码与运行说明](https://github.com/OgrodMichal/advent-of-slop-08-learning-languages#readme) |
 | 237 · **Ge mig sill!** | 根据瑞典语食材提示选料，完成六道菜并查看答对词与待练词。 | [试玩](https://gkapusta.github.io/advent-of-slop-08-learning-languages/) · [源码与运行说明](https://github.com/gkapusta/advent-of-slop-08-learning-languages#readme) |
 | 238 · **The Long Way Home** | 带着孩子和狗穿过四处手绘章节，沿途收集亮点并回家。 | [源码与运行说明](https://github.com/AliaksandrTarashkevich/storybook-game#readme)<br>直接打开 `index.html` 或运行 `python3 -m http.server 8771` |
+| 243 · **BLIGHT** | 用轻重攻击、格挡与翻滚穿过围城关隘，击败大厅首领。 | [试玩](https://xikhar.github.io/blight/) · [源码](https://github.com/xikhar/blight) · [作者模型说明](https://x.com/xikhar/status/2130128573747036616) |
+| 244 · **Pocketling** | 孵化并照料 Tumblenub，通过喂食、玩球与休息维持它的状态。 | [试玩](https://kevintngo.github.io/pocketling/) · [源码](https://github.com/kevintngo/pocketling) · [作者模型说明](https://x.com/kevin_t_ngo/status/2130233460816248933) |
+| 245 · **Pocketling 2** | 喂养、清洁、逗玩并自定义宠物，提升亲密等级并收集徽章。 | [试玩](https://kevintngo.github.io/pocketling2/) · [源码](https://github.com/kevintngo/pocketling2) · [作者模型说明](https://x.com/kevin_t_ngo/status/2130424840687636499) |
+| 246 · **Ashgate** | 在夜间反应堆关卡中进行回合制战斗，击败三种敌人与首领。 | [试玩](https://kevintngo.github.io/ashgate/) · [源码](https://github.com/kevintngo/ashgate) · [作者模型说明](https://x.com/kevin_t_ngo/status/2130441103069634673) |
+| 247 · **O Tannenbonk** | 扮演文字猫，在人类回家前用物理摆动摘下圣诞树挂饰。 | [试玩](https://gkapusta.github.io/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/gkapusta/advent-of-slop-09-feline-havoc#readme) |
 
 ### 附：同款对照中的 Claude Opus 5.5 版本（6 款）
 
@@ -247,7 +252,7 @@
 | 201 · **Last Light: a Vesperra story** | 在犯罪题材的开放城市中驾驶与探索。 | [试玩](https://kostikoneuro.github.io/neon-vs-opus-gta/06-trailer/opus/) · [源码](https://github.com/KostiKoNeuro/neon-vs-opus-gta#readme) |
 | 216 · **Sky Escape Runner（Claude Opus 5.5 版）** | 控制飞行器穿越移动障碍，闯过八个关卡。 | [源码与运行说明](https://github.com/wcorderolara/coding-agents-batle-un-dev-chapin/tree/main/competitors/claude-opus)<br>打开 `index.html` 或运行 `npx http-server competitors -p 8080` |
 
-## 六、GPT-6.2 Astra 作品（45 款）
+## 六、GPT-6.2 Astra 作品（46 款）
 
 ### 冒险、动作与竞速
 
@@ -314,6 +319,12 @@
 | 217 · **Sky Escape Runner（GPT-6.2 Astra 版）** | 控制飞行器穿越移动障碍，闯过八个关卡。 | [源码与运行说明](https://github.com/wcorderolara/coding-agents-batle-un-dev-chapin/tree/main/competitors/codex-astra)<br>打开 `index.html` 或运行 `npx http-server competitors -p 8080` |
 | 233 · **Last Call on Pelican FM**（GPT-6.2 Sol / Astra 协作） | 驾车完成电台差事，利用六秒轨迹回放甩开警察并送达磁带。 | [试玩](https://zephyer-zhang.github.io/pelican-fm/) · [源码与模型说明](https://github.com/zephyer-zhang/pelican-fm#how-it-was-made) |
 
+### 近期新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
+
 ## 七、Gemini 4 Carbon 作品（5 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
@@ -324,7 +335,7 @@
 | 222 · **Apex Lap（Gemini 4 Carbon 版）** | 驾驶 Helion RS-7 在 Sundial Autodrome 进行计时赛，也可挑战 AI 车手。 | [试玩](https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/) · [源码与运行说明](https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender#readme) |
 | 234 · **Tiny Glade** | 搭建中世纪小景观，铺路筑墙并自由漫步欣赏。 | [试玩](https://cdn.firetable.tech/file/tiny-glade-aaa.html) · [源码](https://github.com/FireTable/tiny-glade#readme) |
 
-## 八、Gemini 4 Neon 作品（31 款）
+## 八、Gemini 4 Neon 作品（32 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -360,6 +371,7 @@
 | 227 · **NEONDELVE**（Gemini 4 Neon 与 Claude Opus 5.5 协作） | 挖掘矿物、制作工具并建造信标，穿越四种生物群系抵御夜间生物。 | [试玩](https://hatedeb19-sudo.github.io/neondelve/) · [源码](https://github.com/hatedeb19-sudo/neondelve#readme) |
 | 228 · **Neon Coaster XR** | 在霓虹夜城与魔导城堡两条 VR 过山车轨道中骑乘、射击施法并挑战四种模式。 | [源码与运行说明](https://github.com/Boulea7/neon-coaster-xr#readme)<br>`cd game && npm install && npm run dev`；另提供 PICO 离线 APK |
 | 229 · **Haruko Waits**（Gemini 4 Neon 参与优化） | 在第一人称心理冒险中探索房间、调查异常并完成谜题，推进故事。 | [源码与运行说明](https://github.com/deqwreew-oss/haruko-waits#readme)<br>`python -m http.server 8000` |
+| 249 · **HYPER PING PONG — 3D Pro Table Tennis** | 用鼠标或触控挥拍对战四档 AI，参加五局制赛或连续拉锯。 | [试玩](https://danjitosaka.github.io/hyper-ping-pong/) · [源码](https://github.com/danjitosaka/hyper-ping-pong) · [作者模型说明](https://x.com/DanjiTosaka/status/2129259310886580311) |
 
 ## 九、GLM-5.4 作品（11 款）
 

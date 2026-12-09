@@ -1,6 +1,6 @@
 # Claude Fable 5.2、GPT-6.2 Astra、Gemini 4、GLM-5.4 与 Claude Opus 5.6 游戏技术栈对比
 
-160 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
+167 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
 
 **2026-11-24** 新增 3 款、3 个仓库：GPT-6.2 Astra 1 款、Gemini 4 Neon 2 款。Solar Drift 的浏览器试玩返回 HTTP 200；另两款按作者说明本地运行。
 
@@ -26,6 +26,10 @@
 **2026-12-09 检索记录（Asia/Taipei）**：Claude Fable 5.2 与 GPT-6.2 Astra 于 03:49:29–03:58:54 检索，覆盖 2026-12-06 12:33 至 12-09 03:58:54；Gemini 4 Carbon 与 Gemini 4 Neon 于约 03:34–03:46:18 检索，GitHub 创建日期覆盖 12/03–12/09、更新日期覆盖 12/01–12/09，并复扫 12/06–12/09；GLM-5.4、Claude Opus 5.6 与 8848 于 03:34:48–04:03:03 检索，GitHub 创建/更新时间覆盖 12/06–12/09（比上一成功检查点早 52 小时 33 分）。六个模型组均完成检查；Gemini 4 Carbon 与 Gemini 4 Neon 零新增，GLM-5.4 新增 3 款，Claude Opus 5.6 按作者对测试路由的明确自述收录 1 款。
 
 ## 一览
+
+**2026-12-10** 新增 7 款、7 个新仓库：Claude Fable 5.2 五款（BLIGHT、Pocketling、Pocketling 2、Ashgate、O Tannenbonk）、GPT-6.2 Astra 一款（Feline havoc）及 Gemini 4 Neon 一款（HYPER PING PONG）。新增的七个作者试玩页均返回 HTTP 200，仅核验可访问性，未逐款完整游玩；Gemini 4 Carbon、GLM-5.4 与 Claude Opus 5.6 零新增。8848 仍未找到公开源码。
+
+**2026-12-10 检索记录（Asia/Taipei）**：Claude Fable 5.2 与 GPT-6.2 Astra 于 04:17:45–04:27:49 检索，分别从 12/09 03:58:54 检查点回溯至 12/07 03:58:54，并续查至 04:27:49；GitHub 创建/推送日期查询覆盖 12/06–12/10 UTC，复核作者帖和游戏合集。Fable 新增 5 款，Astra 新增 1 款。Gemini 4 Carbon 与 Gemini 4 Neon 约于 04:12:13–04:29 检索，分别覆盖 12/07 03:46:18–12/10 04:29；Carbon 零新增，Neon 新增 1 款，另核对模型归属与合集更新。GLM-5.4 与 Claude Opus 5.6 于 04:06:39–04:12:40 检索，分别覆盖 12/07 04:03:03–12/10 04:12:40；两组零新增。Anthropic 官方[模型状态表](https://platform.claude.com/docs/en/about-claude/model-deprecations)截至 04:12:40 仍未列 Opus 5.6；既有作者自标测试路由记录保持原口径。《8848》专项检查至 04:12:40，未找到公开源码；GitHub 搜索遇限流后通过作者/组织公开仓库清单、精确网址及网页/X 搜索补查。
 
 | 作品 | 仓库 | 主语言 | 渲染 / 框架 | 构建 | 交付形态 | 素材来源 | 生成规模与成本 | 模型归属 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -252,6 +256,14 @@
 | Calypso City — Episode 1: Duchess（GLM-5.4 版） | KostiKoNeuro/minimax-m4-vs-glm-5-4 | JavaScript | Three.js 0.160 + WebGL | 无构建 | 静态网页；游戏源码及模块在 `2-gta/glm/` | Kenney CC0 模型；Google Fonts | 作者模型对照项目的 GLM-5.4 版本；README 说明游戏内未手工改码 | GLM-5.4 |
 | Cosmic Zoo（GLM-5.4 版） | KostiKoNeuro/minimax-m4-vs-glm-5-4 | JavaScript | Three.js r170 + WebGL | 无构建 | 单文件 `index.html` 与可读 `src/` | Poly Pizza 的 Quaternius CC0 动物模型；外星生物、纹理和声音由代码生成 | 作者模型对照项目的 GLM-5.4 版本；提供自由步行、导览与投喂模拟 | GLM-5.4 |
 | The Last Adventure | jannispkz/mc-the-last-adventure | Python | Minecraft Java 26.3 世界与 datapack | Python 生成脚本 | Minecraft 世界存档；复制至 `saves/` 或本地服务器 | Python 程序化构建方块与 datapack；无需手工摆放世界 | 作者 README 自述测试账号被路由至 “Claude Opus 5.6 / next”；保留为作者归属声明 | Claude Opus 5.6 |
+
+| BLIGHT | xikhar/blight | JavaScript | Three.js 0.187 + WebGL | Vite 8.4.1 | GitHub Pages；本地 `npm install && npm run dev` | Tripo 生成的素材 | 作者说明 Fable 5.2 在 Blender 中为角色绑定并制作动画 | Claude Fable 5.2 |
+| Pocketling | kevintngo/pocketling | TypeScript | Three.js 0.187 + WebGL | Vite 8.4.1 | GitHub Pages；本地 `npm install && npm run dev` | 程序绘制与着色器；README 列 MIT 许可 | 作者 X 明确写明使用 Fable 5.2；README 描述孵化和虚拟宠物照料循环 | Claude Fable 5.2 |
+| Pocketling 2 | kevintngo/pocketling2 | TypeScript | Three.js 0.187 + WebGL | Vite 8.4.1 | GitHub Pages；本地 `npm install && npm run dev` | 程序化场景、宠物模型和饰品 | 作者 X 明确写明使用 Fable 5.2；README 有照料、成长等级与徽章系统 | Claude Fable 5.2 |
+| Ashgate | kevintngo/ashgate | TypeScript | Three.js 0.187 + WebGL | Vite | GitHub Pages；本地 `npm install && npm run dev` | 作者提供的视觉素材；README 列明素材来源 | 作者 X 明确写明用 Fable 5.2 制作科幻回合制 RPG | Claude Fable 5.2 |
+| O Tannenbonk | gkapusta/advent-of-slop-09-feline-havoc | TypeScript | Canvas 2D + CSS | Vite 8.3.8 | GitHub Pages；本地 `pnpm install && pnpm dev` | 浏览器合成音效 | README 明确标注 Claude Fable 5.2；单次会话实现物理文字猫游戏 | Claude Fable 5.2 |
+| Feline havoc | stared/advent-of-slop-09-feline-havoc | TypeScript | SVG + HTML/CSS + Web Audio | Vite 8.3.8 | 浏览器游戏；本地 `pnpm install && pnpm dev` | SVG 绘图与浏览器合成音效 | README 明确记载 Codex 使用 GPT-6.2 Astra 构建并进行桌面、手机测试 | GPT-6.2 Astra |
+| HYPER PING PONG — 3D Pro Table Tennis | danjitosaka/hyper-ping-pong | HTML | Three.js 0.170 + WebGL | 无构建 | 单文件 `index.html`；直接打开或运行 `python -m http.server 8000` | 程序生成球台材质并用 Web Audio 合成音效 | 作者 X 明确写明使用 Gemini 4 Neon 与 Google Antigravity | Gemini 4 Neon |
 
 ## 交付形态与平台
 

@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**249 款游戏与交互体验 · 172 款有浏览器试玩链接 · 附录另有 28 款**
+**255 款游戏与交互体验 · 177 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,11 +12,11 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（61 款）](#五claude-fable-52-新作61-款)
+- [五、Claude Fable 5.2 新作（65 款）](#五claude-fable-52-新作65-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
 - [七、Gemini 4 Carbon 作品（5 款）](#七gemini-4-carbon-作品5-款)
-- [八、Gemini 4 Neon 作品（32 款）](#八gemini-4-neon-作品32-款)
+- [八、Gemini 4 Neon 作品（34 款）](#八gemini-4-neon-作品34-款)
 - [九、GLM-5.4 作品（11 款）](#九glm-54-作品11-款)
 - [十、Claude Opus 5.6 作品（1 款）](#十claude-opus-56-作品1-款)
 - [十一、值得收藏的社区合集](#十一值得收藏的社区合集)
@@ -151,7 +151,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（61 款）
+## 五、Claude Fable 5.2 新作（65 款）
 
 ### 开放世界与恐怖对照
 
@@ -238,6 +238,10 @@
 | 245 · **Pocketling 2** | 喂养、清洁、逗玩并自定义宠物，提升亲密等级并收集徽章。 | [试玩](https://kevintngo.github.io/pocketling2/) · [源码](https://github.com/kevintngo/pocketling2) · [作者模型说明](https://x.com/kevin_t_ngo/status/2130424840687636499) |
 | 246 · **Ashgate** | 在夜间反应堆关卡中进行回合制战斗，击败三种敌人与首领。 | [试玩](https://kevintngo.github.io/ashgate/) · [源码](https://github.com/kevintngo/ashgate) · [作者模型说明](https://x.com/kevin_t_ngo/status/2130441103069634673) |
 | 247 · **O Tannenbonk** | 扮演文字猫，在人类回家前用物理摆动摘下圣诞树挂饰。 | [试玩](https://gkapusta.github.io/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/gkapusta/advent-of-slop-09-feline-havoc#readme) |
+| 250 · **Black Tide Planet** | 找齐五件飞船部件并守住残骸 45 秒修复飞船，在黑潮吞噬星球前逃离。 | [试玩](https://jjguai166.github.io/black-tide-planet/) · [源码与项目说明](https://github.com/jjguai166/black-tide-planet/blob/main/docs/doc.html) · [模型与运行说明](https://github.com/jjguai166/black-tide-planet#readme) |
+| 251 · **Feline Havoc** | 扮演猫咪沿圣诞树攀爬，在人类回家前摘下挂饰、抢分并争取爬到星星顶端。 | [试玩](https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc#readme) |
+| 252 · **Seven lives** | 控制猫咪在房间内跳跃、撞倒物品并稳定落地，在七条命用完前尽量拿高分。 | [试玩](https://bkotrys.github.io/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/bkotrys/advent-of-slop-09-feline-havoc#readme) |
+| 253 · **Token Funk** | 跟着机器人合唱节拍按四条音轨击中下落文字，也可自由即兴演奏。 | [试玩](https://jakozaur.github.io/advent-of-slop-10-musical-instrument/) · [源码与模型说明](https://github.com/jakozaur/advent-of-slop-10-musical-instrument#readme) |
 
 ### 附：同款对照中的 Claude Opus 5.5 版本（6 款）
 
@@ -335,7 +339,7 @@
 | 222 · **Apex Lap（Gemini 4 Carbon 版）** | 驾驶 Helion RS-7 在 Sundial Autodrome 进行计时赛，也可挑战 AI 车手。 | [试玩](https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/) · [源码与运行说明](https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender#readme) |
 | 234 · **Tiny Glade** | 搭建中世纪小景观，铺路筑墙并自由漫步欣赏。 | [试玩](https://cdn.firetable.tech/file/tiny-glade-aaa.html) · [源码](https://github.com/FireTable/tiny-glade#readme) |
 
-## 八、Gemini 4 Neon 作品（32 款）
+## 八、Gemini 4 Neon 作品（34 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -372,6 +376,13 @@
 | 228 · **Neon Coaster XR** | 在霓虹夜城与魔导城堡两条 VR 过山车轨道中骑乘、射击施法并挑战四种模式。 | [源码与运行说明](https://github.com/Boulea7/neon-coaster-xr#readme)<br>`cd game && npm install && npm run dev`；另提供 PICO 离线 APK |
 | 229 · **Haruko Waits**（Gemini 4 Neon 参与优化） | 在第一人称心理冒险中探索房间、调查异常并完成谜题，推进故事。 | [源码与运行说明](https://github.com/deqwreew-oss/haruko-waits#readme)<br>`python -m http.server 8000` |
 | 249 · **HYPER PING PONG — 3D Pro Table Tennis** | 用鼠标或触控挥拍对战四档 AI，参加五局制赛或连续拉锯。 | [试玩](https://danjitosaka.github.io/hyper-ping-pong/) · [源码](https://github.com/danjitosaka/hyper-ping-pong) · [作者模型说明](https://x.com/DanjiTosaka/status/2129259310886580311) |
+
+### 本轮补录
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 254 · **Project Meridian**（Gemini 4 Neon、GPT-6.2 Astra 与 Claude Opus 5.5 协作） | 经营文明从远古发展到现代，通过征服、太空飞行、经济或文化胜利达成目标。 | [试玩](https://project-meridian-11s.pages.dev/) · [源码与 About 模型说明](https://github.com/Jdiller-86/project-meridian) · [源码运行说明](https://github.com/Jdiller-86/project-meridian#readme) |
+| 255 · **Your Mug Is Now a Game**（Gemini 4 Neon 与 Nano Banana 3 协作） | 操纵拟人杯子跳过平台、收集星星并抵达终点，途中切换不同材质风格。 | [源码与游戏报告](https://github.com/artem-kaseka/nbt-style-swap/blob/main/REPORT.md) · [About 模型说明](https://github.com/artem-kaseka/nbt-style-swap)<br>本地 `npm install && npm run dev` |
 
 ## 九、GLM-5.4 作品（11 款）
 

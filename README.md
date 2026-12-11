@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**255 款游戏与交互体验 · 177 款有浏览器试玩链接 · 附录另有 28 款**
+**258 款游戏与交互体验 · 179 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -383,6 +383,9 @@
 | --- | --- | --- |
 | 254 · **Project Meridian**（Gemini 4 Neon、GPT-6.2 Astra 与 Claude Opus 5.5 协作） | 经营文明从远古发展到现代，通过征服、太空飞行、经济或文化胜利达成目标。 | [试玩](https://project-meridian-11s.pages.dev/) · [源码与 About 模型说明](https://github.com/Jdiller-86/project-meridian) · [源码运行说明](https://github.com/Jdiller-86/project-meridian#readme) |
 | 255 · **Your Mug Is Now a Game**（Gemini 4 Neon 与 Nano Banana 3 协作） | 操纵拟人杯子跳过平台、收集星星并抵达终点，途中切换不同材质风格。 | [源码与游戏报告](https://github.com/artem-kaseka/nbt-style-swap/blob/main/REPORT.md) · [About 模型说明](https://github.com/artem-kaseka/nbt-style-swap)<br>本地 `npm install && npm run dev` |
+| 256 · **WebSweeper**（Claude Fable 5.2） | 玩扫雷并查看每格地雷概率，也可让求解器替你走下一步。 | [试玩](https://mrybok.github.io/SlopSweeper/) · [源码与模型说明](https://github.com/mrybok/SlopSweeper/blob/main/README.md) |
+| 257 · **The Starry Night — Living 3D World**（Gemini 4 Neon） | 骑行探索《星夜》风格的山谷，发现六处地标并游览动态夜景。 | [试玩](https://the-starry-night-living-3d-world.ai.studio) · [源码与模型说明](https://github.com/RahulNaugariya/starry-night-3d-world#ai-development-attribution) |
+| 258 · **Quadrillion Carrots Coop**（社区联机 Mod；GPT-6.2 Astra 与 Gemini 4 Neon 协作） | 为原作加入最多 16 人合作农场；需 Windows 版《Quadrillion Carrots》Build 27146853。 | [源码、模型分工与安装说明](https://github.com/xDVitxD/Quadrillion-Carrots-Coop#readme) |
 
 ## 九、GLM-5.4 作品（11 款）
 

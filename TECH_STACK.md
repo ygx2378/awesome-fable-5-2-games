@@ -1,6 +1,6 @@
 # Claude Fable 5.2、GPT-6.2 Astra、Gemini 4、GLM-5.4 与 Claude Opus 5.6 游戏技术栈对比
 
-173 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
+176 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
 
 **2026-11-24** 新增 3 款、3 个仓库：GPT-6.2 Astra 1 款、Gemini 4 Neon 2 款。Solar Drift 的浏览器试玩返回 HTTP 200；另两款按作者说明本地运行。
 
@@ -27,9 +27,13 @@
 
 ## 一览
 
+**2026-12-12** 新增 3 款、3 个新仓库：Claude Fable 5.2 的 WebSweeper、Gemini 4 Neon 的 The Starry Night — Living 3D World，以及由 GPT-6.2 Astra 与 Gemini 4 Neon 共同制作的 Quadrillion Carrots Coop 社区联机 Mod。两处浏览器试玩链接返回 HTTP 200，仅核验可访问性；Mod 需 Windows 原作 Build 27146853。Astra 无单模型新增；Gemini 4 Carbon、GLM-5.4 与 Claude Opus 5.6 零新增。目录现有 258 条、176 个仓库、179 条带试玩链接的作品。8848 仍无公开源码。
+
 **2026-12-11** 新增 6 款、6 个仓库：Claude Fable 5.2 四款（Black Tide Planet、Feline Havoc、Seven lives、Token Funk）与 Gemini 4 Neon 两款（Project Meridian、Your Mug Is Now a Game）。Project Meridian 同时明确披露 GPT-6.2 Astra 与 Claude Opus 5.5，Your Mug 还披露 Nano Banana 3；按作者说明记录全部模型。五个公开试玩链接均返回 HTTP 200，仅核验可访问性，未完整游玩；Your Mug 提供本地运行方式、没有公开试玩页。Gemini 4 Carbon、GLM-5.4 与 Claude Opus 5.6 零新增；Astra 没有单独归属的新作。8848 仍未找到公开源码。
 
 **2026-12-10** 新增 7 款、7 个新仓库：Claude Fable 5.2 五款（BLIGHT、Pocketling、Pocketling 2、Ashgate、O Tannenbonk）、GPT-6.2 Astra 一款（Feline havoc）及 Gemini 4 Neon 一款（HYPER PING PONG）。新增的七个作者试玩页均返回 HTTP 200，仅核验可访问性，未逐款完整游玩；Gemini 4 Carbon、GLM-5.4 与 Claude Opus 5.6 零新增。8848 仍未找到公开源码。
+
+**2026-12-12 检索记录（Asia/Taipei）**：Claude Fable 5.2 与 GPT-6.2 Astra 从 12/11 02:45 检查点续查，并至少回溯至 12/09 02:45；GitHub 创建/推送查询覆盖 12/07–12/12 UTC，结合 README、提交、游戏合集与作者讨论。搜索于 02:41:58–02:51:13，候选源与索引延迟回核至 05:23；Fable 新增 WebSweeper，Astra 无单模型新增。Gemini 4 Carbon 与 Neon 从 12/11 02:47 续查并回溯至 12/09 02:47，GitHub 创建/更新时间查询覆盖 12/07–12/12 UTC；搜索于 02:36:17–02:44:15，候选源与重叠窗口回核至 05:23；Carbon 零新增，Neon 新增 The Starry Night — Living 3D World，并与 Astra 协作新增 Quadrillion Carrots Coop。GLM-5.4 与 Claude Opus 5.6 从 12/11 02:46:25 续查并回溯至 12/09 02:46:25；GitHub 精确版本创建/推送查询覆盖 12/07–12/12 UTC，于 02:38:10–02:44:58 搜索，均零新增；Anthropic 官方模型状态表仍未列 Opus 5.6。8848 专项于 05:17–05:18 检查 Perplexity 官方组织、作者同名公开账号与 8848/Everest/试玩网址关键词，仍未找到源码；原帖只标注 Fable 5.2 与 Gemini Neon。六组扫描完成；WebSweeper 与 Starry Night 的试玩页 HTTP 200 仅表明可访问，未完整游玩。
 
 **2026-12-11 检索记录（Asia/Taipei）**：Claude Fable 5.2 与 GPT-6.2 Astra 于 02:35–02:45 检索，各从 12/10 04:27:49 检查点回溯至少 48 小时至 12/08 04:27:49，并续查至 02:45；Fable 新增四款，Astra 未发现单独归属的新作。Gemini 4 Carbon 与 Gemini 4 Neon 于 02:36–02:47，分别从 12/10 04:29 检查点回溯至 12/08 04:29，并续查至 02:47；Carbon 零新增，Neon 新增两款，其中 Project Meridian 明确列出 Neon、GPT-6.2 Astra 与 Claude Opus 5.5。Project Meridian 最后更新时间为 12/10 02:36（Asia/Taipei），落在索引延迟重叠窗口，作为迟到索引补录；Your Mug Is Now a Game 于 12/10 晚创建。GLM-5.4 与 Claude Opus 5.6 于 02:38–02:46:25，分别从 12/10 04:12:40 检查点回溯至 12/08 04:12:40，并续查至 02:46:25；两组零新增。检索使用精确版本词、GitHub 仓库 README 与创建/推送日期、社区合集及作者来源；全部六款均核验了作者模型说明、游戏目标、源码和运行方式。8848 专项于 02:47–02:52 复核官方 `perplexityai` 组织的 65 个公开仓库、`aravindsrinivas` 账号的 34 个公开仓库及作者/游戏关键词；仍未找到源码。GitHub 仓库搜索接口遇 403 限流，已用公开账号仓库列表和网页/X 搜索补查；原帖仍只标注 Fable 5.2 与 Gemini Neon。
 
@@ -274,19 +278,22 @@
 | HYPER PING PONG — 3D Pro Table Tennis | danjitosaka/hyper-ping-pong | HTML | Three.js 0.170 + WebGL | 无构建 | 单文件 `index.html`；直接打开或运行 `python -m http.server 8000` | 程序生成球台材质并用 Web Audio 合成音效 | 作者 X 明确写明使用 Gemini 4 Neon 与 Google Antigravity | Gemini 4 Neon |
 | Project Meridian | Jdiller-86/project-meridian | TypeScript | PixiJS 8.9.2 + WebGL | pnpm workspace + Vite 6.1 | Cloudflare Pages；另有 Windows/Linux 构建；本地 `pnpm install && pnpm dev` | 作者称美术、代码和音乐均由模型生成 | About 明确列出 Gemini 4 Neon、GPT-6.2 Astra 与 Claude 5.5 Opus；4X 回合制策略游戏 | Gemini 4 Neon; GPT-6.2 Astra; Claude Opus 5.5 |
 | Your Mug Is Now a Game | artem-kaseka/nbt-style-swap | TypeScript | Canvas 2D + Web Audio | Vite 6.2 | 本地 `npm install && npm run dev`；没有公开试玩页 | 作者说明 Nano Banana 3 生成美术素材，游戏音效由 Web Audio 合成 | About 与报告明确披露 Gemini 4 Neon 负责规划、Nano Banana 3 负责美术；2D 平台跳跃目标为抵达终点并收集星星 | Gemini 4 Neon; Nano Banana 3 |
+| WebSweeper | mrybok/SlopSweeper | TypeScript | Svelte 5 + TypeScript | Vite | GitHub Pages；本地 `pnpm install && pnpm dev` | 求解器、棋盘与界面由代码实现；使用 Font Awesome 地雷图标 | README 明确说明当前重写版本由 Claude Code 中的 Claude Fable 5.2 编写 | Claude Fable 5.2 |
+| The Starry Night — Living 3D World | RahulNaugariya/starry-night-3d-world | TypeScript | React 19 + Three.js 0.187 + WebGL | Vite 8.3.0 | AI Studio 浏览器试玩；本地 `npm install && npm run dev` | Three.js 程序几何、GLSL 着色器与 Web Audio | README 明确列出 Gemini 4 Neon；骑行探索并发现六处地标 | Gemini 4 Neon |
+| Quadrillion Carrots Coop | xDVitxD/Quadrillion-Carrots-Coop | C# | Unity IL2CPP + BepInEx | .NET SDK 8+；也提供预编译 Release | Windows Mod；需《Quadrillion Carrots》Build 27146853；支持 Steam P2P、LAN 与 Internet 联机 | 原游戏素材；本仓库提供多人同步 Mod | README 逐项说明 ChatGPT 6.2 Astra 开发联机与同步核心，Gemini 4 Neon 扩展功能；按模型版本标为 GPT-6.2 Astra 与 Gemini 4 Neon | GPT-6.2 Astra; Gemini 4 Neon |
 
 ## 交付形态与平台
 
-按主要交付形态归类，以下前三项合计 248 款；最后一项是跨平台补充统计。单文件网页也可能由构建工具产出。网页多文件组新增 DEAD SUMMER、SNOWBRAWL、Sky Escape Runner 的三个模型版本、Horizon Run 两个版本、GridRunner、《The Long Way Home》、Calypso City 与 Cosmic Zoo；工程化组新增 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian 与 Your Mug Is Now a Game；单文件组新增 Black Tide Planet、Emberwick、GLM-5.4 的四款作品、《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade 与 TUBE RUSH。
+按主要交付形态归类，以下前三项合计 257 款；最后一项是跨平台补充统计。单文件网页也可能由构建工具产出。网页多文件组新增 DEAD SUMMER、SNOWBRAWL、Sky Escape Runner 的三个模型版本、Horizon Run 两个版本、GridRunner、《The Long Way Home》、Calypso City 与 Cosmic Zoo；工程化组新增 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian、Your Mug Is Now a Game、WebSweeper 与 The Starry Night — Living 3D World；单文件组新增 Black Tide Planet、Emberwick、GLM-5.4 的四款作品、《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade 与 TUBE RUSH。
 
-- **单文件网页交付（65 款）**：包括单文件 HTML，以及 Emberwick 的 `index.html`、The Crocodile Dentist 的 SVG 和《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade 与 TUBE RUSH。
+- **单文件网页交付（67 款）**：包括单文件 HTML，以及 Emberwick 的 `index.html`、The Crocodile Dentist 的 SVG 和《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade 与 TUBE RUSH。
 - **无构建但多文件（87 款）**：包括 Red Clay Chase、Brushwild、UNWRITTEN、Beatbound、三款卡丁车、《Atlantis》、Dusk Depths、Port Azure、Token Burn 的五款网页游戏、Rolling Rob 3D high 版、Solmara、Last Light、DEAD SUMMER、SNOWBRAWL、Sky Escape Runner 的三个模型版本、Horizon Run 两个版本、GridRunner、《The Long Way Home》、Calypso City 与 Cosmic Zoo。
-- **其余工程化构建（96 款）**：本轮加入 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian 与 Your Mug Is Now a Game；另有 StoneRoot、Firefly Jar、Minecraft by Neon、AI-GD 1.0、TerraFlight VR、NeonCoast、Sunbreak、Cretacea Unity 项目及 Token Burn 的 11 款 CLI 游戏。
-- **提供浏览器以外交付（52 款）**：另含 StoneRoot、NeonCoast、Sunbreak、Cretacea Unity、MUFFLED、Moon in Conflict、Neon Coaster XR、Templo do Véu、The Last Adventure 以及 Token Burn 的 11 款命令行作品。
+- **其余工程化构建（103 款）**：本轮加入 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian、Your Mug Is Now a Game、WebSweeper 与 The Starry Night — Living 3D World；另有 StoneRoot、Firefly Jar、Minecraft by Neon、AI-GD 1.0、TerraFlight VR、NeonCoast、Sunbreak、Cretacea Unity 项目及 Token Burn 的 11 款 CLI 游戏。
+- **提供浏览器以外交付（53 款）**：另含 StoneRoot、NeonCoast、Sunbreak、Cretacea Unity、MUFFLED、Moon in Conflict、Neon Coaster XR、Templo do Véu、The Last Adventure 以及 Token Burn 的 11 款命令行作品和 Quadrillion Carrots Coop 联机 Mod。
 
 ## 素材来源谱系
 
-从「零外部素材」到「大量第三方资产」，这 248 款覆盖不同的素材路线：
+从「零外部素材」到「大量第三方资产」，这 257 款覆盖不同的素材路线：
 
 1. **纯代码生成** — SUBLEVEL 07（着色器画积水与锈迹、Web Audio 合成 18 个音效）、TukTuk、NEON RUNNER、MOTHLIGHT。体积最小（131 KB ~ 数百 KB），加载最快。
 2. **代码生成 + 脚本建模** — Tidebell 四件套用 Blender Python 脚本生成 48 个模型；Harvest Standoff 用 Blender 脚本雕十名角色。

@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**266 款游戏与交互体验 · 186 款有浏览器试玩链接 · 附录另有 28 款**
+**266 款游戏与交互体验 · 187 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -393,7 +393,7 @@
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
 | 254 · **Project Meridian**（Gemini 4 Neon、GPT-6.2 Astra 与 Claude Opus 5.5 协作） | 经营文明从远古发展到现代，通过征服、太空飞行、经济或文化胜利达成目标。 | [试玩](https://project-meridian-11s.pages.dev/) · [源码与 About 模型说明](https://github.com/Jdiller-86/project-meridian) · [源码运行说明](https://github.com/Jdiller-86/project-meridian#readme) |
-| 255 · **Your Mug Is Now a Game**（Gemini 4 Neon 与 Nano Banana 3 协作） | 操纵拟人杯子跳过平台、收集星星并抵达终点，途中切换不同材质风格。 | [源码与游戏报告](https://github.com/artem-kaseka/nbt-style-swap/blob/main/REPORT.md) · [About 模型说明](https://github.com/artem-kaseka/nbt-style-swap)<br>本地 `npm install && npm run dev` |
+| 255 · **Your Mug Is Now a Game**（Gemini 4 Neon 与 Nano Banana 3 协作） | 操纵拟人杯子跳过平台、收集星星并抵达终点，途中切换不同材质风格。 | [试玩](https://aiarcade.games/play/your-mug) · [源码与游戏报告](https://github.com/artem-kaseka/nbt-style-swap/blob/main/REPORT.md) · [About 模型说明](https://github.com/artem-kaseka/nbt-style-swap)<br>本地 `npm install && npm run dev` |
 | 256 · **WebSweeper**（Claude Fable 5.2） | 玩扫雷并查看每格地雷概率，也可让求解器替你走下一步。 | [试玩](https://mrybok.github.io/SlopSweeper/) · [源码与模型说明](https://github.com/mrybok/SlopSweeper/blob/main/README.md) |
 | 257 · **The Starry Night — Living 3D World**（Gemini 4 Neon） | 骑行探索《星夜》风格的山谷，发现六处地标并游览动态夜景。 | [试玩](https://the-starry-night-living-3d-world.ai.studio) · [源码与模型说明](https://github.com/RahulNaugariya/starry-night-3d-world#ai-development-attribution) |
 | 258 · **Quadrillion Carrots Coop**（社区联机 Mod；GPT-6.2 Astra 与 Gemini 4 Neon 协作） | 为原作加入最多 16 人合作农场；需 Windows 版《Quadrillion Carrots》Build 27146853。 | [源码、模型分工与安装说明](https://github.com/xDVitxD/Quadrillion-Carrots-Coop#readme) |
@@ -562,5 +562,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **试玩核验**只检查页面能否打开，完整游玩流程未逐款验证。
 - **aiarcade 巡检**：2026-12-01 复查站点 130 个在线试玩页，无新增可补入主榜的链接（新增 2 页中 1 页为 #190 的镜像页），附录新增 1 款站点独占作品《我們的小小星球》。
 - **aiarcade 巡检**：2026-12-06 复查站点 138 个在线试玩页，新增 2 页均不属于清单待补的 70 款作品，主榜试玩链接数不变，附录新增 2 款站点独占作品《刘季权的世界·重庆山城》《MIRE — THE LIVING NIGHTMARE》。
+- **aiarcade 巡检**：2026-12-14 复查站点 172 个在线试玩页，新增 21 页中仅 #255《Your Mug Is Now a Game》一款属于清单待补作品（页内 `codeRepository` 与作者 credits 均为 artem-kaseka/nbt-style-swap），已补入试玩链接并实测 HTTP 200；其余 20 页均为清单内已有试玩链接作品的镜像页，附录无新增。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

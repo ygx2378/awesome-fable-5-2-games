@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**274 款游戏与交互体验 · 192 款有浏览器试玩链接 · 附录另有 28 款**
+**284 款游戏与交互体验 · 199 款有浏览器试玩链接 · 附录另有 28 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -15,9 +15,9 @@
 - [五、Claude Fable 5.2 新作（67 款）](#五claude-fable-52-新作67-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
-- [七、GPT-6.3 Astra 作品（10 款）](#七gpt-63-astra-作品10-款)
+- [七、GPT-6.3 Astra 作品（18 款）](#七gpt-63-astra-作品18-款)
 - [八、Gemini 4 Carbon 作品（5 款）](#八gemini-4-carbon-作品5-款)
-- [九、Gemini 4 Neon 作品（37 款）](#九gemini-4-neon-作品37-款)
+- [九、Gemini 4 Neon 作品（39 款）](#九gemini-4-neon-作品39-款)
 - [十、GLM-5.4 作品（12 款）](#十glm-54-作品12-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
@@ -332,7 +332,7 @@
 | --- | --- | --- |
 | 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
 
-## 七、GPT-6.3 Astra 作品（10 款）
+## 七、GPT-6.3 Astra 作品（18 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -346,6 +346,14 @@
 | 271 · **Breakwater** | 在北大西洋中继站击退无人机，恢复通信、通过停电挑战或坚持无尽生存模式。 | [试玩](https://rezait00.github.io/breakwater/) · [源码与任务说明](https://github.com/RezAIT00/breakwater#readme) · [作者模型说明](https://x.com/RezAIT00/status/2131490871396663501) |
 | 272 · **Wreck City** | 驾驶六轮装甲拆除车摧毁滨水市区，在两分钟 Rush 模式冲击最高破坏分。 | [模型归属](https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon#open-the-builds) · [源码与运行说明](https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon/blob/main/builds/2-destruction-game/gpt-6.3-astra/README.md) |
 | 274 · **Interstellar Tars** | 在旋转中的 Endurance 空间站手动对准飞船、匹配转速并完成硬对接，救回舱内人员。 | [作者模型说明](https://x.com/looper_in_time/status/2132028190524621077) · [试玩](https://sepehr071.github.io/interstellar-tars/) · [源码](https://github.com/sepehr071/interstellar-tars) |
+| 275 · **Cosmic Pinball** | 发射弹珠并控制两侧挡板，在三颗球用完前尽量得分。 | [试玩](https://techkwon.github.io/gpt63-oneshot-bench/results/pinball/) · [源码、模型说明与提示词](https://github.com/techkwon/gpt63-oneshot-bench#readme) |
+| 276 · **NEON RUSH — Nova City Circuit** | 驾驶飞行器跑完霓虹城市赛道的三圈计时赛，使用加速并刷新成绩。 | [试玩](https://techkwon.github.io/gpt63-oneshot-bench/results/racing/) · [源码、模型说明与提示词](https://github.com/techkwon/gpt63-oneshot-bench#readme) |
+| 277 · **失重快递 · Zero-G Parcel** | 借助扶手穿过移动货架与旋转闸门，把易碎箱对准 05 号卡槽完成签收。 | [Windows 下载](https://github.com/Ali-Aria/zero-g-parcel/releases/tag/v1.0.0) · [源码与运行说明](https://github.com/Ali-Aria/zero-g-parcel#readme) · [模型归属](https://github.com/Ali-Aria/gpt-6.3-astra-game-demos#readme) |
+| 278 · **墙上的末班车 · NIGHTLINK 07** | 接上六位乘客，选择线路并驾驶磁悬浮列车停靠 463 米高的天际站。 | [Windows 下载](https://github.com/Ali-Aria/nightlink-07/releases/latest) · [源码与运行说明](https://github.com/Ali-Aria/nightlink-07#readme) · [模型归属](https://github.com/Ali-Aria/gpt-6.3-astra-game-demos#readme) |
+| 279 · **暮湾 · Sunset Run** | 沿 14.8 公里的海岸公路驾驶，并挑战八段路程或开启巡航。 | [Windows 下载](https://github.com/Ali-Aria/sunset-run/releases/tag/v1.1.0) · [源码与运行说明](https://github.com/Ali-Aria/sunset-run#readme) · [模型归属](https://github.com/Ali-Aria/gpt-6.3-astra-game-demos#readme) |
+| 280 · **Canicas · Caos en caída libre** | 把玩家名字变成弹珠参加障碍赛，也可参加四张地图的积分锦标赛。 | [试玩](https://banegas.dev/juegos/canicas-astra/) · [源码与模型说明](https://github.com/dbanegasl/banegasdev-canicas-astra#readme) |
+| 281 · **Midnight Shift**（GPT-6.2 Astra 与 GPT-6.3 Astra 协作） | 在东京夜街自由漂移，或选择赛道与两名电脑车手竞速。 | [试玩](https://zhenzhenliu-propel.github.io/midnight-shift/) · [源码与作者模型说明](https://github.com/zhenzhenliu-propel/midnight-shift#readme) |
+| 282 · **PulseCore（GPT-6.3 Astra 版）** | 操纵炮塔抵御敌人波次，用 EMP 冲击波争取更高分。 | [试玩](https://mitfleg.github.io/pulsecore-ai-battle/gpt-6.3-astra/) · [源码与双模型对照说明](https://github.com/mitfleg/pulsecore-ai-battle#readme) |
 
 ## 八、Gemini 4 Carbon 作品（5 款）
 
@@ -357,7 +365,7 @@
 | 222 · **Apex Lap（Gemini 4 Carbon 版）** | 驾驶 Helion RS-7 在 Sundial Autodrome 进行计时赛，也可挑战 AI 车手。 | [试玩](https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/) · [源码与运行说明](https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender#readme) |
 | 234 · **Tiny Glade** | 搭建中世纪小景观，铺路筑墙并自由漫步欣赏。 | [试玩](https://cdn.firetable.tech/file/tiny-glade-aaa.html) · [源码](https://github.com/FireTable/tiny-glade#readme) |
 
-## 九、Gemini 4 Neon 作品（37 款）
+## 九、Gemini 4 Neon 作品（39 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -407,6 +415,8 @@
 | 262 · **AI Girls Silicon Valley HQ · 硅谷双层 AI 总部**（Gemini 4 Neon 与 Nano Banana 3 协作） | 操控五名 AI 角色在双层总部穿行，并在玻璃桥对战中击破对手三层护盾。 | [试玩](https://fanhhh1103.github.io/ai-girls-silicon-valley-hq/) · [源码与模型说明](https://github.com/fanhhh1103/ai-girls-silicon-valley-hq#readme) |
 | 265 · **GHOSTWIRE // PROTOCOL** | 潜入企业网络、破解防线并避开防守程序，完成八幕网络间谍行动。 | [试玩](https://blackfish-defended.com/play/ghostwire/) · [源码与模型说明](https://github.com/darkfibr/ghostwire-protocol#readme) |
 | 273 · **TITAN-9 // 3D City Destruction** | 驾驶装甲拆除车摧毁市区建筑，在两分钟 Blitz 挑战中争取最高破坏分。 | [模型归属](https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon#open-the-builds) · [源码与运行说明](https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon/blob/main/builds/2-destruction-game/gemini-4-neon/README.md) |
+| 283 · **PulseCore（Gemini 4 Neon 版）** | 操纵炮塔抵御敌人波次，用 EMP 冲击波争取更高分。 | [试玩](https://mitfleg.github.io/pulsecore-ai-battle/antigravity/) · [源码与双模型对照说明](https://github.com/mitfleg/pulsecore-ai-battle#readme) |
+| 284 · **SOLARIS N°4**（Gemini 4 Neon 与 Nano Banana 3 协作） | 发射弹珠并控制挡板，在机械装饰主题的弹珠台上累积分数。 | [试玩](https://bigal1486.github.io/solaris-pinball/) · [源码与 About 模型说明](https://github.com/BigAL1486/solaris-pinball) |
 
 ## 十、GLM-5.4 作品（12 款）
 

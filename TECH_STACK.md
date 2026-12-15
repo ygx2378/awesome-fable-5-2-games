@@ -1,6 +1,17 @@
 # Claude Fable 5.2、GPT-6.2 Astra、GPT-6.3 Astra、Gemini 4、GLM-5.4 与 Claude Opus 5.6 游戏技术栈对比
 
-198 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
+224 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
+
+**2026-12-16 新增 37 款、26 个新仓库（Asia/Taipei）**。六个模型组均完成检索，新增记录包含同仓独立版本与明确披露的协作。28 个浏览器试玩链接返回 HTTP 200，覆盖性仅限页面可访问性，未逐款完整游玩。其余作品提供源码运行或下载说明。
+
+- Claude Fable 5.2 从 12/15 07:07:09 检查点续查。最终 GitHub 检索于 02:43:17–02:43:26，新增 4 条。
+- GPT-6.3 Astra 从 12/15 07:07:09 检查点续查。最终 GitHub 检索于 02:43:17–02:43:27，新增 21 条。
+- Gemini 4 Carbon 从 12/15 06:34:56 检查点续查。最终 GitHub 检索于 02:43:17–02:43:23，新增 8 条。
+- Gemini 4 Neon 从 12/15 06:40:43 检查点续查。最终 GitHub 检索于 02:43:23–02:43:31，新增 3 条。
+- GLM-5.4 从 12/15 06:40:55 检查点续查。最终 GitHub 检索于 02:43:26–02:43:42，新增 2 条。覆盖 GLM-5.4、GLM 5.4、GLM5.4。
+- Claude Opus 5.6 从 12/15 06:40:55 检查点续查。最终 GitHub 检索于 02:43:27–02:43:35，新增 0 条。Anthropic 官方模型目录与新闻页仍未确认公开发布，作者明确版本及源码检查后零新增。
+
+检索覆盖 GitHub 创建与推送日期 12/12 UTC 至本轮检查时间，包含至少 48 小时重叠。按模型关键词、游戏描述与开发主题检索，复核 43gg、Frontier Games、模型对照合集等原作者源码。8848 专项复查 Perplexity 组织、同名账号及 8848、Everest、everest.pplx.app 线索，仍未找到可核验的游戏源码。
 
 **2026-11-24** 新增 3 款、3 个仓库：GPT-6.2 Astra 1 款、Gemini 4 Neon 2 款。Solar Drift 的浏览器试玩返回 HTTP 200；另两款按作者说明本地运行。
 
@@ -325,19 +336,56 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | PulseCore（GPT-6.3 Astra 版） | mitfleg/pulsecore-ai-battle | HTML | HTML5 Canvas 2D + Web Audio | 无构建 | GitHub Pages；本地直接打开 `gpt-6.3-astra/index.html` | 单文件，无外部库 | README 区分 ChatGPT Work 的 GPT-6.3 Astra 版本与 Antigravity 版本 | GPT-6.3 Astra |
 | PulseCore（Gemini 4 Neon 版） | mitfleg/pulsecore-ai-battle | HTML | HTML5 Canvas 2D + Web Audio | 无构建 | GitHub Pages；本地直接打开 `antigravity/index.html` | 单文件，无外部库 | README 明确把 Antigravity 版本归给 Gemini 4 Neon | Gemini 4 Neon |
 | SOLARIS N°4 | BigAL1486/solaris-pinball | HTML | Canvas 2D + CSS | 无构建 | GitHub Pages；单文件源码 `index.html` | 17 张 Nano Banana 3 工作室照片 | GitHub About 与 HTML 标题明确标注 Gemini 4 Neon 和 Nano Banana 3；内含挡板、弹珠、计分与结束状态 | Gemini 4 Neon; Nano Banana 3 |
+| Lightlane | sergejf/lightlane | TypeScript | WebGL + Web Audio | npm | 浏览器游戏，本地 npm install && npm run dev | — | README 写明代码由 Claude Fable 5.2 编写 | Claude Fable 5.2 |
+| RustxCraft | ChroloxPC/RustxCraft | Rust | wgpu + Rust | Cargo | Windows x64 测试版；源码构建见 docs/native-client.md | — | README 将 Claude Fable 5.2 列为实现与文档开发助手 | Claude Fable 5.2 |
+| Bit by Bit | davisbuilds/bit-by-bit | JavaScript | HTML + CSS + SVG + JavaScript | 无构建 | 浏览器单页；直接打开 index.html | — | README 的 Model 表标注 Claude Fable 5.2 | Claude Fable 5.2 |
+| Neon Night Racer（Fable 版） | KostiKoNeuro/gemini-carbon-vs-fable-5-2 | HTML | HTML + Web Audio | 无构建 | 单文件浏览器游戏；打开 1-race/fable/index.html | — | README 同提示词对照表标注 Claude Fable 5.2 | Claude Fable 5.2 |
+| Project Aspera | carsonjan/project-aspera-playtest | JavaScript | WebGL 2 + JavaScript | 无构建 | GitHub Pages；两个原型分别在 docs/hollow-sea 和 docs/breakwater | — | DEVLOG 写明 Codex 使用 GPT-6.3 Astra 实现各轮原型 | GPT-6.3 Astra |
+| Slipstream 96 | rwrife/racing-game | GDScript | Godot 4.8 + WebGL 2 | Godot 4.8 | 浏览器试玩；源码为 Godot 项目 | — | README 明确 Astra 6.3 为 GPT-6.3 Astra | GPT-6.3 Astra |
+| Snake 3D · Paradise Islands | darkleon/snake3d-gpt-astra-6.3 | JavaScript | Three.js + WebGL | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 的 GPT 6.3 Astra usage 表与模型署名对应 | GPT-6.3 Astra |
+| KICK ARC | twfxlxy/kick-arc | HTML | HTML + Canvas / Web Audio | 无构建 | 单文件游戏；直接打开 index.html | — | README 明确 Built with GPT-6.3 Astra | GPT-6.3 Astra |
+| 3D Pinball: Space Cadet | M2tHane/space-cadet-pinball-astra | JavaScript | HTML5 Canvas + Web Audio | 无构建 | 静态网页；直接打开 index.html | — | README 标注 GPT-6.3 Astra 实现，Gemini 4 Neon 负责提示词设计与编排 | GPT-6.3 Astra; Gemini 4 Neon |
+| Hotwire Bay | KostiKoNeuro/hotwire-bay | JavaScript | WebGL + JavaScript + Web Audio | npm | 浏览器试玩；源码 npm install 后 npm run build | — | README 分别标注 GPT-6.3 Astra 制作视觉和 Claude Opus 5.5 编写逻辑 | GPT-6.3 Astra; Claude Opus 5.5 |
+| Night Dash | AKCodez/night-dash | HTML | HTML5 + Canvas | 无构建 | GitHub Pages；单页 index.html | — | README 明确 GPT-6.3 Astra 在 Codex 中制作 | GPT-6.3 Astra |
+| Cryptbound | keijiro/astra-cryptbound | C# | Unity | Unity 6000.7.0f1 | Unity 项目；打开 Assets/Main.unity 进入 Play Mode | — | README 的 Building Cryptbound with Codex 标注 GPT-6.3 Astra | GPT-6.3 Astra |
+| NEON OUROBOROS | benavt/neon-ouroboros | JavaScript | Canvas + Web Audio | npm 可选测试 | GitHub Pages；浏览器游戏 | — | README 标注 Codex 模型 gpt-6.3-astra | GPT-6.3 Astra |
+| Port Solana — 10 000 CE | RezAIT00/port-solana | JavaScript | Three.js + WebGL 2 | npm | GitHub Pages；本地静态服务或 npm run build | — | README 标注十个 GPT-6.3 Astra 代理实现，Claude Opus 5.5 编写任务并统筹审查 | GPT-6.3 Astra; Claude Opus 5.5 |
+| Whiteout | amirANBI/whiteout-survival-game | GDScript | Godot 4.4.1 | Godot | Windows / Android 构建；Godot 打开 source/Whiteout | — | README 明确开发使用 GPT 6.3 Astra API | GPT-6.3 Astra |
+| Pintsize GP | benc-uk/pintsize-gp | GDScript | Godot 4 + WebGL 2 | Godot 4.7.2 | 浏览器与 Windows 构建；Godot 打开 game/project.godot | — | README 写明 GPT Astra 6.3，模型 ID gpt-6.3-astra | GPT-6.3 Astra |
+| IRON DUSK | mamesiva64/iron-dusk | JavaScript | Three.js + WebGL 2 | 无构建 | GitHub Pages 浏览器游戏 | — | README 技术表标注 GPT-6.3-Astra 参与编码与测试 | GPT-6.3 Astra |
+| Midnight Tavern · 零时酒馆 | KaihuaTang/MidnightTavern.game | JavaScript | WebGL 2 + Web Audio | npm | GitHub Pages；Node.js 22 本地 npm run dev | — | README 标注编程、美术和音效由 GPT-6.3-Astra 制作 | GPT-6.3 Astra |
+| 镜夜序曲 · Nocturne | Summer-Ever/nocturne | JavaScript | WebGL 2 + Web Audio | npm | 离线单文件 Play.html；源码可用 npm run dev | — | README 明确由 GPT 6.3 Astra 制作 | GPT-6.3 Astra |
+| 月影麻雀 · Tsukikage Mahjong | foriver4725/TsukikageMahjong | HTML | HTML + JavaScript | Node.js 构建离线版 | GitHub Pages；可下载单体 HTML 离线运行 | — | README 标明由 GPT-6.3 Astra 制作原型 | GPT-6.3 Astra |
+| Ember Temple | mhjort/tomorrow-game-lab | TypeScript | Three.js + Vite + Rapier | pnpm | 浏览器试玩；源码 pnpm --filter ember dev | — | README 将 examples/ember 标为 GPT 6.3 Astra 制作 | GPT-6.3 Astra |
+| 啵啵汽水厂 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 GPT-6.3 Astra | GPT-6.3 Astra |
+| 飞跃雪线 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 GPT-6.3 Astra | GPT-6.3 Astra |
+| 绳界 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 GPT-6.3 Astra | GPT-6.3 Astra |
+| 双生绣 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 GPT-6.3 Astra | GPT-6.3 Astra |
+| Neon Night Racer（Carbon 版） | KostiKoNeuro/gemini-carbon-vs-fable-5-2 | HTML | HTML + Web Audio | 无构建 | 单文件浏览器游戏；打开 1-race/carbon/index.html | — | README 同提示词对照表标注 Gemini 4 Carbon | Gemini 4 Carbon |
+| 艾泽拉斯战线 · Azeroth Frontlines | MerkyorLynn/azeroth-frontlines | TypeScript | Three.js + WebGL 2 + WebGPU | npm + TypeScript | 本地 npm ci && npm run dev | — | README 标注 Gemini 4 Carbon High 产品指导与 GPT Astra 6.3 Ultra 渲染及仿真实现。后者保留作者原称，未计入 GPT-6.3 Astra 组 | Gemini 4 Carbon; GPT Astra 6.3 Ultra |
+| 璇玑破阵 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 Gemini 4 Carbon | Gemini 4 Carbon |
+| 墨刃：一闪 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 Gemini 4 Carbon | Gemini 4 Carbon |
+| 天枢浑仪 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 Gemini 4 Carbon | Gemini 4 Carbon |
+| 吉星包租公 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 Gemini 4 Carbon | Gemini 4 Carbon |
+| CHRONO STAGE | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 Gemini 4 Carbon | Gemini 4 Carbon |
+| 回响圣咏 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 Gemini 4 Carbon | Gemini 4 Carbon |
+| 炽穹弹炉 | JerryLiu369/43gg | TypeScript | React + TypeScript | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 游戏列表逐项标注 Gemini 4 Neon | Gemini 4 Neon |
+| 俄罗斯方块 | phariseelee/tetris-game | HTML | HTML5 Canvas + Web Audio | 无构建 | 单文件游戏；直接打开 index.html | — | README 标注 Z.ai GLM-5.4 编写初版与修正版 | GLM-5.4 |
+| 霓虹心事 · 林夏的手机 | pixian5/game1 | JavaScript | HTML + CSS + JavaScript | 无构建 / 可选 Node.js | 静态网页；本地直接打开 index.html 或 node test_server.js | — | 仓库开发报告明确署名 GLM-5.4，记录存档与结局路径开发 | GLM-5.4 |
+| SpiderShot | powerkimhub/spider-shot | TypeScript | Phaser 3 + Vite | npm + Go | 本地按安装指南运行，客户端在 client/ | — | README 明确 Gemini 4 Neon 设计并开发游戏场景 | Gemini 4 Neon |
 
 ## 交付形态与平台
 
-按主要交付形态归类，以下前三项合计 282 款；最后一项是跨平台补充统计。单文件网页也可能由构建工具产出。网页多文件组新增 DEAD SUMMER、SNOWBRAWL、Sky Escape Runner 的三个模型版本、Horizon Run 两个版本、GridRunner、《The Long Way Home》、Calypso City、Cosmic Zoo、AI Girls Silicon Valley HQ 与 GHOSTWIRE // PROTOCOL、Wreck City、RUBBLE RIG、TITAN-9 与 Midnight Shift；工程化组新增 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian、Your Mug Is Now a Game、WebSweeper、The Starry Night — Living 3D World、Fruit Blade、Storm Run、Deep Court、VITREUM、Table for Trouble、Aurelia、Monsoon 2099、Myvi Vice、Breakwater、Interstellar Tars、失重快递、NIGHTLINK 07 与暮湾；单文件组新增 Black Tide Planet、Emberwick、GLM-5.4 的四款作品、《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade、TUBE RUSH、Cosmic Pinball、NEON RUSH、Canicas、PulseCore 两模型版本与 SOLARIS N°4。
+按主要交付形态归类，以下前三项合计 321 款；最后一项是跨平台补充统计。单文件网页也可能由构建工具产出。网页多文件组新增 DEAD SUMMER、SNOWBRAWL、Sky Escape Runner 的三个模型版本、Horizon Run 两个版本、GridRunner、《The Long Way Home》、Calypso City、Cosmic Zoo、AI Girls Silicon Valley HQ 与 GHOSTWIRE // PROTOCOL、Wreck City、RUBBLE RIG、TITAN-9 与 Midnight Shift；工程化组新增 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian、Your Mug Is Now a Game、WebSweeper、The Starry Night — Living 3D World、Fruit Blade、Storm Run、Deep Court、VITREUM、Table for Trouble、Aurelia、Monsoon 2099、Myvi Vice、Breakwater、Interstellar Tars、失重快递、NIGHTLINK 07 与暮湾；单文件组新增 Black Tide Planet、Emberwick、GLM-5.4 的四款作品、《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade、TUBE RUSH、Cosmic Pinball、NEON RUSH、Canicas、PulseCore 两模型版本与 SOLARIS N°4。
 
-- **单文件网页交付（73 款）**：包括单文件 HTML，以及 Emberwick 的 `index.html`、The Crocodile Dentist 的 SVG 和《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade、TUBE RUSH、Cosmic Pinball、NEON RUSH、Canicas、PulseCore 两模型版本与 SOLARIS N°4。
-- **无构建但多文件（93 款）**：包括 Red Clay Chase、Brushwild、UNWRITTEN、Beatbound、三款卡丁车、《Atlantis》、Dusk Depths、Port Azure、Token Burn 的五款网页游戏、Rolling Rob 3D high 版、Solmara、Last Light、DEAD SUMMER、SNOWBRAWL、Sky Escape Runner 的三个模型版本、Horizon Run 两个版本、GridRunner、《The Long Way Home》、Calypso City、Cosmic Zoo、AI Girls Silicon Valley HQ、GHOSTWIRE // PROTOCOL 与 Midnight Shift。
-- **其余工程化构建（116 款）**：本轮加入 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian、Your Mug Is Now a Game、WebSweeper、The Starry Night — Living 3D World、Fruit Blade、Storm Run、Deep Court、VITREUM、Table for Trouble、Aurelia、Monsoon 2099、Myvi Vice、Breakwater 与 Interstellar Tars；本轮另新增失重快递、NIGHTLINK 07 与暮湾；另有 StoneRoot、Firefly Jar、Minecraft by Neon、AI-GD 1.0、TerraFlight VR、NeonCoast、Sunbreak、Cretacea Unity 项目及 Token Burn 的 11 款 CLI 游戏。
-- **提供浏览器以外交付（58 款）**：另含 StoneRoot、NeonCoast、Sunbreak、Cretacea Unity、MUFFLED、Moon in Conflict、Neon Coaster XR、Templo do Véu、The Last Adventure、NADIR · Sector 07、GHOSTWIRE // PROTOCOL、Token Burn 的 11 款命令行作品、Quadrillion Carrots Coop 联机 Mod，以及本轮新增的失重快递、NIGHTLINK 07 与暮湾。
+- **单文件网页交付（80 款）**：包括单文件 HTML，以及 Emberwick 的 `index.html`、The Crocodile Dentist 的 SVG 和《万象天枢 · 天枢坠尘》、Pong、NEONDELVE、Tiny Glade、TUBE RUSH、Cosmic Pinball、NEON RUSH、Canicas、PulseCore 两模型版本与 SOLARIS N°4。
+- **无构建但多文件（101 款）**：包括 Red Clay Chase、Brushwild、UNWRITTEN、Beatbound、三款卡丁车、《Atlantis》、Dusk Depths、Port Azure、Token Burn 的五款网页游戏、Rolling Rob 3D high 版、Solmara、Last Light、DEAD SUMMER、SNOWBRAWL、Sky Escape Runner 的三个模型版本、Horizon Run 两个版本、GridRunner、《The Long Way Home》、Calypso City、Cosmic Zoo、AI Girls Silicon Valley HQ、GHOSTWIRE // PROTOCOL 与 Midnight Shift。
+- **其余工程化构建（140 款）**：本轮加入 Mind the Gap、Arcane Crystal Forge、Star-Cat Skatepark、MUFFLED、The Last Lantern、Moon in Conflict、Apex Lap、HOLLOWCORE、Guess the Meme、Ge mig sill!、Learning languages、《The Last Adventure》、Feline Havoc、Seven lives、Token Funk、Project Meridian、Your Mug Is Now a Game、WebSweeper、The Starry Night — Living 3D World、Fruit Blade、Storm Run、Deep Court、VITREUM、Table for Trouble、Aurelia、Monsoon 2099、Myvi Vice、Breakwater 与 Interstellar Tars；本轮另新增失重快递、NIGHTLINK 07 与暮湾；另有 StoneRoot、Firefly Jar、Minecraft by Neon、AI-GD 1.0、TerraFlight VR、NeonCoast、Sunbreak、Cretacea Unity 项目及 Token Burn 的 11 款 CLI 游戏。
+- **提供浏览器以外交付（62 款）**：另含 RustxCraft、Cryptbound、Whiteout、Pintsize GP、StoneRoot、NeonCoast、Sunbreak、Cretacea Unity、MUFFLED、Moon in Conflict、Neon Coaster XR、Templo do Véu、The Last Adventure、NADIR · Sector 07、GHOSTWIRE // PROTOCOL、Token Burn 的 11 款命令行作品、Quadrillion Carrots Coop 联机 Mod，以及本轮新增的失重快递、NIGHTLINK 07 与暮湾。
 
 ## 素材来源谱系
 
-从「零外部素材」到「大量第三方资产」，这 282 款覆盖不同的素材路线：
+从「零外部素材」到「大量第三方资产」，这 321 款覆盖不同的素材路线：
 
 1. **纯代码生成** — SUBLEVEL 07（着色器画积水与锈迹、Web Audio 合成 18 个音效）、TukTuk、NEON RUNNER、MOTHLIGHT。体积最小（131 KB ~ 数百 KB），加载最快。
 2. **代码生成 + 脚本建模** — Tidebell 四件套用 Blender Python 脚本生成 48 个模型；Harvest Standoff 用 Blender 脚本雕十名角色。

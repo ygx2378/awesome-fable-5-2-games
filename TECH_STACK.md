@@ -343,7 +343,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Project Aspera | carsonjan/project-aspera-playtest | JavaScript | WebGL 2 + JavaScript | 无构建 | GitHub Pages；两个原型分别在 docs/hollow-sea 和 docs/breakwater | — | DEVLOG 写明 Codex 使用 GPT-6.3 Astra 实现各轮原型 | GPT-6.3 Astra |
 | Slipstream 96 | rwrife/racing-game | GDScript | Godot 4.8 + WebGL 2 | Godot 4.8 | 浏览器试玩；源码为 Godot 项目 | — | README 明确 Astra 6.3 为 GPT-6.3 Astra | GPT-6.3 Astra |
 | Snake 3D · Paradise Islands | darkleon/snake3d-gpt-astra-6.3 | JavaScript | Three.js + WebGL | Vite | GitHub Pages；本地 npm install && npm run dev | — | README 的 GPT 6.3 Astra usage 表与模型署名对应 | GPT-6.3 Astra |
-| KICK ARC | twfxlxy/kick-arc | HTML | HTML + Canvas / Web Audio | 无构建 | 单文件游戏；直接打开 index.html | — | README 明确 Built with GPT-6.3 Astra | GPT-6.3 Astra |
+| KICK ARC | twfxlxy/kick-arc | HTML | HTML + Canvas / Web Audio | 无构建 | [🎮 试玩](https://aiarcade.games/play/kick-arc)；单文件游戏；直接打开 index.html | — | README 明确 Built with GPT-6.3 Astra | GPT-6.3 Astra |
 | 3D Pinball: Space Cadet | M2tHane/space-cadet-pinball-astra | JavaScript | HTML5 Canvas + Web Audio | 无构建 | 静态网页；直接打开 index.html | — | README 标注 GPT-6.3 Astra 实现，Gemini 4 Neon 负责提示词设计与编排 | GPT-6.3 Astra; Gemini 4 Neon |
 | Hotwire Bay | KostiKoNeuro/hotwire-bay | JavaScript | WebGL + JavaScript + Web Audio | npm | 浏览器试玩；源码 npm install 后 npm run build | — | README 分别标注 GPT-6.3 Astra 制作视觉和 Claude Opus 5.5 编写逻辑 | GPT-6.3 Astra; Claude Opus 5.5 |
 | Night Dash | AKCodez/night-dash | HTML | HTML5 + Canvas | 无构建 | GitHub Pages；单页 index.html | — | README 明确 GPT-6.3 Astra 在 Codex 中制作 | GPT-6.3 Astra |

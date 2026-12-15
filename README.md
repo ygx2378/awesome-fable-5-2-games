@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**321 款游戏与交互体验 · 227 款有浏览器试玩链接 · 附录另有 28 款**
+**321 款游戏与交互体验 · 228 款有浏览器试玩链接 · 附录另有 47 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（28 款）](#附录站上还有这-28-款)
+- [附录（47 款）](#附录站上还有这-47-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -361,7 +361,7 @@
 | 289 · **Project Aspera** | 在 The Hollow Sea 架设滑索，或在 Breakwater 借风障为月面基地着陆创造条件。 | [试玩](https://carsonjan.github.io/project-aspera-playtest/) · [源码](https://github.com/carsonjan/project-aspera-playtest) · [模型与运行说明](https://github.com/carsonjan/project-aspera-playtest/blob/main/DEVLOG.md) |
 | 290 · **Slipstream 96** | 从赛车头盔视角出发，超越八名对手并完成两圈比赛。 | [试玩](https://rwrife.github.io/racing-game/) · [源码](https://github.com/rwrife/racing-game) · [模型与运行说明](https://github.com/rwrife/racing-game#readme) |
 | 291 · **Snake 3D · Paradise Islands** | 在三座热带岛屿操控蛇吃苹果，挑战个人最高分。 | [试玩](https://darkleon.github.io/snake3d-gpt-astra-6.3/) · [源码](https://github.com/darkleon/snake3d-gpt-astra-6.3) · [模型与运行说明](https://github.com/darkleon/snake3d-gpt-astra-6.3#readme) |
-| 292 · **KICK ARC** | 驾驶可弹跳的超级跑车穿过倒置坡道、车流和峡谷。 | [源码](https://github.com/twfxlxy/kick-arc) · [模型与运行说明](https://github.com/twfxlxy/kick-arc#readme) · `直接打开 index.html` |
+| 292 · **KICK ARC** | 驾驶可弹跳的超级跑车穿过倒置坡道、车流和峡谷。 | [试玩](https://aiarcade.games/play/kick-arc) · [源码](https://github.com/twfxlxy/kick-arc) · [模型与运行说明](https://github.com/twfxlxy/kick-arc#readme) · `直接打开 index.html` |
 | 293 · **3D Pinball: Space Cadet**（GPT-6.3 Astra与Gemini 4 Neon 协作） | 控制挡板和弹射器，完成弹珠台任务并争取高分。 | [试玩](https://m2thane.github.io/space-cadet-pinball-astra/) · [源码](https://github.com/M2tHane/space-cadet-pinball-astra) · [模型与运行说明](https://github.com/M2tHane/space-cadet-pinball-astra#readme) |
 | 294 · **Hotwire Bay**（GPT-6.3 Astra与Claude Opus 5.5 协作） | 在海滨城市驾车、竞速并完成剧情任务。 | [试玩](https://rating.kostya.app/hotwire-bay/play/) · [源码](https://github.com/KostiKoNeuro/hotwire-bay) · [模型与运行说明](https://github.com/KostiKoNeuro/hotwire-bay#readme) |
 | 295 · **Night Dash** | 在雨夜海滨闪避障碍、穿过五道检查门并刷新用时。 | [试玩](https://akcodez.github.io/night-dash/) · [源码](https://github.com/AKCodez/night-dash) · [模型与运行说明](https://github.com/AKCodez/night-dash#readme) |
@@ -489,7 +489,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 28 款
+## 附录：站上还有这 47 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -521,6 +521,25 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **我們的小小星球 Our Little Planet（GPT-6.2 Astra，作者自述）** | 和一位朋友共享一颗小森林星球：种地、钓鱼、装修小屋，夜里到夜市玩骰盅和 21 点。 | [试玩](https://aiarcade.games/play/game-twpolz) |
 | **刘季权的世界·重庆山城** | 在重庆山坡的小岛上挖方块、按提示顺序点亮火把，修好水渠、石阶、码头与索道等七处设施。 | [试玩](https://aiarcade.games/play/game-ngmd0o) |
 | **MIRE — THE LIVING NIGHTMARE（OpenAI ChatGPT）** | 扛着摄像机穿过每局重排的夜森林，用手电扫到九种异象，直到录像带走到尽头。 | [试玩](https://aiarcade.games/play/mire-the-living-nightmare-yh4c1e) |
+| **Ball Breakout: Pick Your Colour（Claude，版本未注明）** | 自选青或橙色，打砖块分裂出更多球，先把球打出外环的一方获胜。 | [试玩](https://aiarcade.games/play/ball-breakout-pick-your-colour-ko2xce) |
+| **Bumper Bloom（Claude，版本未注明）** | 画一道弯曲挡板让球弹起，再弹进大小刚好的花环。 | [试玩](https://aiarcade.games/play/bumper-bloom-ceyrk2) |
+| **Cocoa Hop — Free Edition（Claude 与 Codex，版本未注明）** | 把巧克力小动物拖上校车，在九个关卡里把每一组都安排进座位。 | [试玩](https://aiarcade.games/play/cocoa-hop-free-edition-yxji4h) |
+| **Firework Letters: Echo Lines（GPT-6.3 Astra）** | 画出穿过金星的发光笔画，越过旧蓝线炸开紫星并生成下一道题。 | [试玩](https://aiarcade.games/play/firework-letters-echo-lines-izfxqh) |
+| **Glow Chime（OpenAI Codex，版本未注明）** | 在萤火虫掠过金色弧线的瞬间点击，让三音铃音连击坚持二十秒。 | [试玩](https://aiarcade.games/play/glow-chime-kwrhlk) |
+| **Magnet Docks（OpenAI Codex，版本未注明）** | 让磁性拖船在三条轨道间切换，把散落的货箱全部停靠归位。 | [试玩](https://aiarcade.games/play/magnet-docks-0c3ayy) |
+| **Meridian Pinball Observatory（AI 辅助，版本未注明）** | 拨动黄铜轨道的弹珠台，在二十张星图上点亮红宝石穹顶与罗盘星。 | [试玩](https://aiarcade.games/play/meridian-pinball-observatory-qmna36) |
+| **Monastery（Claude Fable 5.2，作者自述）** | 凌晨三点在修道院客房醒来，找到挂锁钥匙并举起圣经逼退身后的东西。 | [试玩](https://aiarcade.games/play/monastery-qzlzv1) |
+| **问心 · 月牙湾 Moon Bay Wishes（OpenAI Codex GPT-6，作者自述）** | 在霓虹海湾造访十家小店，抽签、解梦、点灯，与一百位精灵之一相遇。 | [试玩](https://aiarcade.games/play/moon-bay-wishes-hybjxo) |
+| **Paths of Light · 48 Mirror Puzzles（生成式 AI，模型未注明）** | 放下并旋转镜子，让光束逐格折射进发光圆环。 | [试玩](https://aiarcade.games/play/paths-of-light-48-mirror-puzzles-free-3-puzzle-demo-cbeuuc) |
+| **Pinecourt: A Daoist Courtyard（OpenAI Codex，版本未注明）** | 带着真实疑问走进可漫步的道观庭院，抽一支竹签并带走一句签诗和下一步建议。 | [试玩](https://aiarcade.games/play/pinecourt-a-daoist-courtyard-0cms0j) |
+| **Pip’s Great Escape（OpenAI Codex，版本未注明）** | 穿越浮空岛和移动平台，把太阳、月亮与星星三件遗物送过大门。 | [试玩](https://aiarcade.games/play/pips-great-escape-6ere2x) |
+| **Pusula Arena（GPT-6 作者自述与 ChatGPT）** | 选一位海盗船长在港口挡住六波敌人，或与朋友共用键盘对决。 | [试玩](https://aiarcade.games/play/pusula-arena-qh8axg) |
+| **Quiz Rush Party · 全场接招（ChatGPT，版本未注明）** | 一块屏幕分成两队，限时抢答十二道题：三线索、倒序句、速算与无声表演。 | [试玩](https://aiarcade.games/play/quiz-rush-party-7dxzxs) |
+| **Rue Express（OpenAI Codex，版本未注明）** | 在二十四张法国街区地图上送快递，听懂法语方向再选对收件门。 | [试玩](https://aiarcade.games/play/rue-express-ilgyf8) |
+| **Splitpush.io（OpenAI Codex，作者称为 2022 年手工原型）** | 在 2v2 浏览器 MOBA 里让形态进化，守住兵线、推掉四座塔再击破敌方核心。 | [试玩](https://aiarcade.games/play/splitpushio-pjxh2g) |
+| **Starlight Route · 별빛 항로（OpenAI Codex GPT-6，作者自述）** | 点一颗亮星会同时翻转它和四邻，用最少步数清空 5×5 夜空。 | [试玩](https://aiarcade.games/play/starlight-route-mpo01b) |
+| **Teeter Toads（Claude，版本未注明）** | 把蟾蜍左右丢上悬挂圆木，让两边点数差不超过四并坚持到关卡填满。 | [试玩](https://aiarcade.games/play/teeter-toads-cdozcb) |
+| **The Cocoa Express（OpenAI Codex GPT-6，作者自述）** | 在三个火车站之间交换座位上的动物，让每条关于顺序的线索都成立。 | [试玩](https://aiarcade.games/play/the-cocoa-express-rhuwax) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -618,5 +637,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-01 复查站点 130 个在线试玩页，无新增可补入主榜的链接（新增 2 页中 1 页为 #190 的镜像页），附录新增 1 款站点独占作品《我們的小小星球》。
 - **aiarcade 巡检**：2026-12-06 复查站点 138 个在线试玩页，新增 2 页均不属于清单待补的 70 款作品，主榜试玩链接数不变，附录新增 2 款站点独占作品《刘季权的世界·重庆山城》《MIRE — THE LIVING NIGHTMARE》。
 - **aiarcade 巡检**：2026-12-14 复查站点 172 个在线试玩页，新增 21 页中仅 #255《Your Mug Is Now a Game》一款属于清单待补作品（页内 `codeRepository` 与作者 credits 均为 artem-kaseka/nbt-style-swap），已补入试玩链接并实测 HTTP 200；其余 20 页均为清单内已有试玩链接作品的镜像页，附录无新增。
+- **aiarcade 巡检**：2026-12-16 复查站点 220 个在线试玩页，新增 49 页中仅 #292《KICK ARC》一款属于清单待补作品（页内作者与 playUrl 均为 twfxlxy/kick-arc，源码链接多写一个 `x` 返回 404），已补入试玩链接并实测 HTTP 200；其余 48 页中 29 页为清单内已有试玩链接作品的镜像页，19 页为不属于清单任何条目的站点独占作品，已列入附录。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

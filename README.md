@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**321 款游戏与交互体验 · 228 款有浏览器试玩链接 · 附录另有 47 款**
+**332 款游戏与交互体验 · 233 款有浏览器试玩链接 · 附录另有 47 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,12 +12,12 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（71 款）](#五claude-fable-52-新作71-款)
+- [五、Claude Fable 5.2 新作（73 款）](#五claude-fable-52-新作73-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
-- [七、GPT-6.3 Astra 作品（39 款）](#七gpt-63-astra-作品39-款)
+- [七、GPT-6.3 Astra 作品（47 款）](#七gpt-63-astra-作品47-款)
 - [八、Gemini 4 Carbon 作品（13 款）](#八gemini-4-carbon-作品13-款)
-- [九、Gemini 4 Neon 作品（41 款）](#九gemini-4-neon-作品41-款)
+- [九、Gemini 4 Neon 作品（42 款）](#九gemini-4-neon-作品42-款)
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
@@ -152,7 +152,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（71 款）
+## 五、Claude Fable 5.2 新作（73 款）
 
 ### 开放世界与恐怖对照
 
@@ -229,7 +229,7 @@
 | 220 · **Horizon Run（第二版）**（协作） | 驾驶穿越夕阳公路，躲开车流并用氮气、漂移和任务冲高分。 | [试玩](https://oorbitproductivity-oss.github.io/horizon-run/) · [源码与模型分工](https://github.com/oorbitproductivity-oss/horizon-run#readme) |
 | 224 · **HOLLOWCORE** | 深入沉没城市的九层地牢，逐层清理敌人并摧毁核心。 | [试玩](https://kevintngo.github.io/hollowcore/) · [源码](https://github.com/kevintngo/hollowcore#readme) · [作者模型说明](https://x.com/kevin_t_ngo/status/2129620714445844975) |
 | 230 · **Templo do Véu**（协作） | 深入银河下方的神庙，与高达十二米的守卫者战斗。 | [试玩](https://viktorkav.com.br/apoio/templo-do-veu/) · [源码与模型分工](https://github.com/viktorkav/templo-do-veu/blob/main/docs/PROCESSO.md) |
-| 231 · **Sushi Parade**（多模型协作） | 在寿司传送带溢出前按订单送餐，闯过二十关并赚取装饰餐厅的金币。 | [试玩](https://iantutunaru.itch.io/sushi-parade) · [源码与模型说明](https://github.com/iantutunaru/Project-Sushi-Belt#built-with-ai) |
+| 231 · **Sushi Parade**（Fable 5.2、Opus 5.5、GPT-6.2 与 6.3 Astra 协作） | 在寿司传送带溢出前按订单送餐，闯过二十关并赚取装饰餐厅的金币。 | [试玩](https://iantutunaru.itch.io/sushi-parade) · [源码与模型说明](https://github.com/iantutunaru/Project-Sushi-Belt#built-with-ai) |
 | 232 · **Static**（协作） | 在五个夜晚里驾驶并完成差事、躲避警方，偿还海岛城市的债务。 | [试玩](https://static-brine-key.vercel.app/) · [源码与模型分工](https://github.com/SebAustin/static-brine-key#how-ai-is-used) |
 | 236 · **Guess the Meme: anime Japanese** | 玩十题日语动漫梗竞猜，猜短句的含义或出处，最后查看排名。 | [试玩](https://ogrodmichal.github.io/advent-of-slop-08-learning-languages/) · [源码与运行说明](https://github.com/OgrodMichal/advent-of-slop-08-learning-languages#readme) |
 | 237 · **Ge mig sill!** | 根据瑞典语食材提示选料，完成六道菜并查看答对词与待练词。 | [试玩](https://gkapusta.github.io/advent-of-slop-08-learning-languages/) · [源码与运行说明](https://github.com/gkapusta/advent-of-slop-08-learning-languages#readme) |
@@ -262,6 +262,8 @@
 | 286 · **RustxCraft** | 在 Rust 重写的 Minecraft 客户端中探索、建造和游玩世界。 | [Windows 下载](https://github.com/ChroloxPC/RustxCraft/releases/tag/v1.0.0-beta.1) · [源码](https://github.com/ChroloxPC/RustxCraft) · [模型与运行说明](https://github.com/ChroloxPC/RustxCraft#readme) · `按 docs/native-client.md 构建，或下载 Windows 测试版` |
 | 287 · **Bit by Bit** | 在 34 道交互题中用有限操作预算找出合适的数据结构和算法。 | [源码](https://github.com/davisbuilds/bit-by-bit) · [模型与运行说明](https://github.com/davisbuilds/bit-by-bit#readme) · `直接打开 index.html` |
 | 288 · **Neon Night Racer（Fable 版）** | 驾驶霓虹街机赛车，使用加速完成赛道并争取更快成绩。 | [试玩](https://kostikoneuro.github.io/gemini-carbon-vs-fable-5-2/1-race/fable/) · [源码](https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2) · [模型与运行说明](https://github.com/KostiKoNeuro/gemini-carbon-vs-fable-5-2/tree/main/1-race/fable) |
+| 322 · **World of Oldcraft: The Broken Sky**（Fable 5.2、Opus 5.5、GPT-6.2 与 6.3 Astra 协作） | 在开放世界里接任务、骑乘与滑翔，也可进入多人服务器。 | [源码](https://github.com/witnesstodark/broken-sky) · [模型与运行说明](https://github.com/witnesstodark/broken-sky#readme) |
+| 328 · **Eclipse Tokyo（Fable 版）** | 挥剑穿过雨夜东京，格挡敌人并在月蚀时释放终极技。 | [试玩](https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL) · [源码](https://github.com/shim0114/eclipse-tokyo/tree/20261212-claude-fable-5.2) · [模型与运行说明](https://github.com/shim0114/eclipse-tokyo#readme) |
 
 ## 六、GPT-6.2 Astra 作品（46 款）
 
@@ -336,7 +338,7 @@
 | --- | --- | --- |
 | 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
 
-## 七、GPT-6.3 Astra 作品（39 款）
+## 七、GPT-6.3 Astra 作品（47 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -379,6 +381,14 @@
 | 307 · **飞跃雪线** | 按住压坡、松手飞跃，在三条雪道挑战个人最佳。 | [试玩](https://jerryliu369.github.io/43gg/?app=snow-rush) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/snow-rush) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 | 308 · **绳界** | 沿路线留下光线并闭合成圈，穿过四幕天井。 | [试玩](https://jerryliu369.github.io/43gg/?app=ropebound) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/ropebound) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 | 309 · **双生绣** | 在巨蛾两翼间搬运金丝，用回针与旋梭绣亮眼斑。 | [试玩](https://jerryliu369.github.io/43gg/?app=mothloom) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/mothloom) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
+| 323 · **裂境 · 迪迦 VS 哥尔赞** | 切换迪迦三种形态，在街头对战中格挡、连招并释放必杀。 | [试玩](https://kevin11kaikai.github.io/liejing-tiga/) · [源码](https://github.com/Kevin11Kaikai/liejing-tiga) · [模型与运行说明](https://github.com/Kevin11Kaikai/liejing-tiga#readme) |
+| 324 · **Echo Seven** | 驾驶双引擎飞机追踪南极无线电信号，探索失联地点。 | [试玩](https://echo-seven-seven.vercel.app/) · [源码](https://github.com/thatsavant/echo-seven) · [模型与运行说明](https://github.com/thatsavant/echo-seven#readme) |
+| 325 · **Lantern Drift** | 驾驶气垫船收集灯笼，在四艇竞速中撞散对手的收获。 | [源码](https://github.com/edgegap/netcode-sample-astra-lantern-drift) · [模型与运行说明](https://github.com/edgegap/netcode-sample-astra-lantern-drift#readme) |
+| 326 · **The Hunting Pitch** | 在三座楼顶占点求生，同时避开会循电梯声追来的巨兽。 | [源码](https://github.com/GenshinKing258/The-Hunting-Pitch) · [模型与运行说明](https://github.com/GenshinKing258/The-Hunting-Pitch#readme) |
+| 327 · **Bellweather: Bramble & the Skyfish** | 操控小猫穿越港口屋顶，收集天鱼并敲响四口风铃。 | [试玩](https://ryanbow230.com/bellweather/play/) · [源码](https://github.com/RyanBowie/bellweather) · [模型与运行说明](https://github.com/RyanBowie/bellweather#readme) |
+| 329 · **Eclipse Tokyo（GPT-6.3 Astra 版）** | 在重制的东京街区中闪避、弹反，积攒月蚀必杀。 | [试玩](https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/) · [源码](https://github.com/shim0114/eclipse-tokyo) · [模型与运行说明](https://github.com/shim0114/eclipse-tokyo#readme) |
+| 330 · **零時電台 II ｜逆光航線・破拍** | 切换四名驾驶员的技能，在航线上冲刺击破敌方攻势。 | [源码](https://github.com/GasXGun/signal-04/blob/main/astra.html) · [模型与运行说明](https://github.com/GasXGun/signal-04#readme) |
+| 331 · **Grid Stacker（GPT-6.3 Astra 移植版）** | 选择棋盘形状和方块组合，旋转堆叠并消行刷新成绩。 | [源码](https://github.com/brett-macisaac/grid-stacker-ts/tree/master/grid_stacker_3js) · [模型与运行说明](https://github.com/brett-macisaac/grid-stacker-ts#readme) |
 
 ## 八、Gemini 4 Carbon 作品（13 款）
 
@@ -398,7 +408,7 @@
 | 316 · **CHRONO STAGE** | 驾驶赛车挑战六站拉力赛段和锦标赛。 | [试玩](https://jerryliu369.github.io/43gg/?app=chrono-stage) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/chrono-stage) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 | 317 · **回响圣咏** | 录下四种角色的动作残影，协同讨伐三幕首领。 | [试玩](https://jerryliu369.github.io/43gg/?app=symphony-raid) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/symphony-raid) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 
-## 九、Gemini 4 Neon 作品（41 款）
+## 九、Gemini 4 Neon 作品（42 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -425,7 +435,7 @@
 | 206 · **Arcane Crystal Forge**（协作） | 操纵挡板击碎三座水晶关卡，并利用爆裂、棱镜和装甲水晶效果。 | [试玩](https://klvnblst.github.io/forja-de-cristais-arcanos/) · [源码与模型分工](https://github.com/klvnblst/forja-de-cristais-arcanos#readme) |
 | 207 · **Star-Cat Skatepark** | 操控滑板猫在屋顶公园做空翻、磨杆和连招。 | [试玩](https://fanhhh1103.github.io/star-cat-skatepark/) · [源码](https://github.com/fanhhh1103/star-cat-skatepark) |
 | 208 · **SNOWBRAWL** | 布置雪墙、陷阱和投石机，守住营地并击退五波对手。 | [试玩](https://snowbrawl.vercel.app/) · [源码](https://github.com/tyler-lemke/neon-test-game-2) |
-| 213 · **MUFFLED**（多模型协作） | 操控 Loom 探索记忆扭曲的像素世界，击败各区域的 Boss 并推进到终局。 | [源码与运行说明](https://github.com/SirPenguintheSecond/MUFFLED#readme)<br>`python3 main.py`（Python 3.9+、pygame、numpy） |
+| 213 · **MUFFLED**（Fable 5.2、Opus 5.5、GPT-6.2 与 6.3 Astra 协作） | 操控 Loom 探索记忆扭曲的像素世界，击败各区域的 Boss 并推进到终局。 | [源码与运行说明](https://github.com/SirPenguintheSecond/MUFFLED#readme)<br>`python3 main.py`（Python 3.9+、pygame、numpy） |
 | 218 · **Moon in Conflict** | 在地球与月球地图上采矿、建造基地并指挥部队，与电脑或其他玩家进行即时战略对战。 | [源码与运行说明](https://github.com/LifeL1ne753/Moon-in-conflict#readme)<br>`npm install && npm run dev:full` |
 | 221 · **Horizon Run（第一版）**（六模型协作） | 驾驶穿越夕阳公路，躲开交通车辆并尽量驶得更远。 | [试玩](https://oorbitproductivity-oss.github.io/horizon-run/v1/) · [源码与模型分工](https://github.com/oorbitproductivity-oss/horizon-run#readme) |
 
@@ -452,6 +462,7 @@
 | 284 · **SOLARIS N°4**（Gemini 4 Neon 与 Nano Banana 3 协作） | 发射弹珠并控制挡板，在机械装饰主题的弹珠台上累积分数。 | [试玩](https://bigal1486.github.io/solaris-pinball/) · [源码与 About 模型说明](https://github.com/BigAL1486/solaris-pinball) |
 | 318 · **炽穹弹炉** | 弹射符钉攒连击，锻造弹丸和遗物挑战三幕首领。 | [试玩](https://jerryliu369.github.io/43gg/?app=ember-forge) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/ember-forge) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 | 321 · **SpiderShot** | 在五层多云场景中驾驶守护者，逐关升级并挑战最终首领。 | [源码](https://github.com/powerkimhub/spider-shot) · [模型说明](https://github.com/powerkimhub/spider-shot#readme) · [本地运行](https://github.com/powerkimhub/spider-shot/blob/main/docs/INSTALL_GUIDE.md) |
+| 332 · **Tetractoe** | 与另一名玩家异步落子，抢先连成四子。 | [源码](https://github.com/Waridley/tetractoe) · [模型与运行说明](https://github.com/Waridley/tetractoe#readme) |
 
 ## 十、GLM-5.4 作品（14 款）
 

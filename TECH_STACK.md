@@ -392,7 +392,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Bellweather: Bramble & the Skyfish | RyanBowie/bellweather | HTML | Three.js + WebGL 2 | 无构建 | 浏览器试玩；离线版见 README 下载说明 | — | README 标注 GitHub Copilot 与 GPT-6.3 Astra 共同制作 | GPT-6.3 Astra |
 | Eclipse Tokyo（Fable 版） | shim0114/eclipse-tokyo | JavaScript | Three.js r128 | Node.js + npm | Fable 分支源码；npm ci 后 npm run build | — | README 将 Alpha 16 原版明确归于 Claude Fable 5.2 | Claude Fable 5.2 |
 | Eclipse Tokyo（GPT-6.3 Astra 版） | shim0114/eclipse-tokyo | JavaScript | Three.js r128 | Node.js + npm | 浏览器试玩；源码 npm ci 后 npm run build | — | README 明确 GPT-6.3 Astra 重制版角色、场景和战斗 | GPT-6.3 Astra |
-| 零時電台 II ｜逆光航線・破拍 | GasXGun/signal-04 | HTML | HTML + JavaScript + Canvas + Web Audio | 无构建 | 独立 HTML；直接打开 astra.html | — | README 明确 GPT-6.3 Astra 重构破拍版，独立保存进度与分数 | GPT-6.3 Astra |
+| 零時電台 II ｜逆光航線・破拍 | GasXGun/signal-04 | HTML | HTML + JavaScript + Canvas + Web Audio | 无构建 | [🎮 试玩](https://aiarcade.games/play/signal-04-astra)；独立 HTML；直接打开 astra.html | — | README 明确 GPT-6.3 Astra 重构破拍版，独立保存进度与分数 | GPT-6.3 Astra |
 | Grid Stacker（GPT-6.3 Astra 移植版） | brett-macisaac/grid-stacker-ts | TypeScript | Three.js + React | Vite + TypeScript | 在 grid_stacker_3js/ 中 npm install && npm run dev | — | README 明确 grid_stacker_3js 为 GPT-6.3 Astra 制作的移植版 | GPT-6.3 Astra |
 | Tetractoe | Waridley/tetractoe | TypeScript | React + Vite + TypeScript | npm | Node.js 24+；npm install && npm run dev，启动网页和中继 | — | README 标注 DeepSeek 完成主要工作，GLM-5.3 与 Gemini 4 Neon 提供协助 | Gemini 4 Neon; DeepSeek-V4.1-Flash-1017; GLM-5.3 |
 

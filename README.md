@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**332 款游戏与交互体验 · 233 款有浏览器试玩链接 · 附录另有 47 款**
+**332 款游戏与交互体验 · 234 款有浏览器试玩链接 · 附录另有 53 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（47 款）](#附录站上还有这-47-款)
+- [附录（53 款）](#附录站上还有这-53-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -387,7 +387,7 @@
 | 326 · **The Hunting Pitch** | 在三座楼顶占点求生，同时避开会循电梯声追来的巨兽。 | [源码](https://github.com/GenshinKing258/The-Hunting-Pitch) · [模型与运行说明](https://github.com/GenshinKing258/The-Hunting-Pitch#readme) |
 | 327 · **Bellweather: Bramble & the Skyfish** | 操控小猫穿越港口屋顶，收集天鱼并敲响四口风铃。 | [试玩](https://ryanbow230.com/bellweather/play/) · [源码](https://github.com/RyanBowie/bellweather) · [模型与运行说明](https://github.com/RyanBowie/bellweather#readme) |
 | 329 · **Eclipse Tokyo（GPT-6.3 Astra 版）** | 在重制的东京街区中闪避、弹反，积攒月蚀必杀。 | [试玩](https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/) · [源码](https://github.com/shim0114/eclipse-tokyo) · [模型与运行说明](https://github.com/shim0114/eclipse-tokyo#readme) |
-| 330 · **零時電台 II ｜逆光航線・破拍** | 切换四名驾驶员的技能，在航线上冲刺击破敌方攻势。 | [源码](https://github.com/GasXGun/signal-04/blob/main/astra.html) · [模型与运行说明](https://github.com/GasXGun/signal-04#readme) |
+| 330 · **零時電台 II ｜逆光航線・破拍** | 切换四名驾驶员的技能，在航线上冲刺击破敌方攻势。 | [试玩](https://aiarcade.games/play/signal-04-astra) · [源码](https://github.com/GasXGun/signal-04/blob/main/astra.html) · [模型与运行说明](https://github.com/GasXGun/signal-04#readme) |
 | 331 · **Grid Stacker（GPT-6.3 Astra 移植版）** | 选择棋盘形状和方块组合，旋转堆叠并消行刷新成绩。 | [源码](https://github.com/brett-macisaac/grid-stacker-ts/tree/master/grid_stacker_3js) · [模型与运行说明](https://github.com/brett-macisaac/grid-stacker-ts#readme) |
 
 ## 八、Gemini 4 Carbon 作品（13 款）
@@ -500,7 +500,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 47 款
+## 附录：站上还有这 53 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -551,6 +551,12 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Starlight Route · 별빛 항로（OpenAI Codex GPT-6，作者自述）** | 点一颗亮星会同时翻转它和四邻，用最少步数清空 5×5 夜空。 | [试玩](https://aiarcade.games/play/starlight-route-mpo01b) |
 | **Teeter Toads（Claude，版本未注明）** | 把蟾蜍左右丢上悬挂圆木，让两边点数差不超过四并坚持到关卡填满。 | [试玩](https://aiarcade.games/play/teeter-toads-cdozcb) |
 | **The Cocoa Express（OpenAI Codex GPT-6，作者自述）** | 在三个火车站之间交换座位上的动物，让每条关于顺序的线索都成立。 | [试玩](https://aiarcade.games/play/the-cocoa-express-rhuwax) |
+| **Alpine Rush（GPT-6.3 Astra）** | 沿高山雪道下滑，铲倒对手滑雪者并连续击倒触发无敌冲刺。 | [试玩](https://aiarcade.games/play/alpine-rush-tco7eo) |
+| **Daily Geo Quiz（OpenAI Codex，版本未注明）** | 看国家轮廓从四个选项中猜出五国，另有 147 国练习模式。 | [试玩](https://aiarcade.games/play/daily-geo-quiz-slw5uw) |
+| **FrostFive（OpenAI Codex，版本未注明）** | 点击把隐藏计时器停在正好五秒，三轮取误差中位数较低者胜。 | [试玩](https://aiarcade.games/play/frostfive-ktfkvf) |
+| **MindWink（ChatGPT 与 Codex，版本未注明）** | 每天一轮四选一问答，三次失误出局，可用求助道具续命。 | [试玩](https://aiarcade.games/play/mindwink-z5baih) |
+| **Neon Bay（OpenAI Codex，版本未注明）** | 经营像素风咖啡馆，谈下每日拿铁订单、跟随顾客跑遍小镇并收购对手。 | [试玩](https://aiarcade.games/play/neon-bay-hyb6gv) |
+| **PicWar: Three Bosses, Three Moves（OpenAI Codex，版本未注明）** | 从 24 位神话英雄中选一位，只用三招击败三名 Boss，包括玻璃关节的青铜巨人。 | [试玩](https://aiarcade.games/play/picwar-three-bosses-three-moves-jvvpfs) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -649,5 +655,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-06 复查站点 138 个在线试玩页，新增 2 页均不属于清单待补的 70 款作品，主榜试玩链接数不变，附录新增 2 款站点独占作品《刘季权的世界·重庆山城》《MIRE — THE LIVING NIGHTMARE》。
 - **aiarcade 巡检**：2026-12-14 复查站点 172 个在线试玩页，新增 21 页中仅 #255《Your Mug Is Now a Game》一款属于清单待补作品（页内 `codeRepository` 与作者 credits 均为 artem-kaseka/nbt-style-swap），已补入试玩链接并实测 HTTP 200；其余 20 页均为清单内已有试玩链接作品的镜像页，附录无新增。
 - **aiarcade 巡检**：2026-12-16 复查站点 220 个在线试玩页，新增 49 页中仅 #292《KICK ARC》一款属于清单待补作品（页内作者与 playUrl 均为 twfxlxy/kick-arc，源码链接多写一个 `x` 返回 404），已补入试玩链接并实测 HTTP 200；其余 48 页中 29 页为清单内已有试玩链接作品的镜像页，19 页为不属于清单任何条目的站点独占作品，已列入附录。
+- **aiarcade 巡检**：2026-12-17 复查站点 229 个在线试玩页，新增 9 页中仅 #330《零時電台 II ｜逆光航線・破拍》一款属于清单待补作品（页内 `codeRepository` 为 GasXGun/signal-04，作者 Gas，标题与玩法一致），已补入试玩链接并实测 HTTP 200；其余 8 页中 2 页为清单内已有试玩链接作品的镜像页（#327 Bellweather、#328/#329 Eclipse Tokyo），6 页为不属于清单任何条目的站点独占作品，已列入附录。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

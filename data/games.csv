@@ -328,6 +328,6 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 327,Bellweather: Bramble & the Skyfish,RyanBowie/bellweather,GPT-6.3 Astra,https://ryanbow230.com/bellweather/play/,https://ryanbow230.com/bellweather/play/,Three.js + WebGL 2,无构建,浏览器试玩；离线版见 README 下载说明,HTML,0,动作冒险,2026-12-17
 328,Eclipse Tokyo（Fable 版）,shim0114/eclipse-tokyo,Claude Fable 5.2,https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL,https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL,Three.js r128,Node.js + npm,Fable 分支源码；npm ci 后 npm run build,JavaScript,6,3D 动作,2026-12-17
 329,Eclipse Tokyo（GPT-6.3 Astra 版）,shim0114/eclipse-tokyo,GPT-6.3 Astra,https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/,https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/,Three.js r128,Node.js + npm,浏览器试玩；源码 npm ci 后 npm run build,JavaScript,6,3D 动作,2026-12-17
-330,零時電台 II ｜逆光航線・破拍,GasXGun/signal-04,GPT-6.3 Astra,,,HTML + JavaScript + Canvas + Web Audio,无构建,独立 HTML；直接打开 astra.html,HTML,0,街机射击,2026-12-17
+330,零時電台 II ｜逆光航線・破拍,GasXGun/signal-04,GPT-6.3 Astra,https://aiarcade.games/play/signal-04-astra,,HTML + JavaScript + Canvas + Web Audio,无构建,独立 HTML；直接打开 astra.html,HTML,0,街机射击,2026-12-17
 331,Grid Stacker（GPT-6.3 Astra 移植版）,brett-macisaac/grid-stacker-ts,GPT-6.3 Astra,,,Three.js + React,Vite + TypeScript,在 grid_stacker_3js/ 中 npm install && npm run dev,TypeScript,0,方块消除,2026-12-17
 332,Tetractoe,Waridley/tetractoe,Gemini 4 Neon; DeepSeek-V4.1-Flash-1017; GLM-5.3,,,React + Vite + TypeScript,npm,Node.js 24+；npm install && npm run dev，启动网页和中继,TypeScript,0,棋盘策略,2026-12-17

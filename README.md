@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**352 款游戏与交互体验 · 250 款有浏览器试玩链接 · 附录另有 53 款**
+**352 款游戏与交互体验 · 252 款有浏览器试玩链接 · 附录另有 56 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（53 款）](#附录站上还有这-53-款)
+- [附录（56 款）](#附录站上还有这-56-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -250,7 +250,7 @@
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
-| 333 · **Cotton and Tide** | 在古代秘鲁选择渔民、棉农、筑台者或绳结记录者，体验五年季节变化。 | [源码](https://github.com/SmKou/model-liberty-fable) · [模型说明](https://github.com/SmKou/model-liberty-fable) · `直接打开 index.html` |
+| 333 · **Cotton and Tide** | 在古代秘鲁选择渔民、棉农、筑台者或绳结记录者，体验五年季节变化。 | [试玩](https://aiarcade.games/play/cotton-and-tide) · [源码](https://github.com/SmKou/model-liberty-fable) · [模型说明](https://github.com/SmKou/model-liberty-fable) · `直接打开 index.html` |
 | 334 · **Çarşı Baskını** | 在浏览器中的三维关卡完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur1/fable-5.2) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
 | 335 · **Son Karakol** | 在浏览器中的三维关卡完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/fable-5.2/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur2/fable-5.2) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
 
@@ -405,7 +405,7 @@
 | 336 · **Signal Lost · 深空失联** | 探索失联的研究船，沿船员记录推进营救任务。 | [试玩](https://fangchenantek.github.io/signal-lost/?lang=en) · [源码](https://github.com/fangchenantek/signal-lost) · [模型与运行说明](https://github.com/fangchenantek/signal-lost#readme) |
 | 337 · **Dust and Deception** | 切换三名角色找回土地契据，再前往红色农场。 | [试玩](https://dust-and-deception.vercel.app/) · [源码](https://github.com/codemircan/My-GPT6.3-Astra-Demos/tree/main/dust-and-deception) · [模型与运行说明](https://github.com/codemircan/My-GPT6.3-Astra-Demos#readme) |
 | 338 · **Riviera Rush** | 选择赛车并在海岸、山路与乡间赛道挑战七名对手。 | [试玩](https://riviera-rush.vercel.app/) · [源码](https://github.com/codemircan/My-GPT6.3-Astra-Demos/tree/main/riviera-rush) · [模型与运行说明](https://github.com/codemircan/My-GPT6.3-Astra-Demos#readme) |
-| 339 · **ROT RUN · Neon 777** | 在霓虹火山岛布置防御并抵御多波敌人。 | [源码](https://github.com/deathknowing-boop/rot-run/blob/main/index.html) · [作者 About 模型说明](https://github.com/deathknowing-boop/rot-run) · `直接打开 index.html` |
+| 339 · **ROT RUN · Neon 777** | 在霓虹火山岛布置防御并抵御多波敌人。 | [试玩](https://aiarcade.games/play/rot-run-neon-777) · [源码](https://github.com/deathknowing-boop/rot-run/blob/main/index.html) · [作者 About 模型说明](https://github.com/deathknowing-boop/rot-run) · `直接打开 index.html` |
 | 340 · **Willowbrook · The Great Valley** | 在山谷中骑行、接送物品并探索村庄的八个周边区域。 | [源码](https://github.com/ViyaanMishra/WillowBook) · [模型与运行说明](https://github.com/ViyaanMishra/WillowBook#readme) · `在仓库根目录运行 python3 -m http.server 3000 --bind 127.0.0.1，打开 localhost:3000` |
 | 341 · **Winter Forge** | 用手机扫描打印的标记，按线索组合材料解开寻宝谜题。 | [试玩](https://ayebear.com/scavenger-hunt-2026) · [源码](https://github.com/ayebear/scavenger-hunt-2026) · [模型与运行说明](https://github.com/ayebear/scavenger-hunt-2026#readme) |
 | 342 · **Jelajah Antariksa** | 在单文件三维太空游戏中驾驶并探索星际场景。 | [源码](https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa/blob/main/jelajah-antariksa.html) · [模型与运行说明](https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa#readme) · `直接打开 jelajah-antariksa.html，或 npx serve .` |
@@ -540,7 +540,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 53 款
+## 附录：站上还有这 56 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -597,6 +597,9 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **MindWink（ChatGPT 与 Codex，版本未注明）** | 每天一轮四选一问答，三次失误出局，可用求助道具续命。 | [试玩](https://aiarcade.games/play/mindwink-z5baih) |
 | **Neon Bay（OpenAI Codex，版本未注明）** | 经营像素风咖啡馆，谈下每日拿铁订单、跟随顾客跑遍小镇并收购对手。 | [试玩](https://aiarcade.games/play/neon-bay-hyb6gv) |
 | **PicWar: Three Bosses, Three Moves（OpenAI Codex，版本未注明）** | 从 24 位神话英雄中选一位，只用三招击败三名 Boss，包括玻璃关节的青铜巨人。 | [试玩](https://aiarcade.games/play/picwar-three-bosses-three-moves-jvvpfs) |
+| **Çarşı（Claude Opus 5.5 版）** | 在伊斯坦布尔集市街区独自于 1:55 内清下 A、B 两点，击倒五名巡逻机器人。 | [试玩](https://aiarcade.games/play/carsi-opus-5-5) |
+| **Çelik Fırtına（Claude Opus 5.5 版）** | 用三种武器、手雷与下蹲迎战波次，每第五波挑战 Boss Titan。 | [试玩](https://aiarcade.games/play/celik-firtina-opus-5-5) |
+| **Rocket Arena 3D · Night Circuit（Claude Opus 5.5 版）** | 驾驶火箭车在夜间球场一对一斗球，用壁面行驶、超音速和拆解在 2:30 决胜。 | [试玩](https://aiarcade.games/play/rocket-arena-claude) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -699,7 +702,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - Claude Opus 5.6 于 02:49:27 完成查询，零新增。Anthropic [模型目录](https://platform.claude.com/docs/en/models/overview)与[状态表](https://platform.claude.com/docs/en/about-claude/model-deprecations)仍未确认公开发布。
 - 8848 专项复查 Perplexity 组织、Aravind Srinivas 账号及 8848、Everest、everest.pplx.app 线索，仍未找到公开游戏源码。
 
-本轮新增 20 款、10 个新仓库。16 个浏览器试玩地址返回 HTTP 200，仅核验可访问性，未逐款完整游玩。目录现有 352 条、244 个仓库、250 条浏览器试玩链接。
+本轮新增 20 款、10 个新仓库。16 个浏览器试玩地址返回 HTTP 200，仅核验可访问性，未逐款完整游玩。目录现有 352 条、244 个仓库、252 条浏览器试玩链接。
 
 - **模型归属**以作者公开说明为准，具体模型见[游戏数据 CSV](data/games.csv)。
 - **试玩核验**只检查页面能否打开，完整游玩流程未逐款验证。
@@ -708,5 +711,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-14 复查站点 172 个在线试玩页，新增 21 页中仅 #255《Your Mug Is Now a Game》一款属于清单待补作品（页内 `codeRepository` 与作者 credits 均为 artem-kaseka/nbt-style-swap），已补入试玩链接并实测 HTTP 200；其余 20 页均为清单内已有试玩链接作品的镜像页，附录无新增。
 - **aiarcade 巡检**：2026-12-16 复查站点 220 个在线试玩页，新增 49 页中仅 #292《KICK ARC》一款属于清单待补作品（页内作者与 playUrl 均为 twfxlxy/kick-arc，源码链接多写一个 `x` 返回 404），已补入试玩链接并实测 HTTP 200；其余 48 页中 29 页为清单内已有试玩链接作品的镜像页，19 页为不属于清单任何条目的站点独占作品，已列入附录。
 - **aiarcade 巡检**：2026-12-17 复查站点 229 个在线试玩页，新增 9 页中仅 #330《零時電台 II ｜逆光航線・破拍》一款属于清单待补作品（页内 `codeRepository` 为 GasXGun/signal-04，作者 Gas，标题与玩法一致），已补入试玩链接并实测 HTTP 200；其余 8 页中 2 页为清单内已有试玩链接作品的镜像页（#327 Bellweather、#328/#329 Eclipse Tokyo），6 页为不属于清单任何条目的站点独占作品，已列入附录。
+- **aiarcade 巡检**：2026-12-18 复查站点 249 个在线试玩页，新增 20 页中 #333《Cotton and Tide》、#339《ROT RUN · Neon 777》两款属于清单待补作品（页内 `codeRepository` 分别为 SmKou/model-liberty-fable 与 deathknowing-boop/rot-run，标题与玩法一致），已补入试玩链接并实测 HTTP 200；其余 18 页中 15 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的 Claude Opus 5.5 版本作品（Çarşı、Çelik Fırtına、Rocket Arena 3D · Night Circuit），已列入附录。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

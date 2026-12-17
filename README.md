@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**332 款游戏与交互体验 · 234 款有浏览器试玩链接 · 附录另有 53 款**
+**352 款游戏与交互体验 · 250 款有浏览器试玩链接 · 附录另有 53 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,12 +12,12 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（73 款）](#五claude-fable-52-新作73-款)
+- [五、Claude Fable 5.2 新作（76 款）](#五claude-fable-52-新作76-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
-- [七、GPT-6.3 Astra 作品（47 款）](#七gpt-63-astra-作品47-款)
-- [八、Gemini 4 Carbon 作品（13 款）](#八gemini-4-carbon-作品13-款)
-- [九、Gemini 4 Neon 作品（42 款）](#九gemini-4-neon-作品42-款)
+- [七、GPT-6.3 Astra 作品（55 款）](#七gpt-63-astra-作品55-款)
+- [八、Gemini 4 Carbon 作品（15 款）](#八gemini-4-carbon-作品15-款)
+- [九、Gemini 4 Neon 作品（49 款）](#九gemini-4-neon-作品49-款)
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
@@ -152,7 +152,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（73 款）
+## 五、Claude Fable 5.2 新作（76 款）
 
 ### 开放世界与恐怖对照
 
@@ -246,6 +246,14 @@
 | 264 · **Deep Court: philosophers fighting** | 从三条回答里选出反驳哲学名言的正确回应，连续闯过七位哲学家。 | [试玩](https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/) · [源码与模型说明](https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting#readme) |
 | 267 · **RUBBLE RIG — Downtown Demolition** | 驾驶拆楼卡车摧毁市中心建筑，在两分钟计时模式里争取最高破坏分。 | [模型归属](https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon#open-the-builds) · [源码与运行说明](https://github.com/Barty-Bart/gpt-6.3-astra-vs-fable-5.2-vs-gemini-4-neon/blob/main/builds/2-destruction-game/claude-fable-5.2/README.md) |
 
+### 本轮补录（2026-12-18）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 333 · **Cotton and Tide** | 在古代秘鲁选择渔民、棉农、筑台者或绳结记录者，体验五年季节变化。 | [源码](https://github.com/SmKou/model-liberty-fable) · [模型说明](https://github.com/SmKou/model-liberty-fable) · `直接打开 index.html` |
+| 334 · **Çarşı Baskını** | 在浏览器中的三维关卡完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur1/fable-5.2) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
+| 335 · **Son Karakol** | 在浏览器中的三维关卡完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/fable-5.2/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur2/fable-5.2) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
+
 ### 附：同款对照中的 Claude Opus 5.5 版本（6 款）
 
 这些作品与清单中的其他模型版本使用同一提示词。
@@ -338,7 +346,7 @@
 | --- | --- | --- |
 | 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
 
-## 七、GPT-6.3 Astra 作品（47 款）
+## 七、GPT-6.3 Astra 作品（55 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -390,7 +398,20 @@
 | 330 · **零時電台 II ｜逆光航線・破拍** | 切换四名驾驶员的技能，在航线上冲刺击破敌方攻势。 | [试玩](https://aiarcade.games/play/signal-04-astra) · [源码](https://github.com/GasXGun/signal-04/blob/main/astra.html) · [模型与运行说明](https://github.com/GasXGun/signal-04#readme) |
 | 331 · **Grid Stacker（GPT-6.3 Astra 移植版）** | 选择棋盘形状和方块组合，旋转堆叠并消行刷新成绩。 | [源码](https://github.com/brett-macisaac/grid-stacker-ts/tree/master/grid_stacker_3js) · [模型与运行说明](https://github.com/brett-macisaac/grid-stacker-ts#readme) |
 
-## 八、Gemini 4 Carbon 作品（13 款）
+### 本轮补录（2026-12-18）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 336 · **Signal Lost · 深空失联** | 探索失联的研究船，沿船员记录推进营救任务。 | [试玩](https://fangchenantek.github.io/signal-lost/?lang=en) · [源码](https://github.com/fangchenantek/signal-lost) · [模型与运行说明](https://github.com/fangchenantek/signal-lost#readme) |
+| 337 · **Dust and Deception** | 切换三名角色找回土地契据，再前往红色农场。 | [试玩](https://dust-and-deception.vercel.app/) · [源码](https://github.com/codemircan/My-GPT6.3-Astra-Demos/tree/main/dust-and-deception) · [模型与运行说明](https://github.com/codemircan/My-GPT6.3-Astra-Demos#readme) |
+| 338 · **Riviera Rush** | 选择赛车并在海岸、山路与乡间赛道挑战七名对手。 | [试玩](https://riviera-rush.vercel.app/) · [源码](https://github.com/codemircan/My-GPT6.3-Astra-Demos/tree/main/riviera-rush) · [模型与运行说明](https://github.com/codemircan/My-GPT6.3-Astra-Demos#readme) |
+| 339 · **ROT RUN · Neon 777** | 在霓虹火山岛布置防御并抵御多波敌人。 | [源码](https://github.com/deathknowing-boop/rot-run/blob/main/index.html) · [作者 About 模型说明](https://github.com/deathknowing-boop/rot-run) · `直接打开 index.html` |
+| 340 · **Willowbrook · The Great Valley** | 在山谷中骑行、接送物品并探索村庄的八个周边区域。 | [源码](https://github.com/ViyaanMishra/WillowBook) · [模型与运行说明](https://github.com/ViyaanMishra/WillowBook#readme) · `在仓库根目录运行 python3 -m http.server 3000 --bind 127.0.0.1，打开 localhost:3000` |
+| 341 · **Winter Forge** | 用手机扫描打印的标记，按线索组合材料解开寻宝谜题。 | [试玩](https://ayebear.com/scavenger-hunt-2026) · [源码](https://github.com/ayebear/scavenger-hunt-2026) · [模型与运行说明](https://github.com/ayebear/scavenger-hunt-2026#readme) |
+| 342 · **Jelajah Antariksa** | 在单文件三维太空游戏中驾驶并探索星际场景。 | [源码](https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa/blob/main/jelajah-antariksa.html) · [模型与运行说明](https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa#readme) · `直接打开 jelajah-antariksa.html，或 npx serve .` |
+| 343 · **Rocket Arena 3D · Night Circuit（GPT-6.3 Astra 版）** | 驾驶小车争抢足球并把球送入对方球门。 | [试玩](https://mausertheking.github.io/ai-rocket-battle/) · [源码](https://github.com/Mausertheking/ai-rocket-battle/tree/main/codex) · [模型与运行说明](https://github.com/Mausertheking/ai-rocket-battle#readme) |
+
+## 八、Gemini 4 Carbon 作品（15 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -408,7 +429,14 @@
 | 316 · **CHRONO STAGE** | 驾驶赛车挑战六站拉力赛段和锦标赛。 | [试玩](https://jerryliu369.github.io/43gg/?app=chrono-stage) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/chrono-stage) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 | 317 · **回响圣咏** | 录下四种角色的动作残影，协同讨伐三幕首领。 | [试玩](https://jerryliu369.github.io/43gg/?app=symphony-raid) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/symphony-raid) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 
-## 九、Gemini 4 Neon 作品（42 款）
+### 本轮补录（2026-12-18）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 344 · **Çarşı Operasyonu** | 在三维关卡中完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur1/neon-carbon) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
+| 345 · **Karbon Protokolü** | 在三维关卡中完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/neon-carbon/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur2/neon-carbon) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
+
+## 九、Gemini 4 Neon 作品（49 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -463,6 +491,18 @@
 | 318 · **炽穹弹炉** | 弹射符钉攒连击，锻造弹丸和遗物挑战三幕首领。 | [试玩](https://jerryliu369.github.io/43gg/?app=ember-forge) · [源码](https://github.com/JerryLiu369/43gg/tree/main/src/apps/ember-forge) · [模型与运行说明](https://github.com/JerryLiu369/43gg#readme) |
 | 321 · **SpiderShot** | 在五层多云场景中驾驶守护者，逐关升级并挑战最终首领。 | [源码](https://github.com/powerkimhub/spider-shot) · [模型说明](https://github.com/powerkimhub/spider-shot#readme) · [本地运行](https://github.com/powerkimhub/spider-shot/blob/main/docs/INSTALL_GUIDE.md) |
 | 332 · **Tetractoe** | 与另一名玩家异步落子，抢先连成四子。 | [源码](https://github.com/Waridley/tetractoe) · [模型与运行说明](https://github.com/Waridley/tetractoe#readme) |
+
+### 本轮补录（2026-12-18）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 346 · **Çarşı Harekâtı** | 在集市场景中完成三维对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-4/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur1/neon-4) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
+| 347 · **Solaris Breach** | 在第二轮三维关卡中完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/neon-4/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur2/neon-4) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
+| 348 · **Orbital Slingshot Telemetry** | 调整发射参数，利用天体引力完成轨道弹弓谜题。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/orbital-slingshot/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/08-orbital-slingshot) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
+| 349 · **Prism Relay** | 摆放与旋转光学元件，将光束引向关卡目标。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/prism-relay/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/11-prism-relay) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
+| 350 · **Silicon Breadboard** | 连接数字逻辑元件，按真值表完成电路谜题。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/silicon-breadboard/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/13-silicon-breadboard) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
+| 351 · **Signal Junction** | 实时切换铁路道岔，为列车安排安全线路。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/signal-junction/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/14-signal-junction) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
+| 352 · **Pinball Ricochet** | 操纵弹珠台完成目标并累积得分。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/pinball-ricochet/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/15-pinball-ricochet) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
 
 ## 十、GLM-5.4 作品（14 款）
 
@@ -648,6 +688,18 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - 同提示词的不同模型版本分别收录，多模型协作按作者披露标注。
 
 ## 收录与核验
+
+**2026-12-18 检索记录（Asia/Taipei）**。六个模型均完成从各自 12/17 成功检查点续查，GitHub 创建与推送查询覆盖 12/14 UTC 至本轮，回溯超过 48 小时，并核对合集与作者仓库。
+
+- Claude Fable 5.2 于 02:47:52 完成关键词查询，新增 3 款。
+- GPT-6.3 Astra 于 02:48:34 完成查询，新增 8 款。
+- Gemini 4 Carbon 于 02:48:42 完成查询，新增 2 款。
+- Gemini 4 Neon 于 02:48:52 完成查询，新增 7 款。
+- GLM-5.4 于 02:49:13 完成查询，覆盖 GLM-5.4、GLM 5.4、GLM5.4，零新增。
+- Claude Opus 5.6 于 02:49:27 完成查询，零新增。Anthropic [模型目录](https://platform.claude.com/docs/en/models/overview)与[状态表](https://platform.claude.com/docs/en/about-claude/model-deprecations)仍未确认公开发布。
+- 8848 专项复查 Perplexity 组织、Aravind Srinivas 账号及 8848、Everest、everest.pplx.app 线索，仍未找到公开游戏源码。
+
+本轮新增 20 款、10 个新仓库。16 个浏览器试玩地址返回 HTTP 200，仅核验可访问性，未逐款完整游玩。目录现有 352 条、244 个仓库、250 条浏览器试玩链接。
 
 - **模型归属**以作者公开说明为准，具体模型见[游戏数据 CSV](data/games.csv)。
 - **试玩核验**只检查页面能否打开，完整游玩流程未逐款验证。

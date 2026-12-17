@@ -397,13 +397,13 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | 零時電台 II ｜逆光航線・破拍 | GasXGun/signal-04 | HTML | HTML + JavaScript + Canvas + Web Audio | 无构建 | [🎮 试玩](https://aiarcade.games/play/signal-04-astra)；独立 HTML；直接打开 astra.html | — | README 明确 GPT-6.3 Astra 重构破拍版，独立保存进度与分数 | GPT-6.3 Astra |
 | Grid Stacker（GPT-6.3 Astra 移植版） | brett-macisaac/grid-stacker-ts | TypeScript | Three.js + React | Vite + TypeScript | 在 grid_stacker_3js/ 中 npm install && npm run dev | — | README 明确 grid_stacker_3js 为 GPT-6.3 Astra 制作的移植版 | GPT-6.3 Astra |
 | Tetractoe | Waridley/tetractoe | TypeScript | React + Vite + TypeScript | npm | Node.js 24+；npm install && npm run dev，启动网页和中继 | — | README 标注 DeepSeek 完成主要工作，GLM-5.3 与 Gemini 4 Neon 提供协助 | Gemini 4 Neon; DeepSeek-V4.1-Flash-1017; GLM-5.3 |
-| Cotton and Tide | SmKou/model-liberty-fable | JavaScript | 原生 JavaScript | 无构建 | 直接打开 index.html | — | 仓库 About 标注 Fable 5.2；index.html 与 game.js 为游戏源码 | Claude Fable 5.2 |
+| Cotton and Tide | SmKou/model-liberty-fable | JavaScript | 原生 JavaScript | 无构建 | [🎮 试玩](https://aiarcade.games/play/cotton-and-tide)；直接打开 index.html | — | 仓库 About 标注 Fable 5.2；index.html 与 game.js 为游戏源码 | Claude Fable 5.2 |
 | Çarşı Baskını | zafylmz/yapay-zeka-fps-testi | HTML | HTML + Three.js | 无构建 | 浏览器试玩；本地打开对应目录的 index.html | — | 作者 README 按轮次列出 Claude Fable 5.2 版本 | Claude Fable 5.2 |
 | Son Karakol | zafylmz/yapay-zeka-fps-testi | HTML | HTML + Three.js | 无构建 | 浏览器试玩；本地打开对应目录的 index.html | — | 作者 README 按轮次列出 Claude Fable 5.2 版本 | Claude Fable 5.2 |
 | Signal Lost · 深空失联 | fangchenantek/signal-lost | TypeScript | Three.js + WebGL + Web Audio | npm / esbuild | 浏览器试玩；发行页提供离线单文件 | — | README 明确标注 Codex / GPT 6.3 Astra 辅助开发 | GPT-6.3 Astra |
 | Dust and Deception | codemircan/My-GPT6.3-Astra-Demos | HTML | Three.js + WebGL | 无构建 | 打开 dust-and-deception/index.html，需联网加载 Three.js | — | 作者 README 明确合集由 GPT-6.3 Astra 制作 | GPT-6.3 Astra |
 | Riviera Rush | codemircan/My-GPT6.3-Astra-Demos | JavaScript | Three.js + Rapier | Vite + npm | 在 riviera-rush/ 中 npm ci && npm run dev | — | 作者 README 明确合集由 GPT-6.3 Astra 制作 | GPT-6.3 Astra |
-| ROT RUN · Neon 777 | deathknowing-boop/rot-run | HTML | Canvas + Web Audio | 无构建 | 直接打开 index.html | — | 仓库 About 明确写明由 GPT-6.3 Astra 生成 | GPT-6.3 Astra |
+| ROT RUN · Neon 777 | deathknowing-boop/rot-run | HTML | Canvas + Web Audio | 无构建 | [🎮 试玩](https://aiarcade.games/play/rot-run-neon-777)；直接打开 index.html | — | 仓库 About 明确写明由 GPT-6.3 Astra 生成 | GPT-6.3 Astra |
 | Willowbrook · The Great Valley | ViyaanMishra/WillowBook | JavaScript | WebGL + WebAssembly | 无构建（运行现有文件） | 在仓库根目录运行 python3 -m http.server 3000 --bind 127.0.0.1，打开 localhost:3000 | — | 仓库 About 明确标注 made with GPT 6.3 Astra；README 提供启动方式 | GPT-6.3 Astra |
 | Winter Forge | ayebear/scavenger-hunt-2026 | JavaScript | Three.js + WebXR | Vite + npm | npm ci && npm run dev；手机 ARCore 与 Chrome，按 README 准备标记 | — | 仓库 About 明确标注 GPT 6.3 Astra medium | GPT-6.3 Astra |
 | Jelajah Antariksa | RafiulM/gpt-6.3-astra-jelajah-antariksa | HTML | Three.js | 无构建 | 直接打开 jelajah-antariksa.html，或 npx serve . | — | README 明确标注 GPT 6.3 Astra 按 PRD 制作 | GPT-6.3 Astra |

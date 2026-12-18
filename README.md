@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**382 款游戏与交互体验 · 275 款有浏览器试玩链接 · 附录另有 56 款**
+**382 款游戏与交互体验 · 275 款有浏览器试玩链接 · 附录另有 63 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（56 款）](#附录站上还有这-56-款)
+- [附录（63 款）](#附录站上还有这-63-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -596,7 +596,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 56 款
+## 附录：站上还有这 63 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -656,6 +656,13 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Çarşı（Claude Opus 5.5 版）** | 在伊斯坦布尔集市街区独自于 1:55 内清下 A、B 两点，击倒五名巡逻机器人。 | [试玩](https://aiarcade.games/play/carsi-opus-5-5) |
 | **Çelik Fırtına（Claude Opus 5.5 版）** | 用三种武器、手雷与下蹲迎战波次，每第五波挑战 Boss Titan。 | [试玩](https://aiarcade.games/play/celik-firtina-opus-5-5) |
 | **Rocket Arena 3D · Night Circuit（Claude Opus 5.5 版）** | 驾驶火箭车在夜间球场一对一斗球，用壁面行驶、超音速和拆解在 2:30 决胜。 | [试玩](https://aiarcade.games/play/rocket-arena-claude) |
+| **After Hours Arcade（GPT-6 / OpenAI Codex，作者自述）** | 分拣带干扰的包裹、平衡拥挤渡轮，再下潜 1200 米打捞沉日，三款小游戏共用一个大厅。 | [试玩](https://aiarcade.games/play/after-hours-arcade-oktdfz) |
+| **Bellwater: Last Crossing（OpenAI ChatGPT，作者自述）** | 提着提灯穿过三张涨水的码头棋盘，借水流箭头多滑一格，把光送到灯塔。 | [试玩](https://aiarcade.games/play/bellwater-last-crossing-edd9pb) |
+| **Luma Shoals（GPT-6 / OpenAI Codex，作者自述）** | 转动镜子让灯塔光束在网格里折射，点亮所有浮标，共 36 张海图加每日谜题。 | [试玩](https://aiarcade.games/play/luma-shoals-ptbbiq) |
+| **Pip’s Gift Hunt – 3 Riddles（OpenAI Codex，作者自述）** | 跟夜邮狐狸 Pip 解三道看图谜题，集齐 F、O、X 三个字母打开包裹。 | [试玩](https://aiarcade.games/play/pips-gift-hunt-3-riddles-e7kd9x) |
+| **Seven Seconds Early（OpenAI Codex，作者自述）** | 两名玩家交换无线电台日志与四盘磁带的线索，拼回父女最后的口哨二重奏。 | [试玩](https://aiarcade.games/play/seven-seconds-early-nsqdth) |
+| **Splitlight 250 — Lights Out（GPT-6 / OpenAI Codex，作者自述）** | 五盏起步灯全灭时立刻点击或按空格，三轮取反应时间中位数定胜负。 | [试玩](https://aiarcade.games/play/splitlight-250-lights-out-ula4zp) |
+| **Zeeqit（ChatGPT 与 Codex，作者自述）** | 把野生生物打弱到半血，再抓准时机用封印瓶收服，随后骑乘它们在山谷里探索和对战。 | [试玩](https://aiarcade.games/play/zeeqit-icitnf) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -781,5 +788,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-16 复查站点 220 个在线试玩页，新增 49 页中仅 #292《KICK ARC》一款属于清单待补作品（页内作者与 playUrl 均为 twfxlxy/kick-arc，源码链接多写一个 `x` 返回 404），已补入试玩链接并实测 HTTP 200；其余 48 页中 29 页为清单内已有试玩链接作品的镜像页，19 页为不属于清单任何条目的站点独占作品，已列入附录。
 - **aiarcade 巡检**：2026-12-17 复查站点 229 个在线试玩页，新增 9 页中仅 #330《零時電台 II ｜逆光航線・破拍》一款属于清单待补作品（页内 `codeRepository` 为 GasXGun/signal-04，作者 Gas，标题与玩法一致），已补入试玩链接并实测 HTTP 200；其余 8 页中 2 页为清单内已有试玩链接作品的镜像页（#327 Bellweather、#328/#329 Eclipse Tokyo），6 页为不属于清单任何条目的站点独占作品，已列入附录。
 - **aiarcade 巡检**：2026-12-18 复查站点 249 个在线试玩页，新增 20 页中 #333《Cotton and Tide》、#339《ROT RUN · Neon 777》两款属于清单待补作品（页内 `codeRepository` 分别为 SmKou/model-liberty-fable 与 deathknowing-boop/rot-run，标题与玩法一致），已补入试玩链接并实测 HTTP 200；其余 18 页中 15 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的 Claude Opus 5.5 版本作品（Çarşı、Çelik Fırtına、Rocket Arena 3D · Night Circuit），已列入附录。
+- **aiarcade 巡检**：2026-12-19 复查站点 256 个在线试玩页，新增 7 页均不属于清单待补的 107 款作品，主榜试玩链接数不变（275 款），7 款站点独占作品（After Hours Arcade、Bellwater: Last Crossing、Luma Shoals、Pip’s Gift Hunt – 3 Riddles、Seven Seconds Early、Splitlight 250 — Lights Out、Zeeqit）已列入附录，链接均实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

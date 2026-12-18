@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**352 款游戏与交互体验 · 252 款有浏览器试玩链接 · 附录另有 56 款**
+**382 款游戏与交互体验 · 275 款有浏览器试玩链接 · 附录另有 56 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,12 +12,12 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（76 款）](#五claude-fable-52-新作76-款)
+- [五、Claude Fable 5.2 新作（77 款）](#五claude-fable-52-新作77-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
-- [七、GPT-6.3 Astra 作品（55 款）](#七gpt-63-astra-作品55-款)
-- [八、Gemini 4 Carbon 作品（15 款）](#八gemini-4-carbon-作品15-款)
-- [九、Gemini 4 Neon 作品（49 款）](#九gemini-4-neon-作品49-款)
+- [七、GPT-6.3 Astra 作品（82 款）](#七gpt-63-astra-作品82-款)
+- [八、Gemini 4 Carbon 作品（16 款）](#八gemini-4-carbon-作品16-款)
+- [九、Gemini 4 Neon 作品（53 款）](#九gemini-4-neon-作品53-款)
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
@@ -152,7 +152,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（76 款）
+## 五、Claude Fable 5.2 新作（77 款）
 
 ### 开放世界与恐怖对照
 
@@ -273,6 +273,12 @@
 | 322 · **World of Oldcraft: The Broken Sky**（Fable 5.2、Opus 5.5、GPT-6.2 与 6.3 Astra 协作） | 在开放世界里接任务、骑乘与滑翔，也可进入多人服务器。 | [源码](https://github.com/witnesstodark/broken-sky) · [模型与运行说明](https://github.com/witnesstodark/broken-sky#readme) |
 | 328 · **Eclipse Tokyo（Fable 版）** | 挥剑穿过雨夜东京，格挡敌人并在月蚀时释放终极技。 | [试玩](https://claude.ai/artifact/StXe8pLTTrnpY9w539RQvL) · [源码](https://github.com/shim0114/eclipse-tokyo/tree/20261212-claude-fable-5.2) · [模型与运行说明](https://github.com/shim0114/eclipse-tokyo#readme) |
 
+### 补录：WebSweeper
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 256 · **WebSweeper**（Claude Fable 5.2） | 玩扫雷并查看每格地雷概率，也可让求解器替你走下一步。 | [试玩](https://mrybok.github.io/SlopSweeper/) · [源码与模型说明](https://github.com/mrybok/SlopSweeper/blob/main/README.md) |
+
 ## 六、GPT-6.2 Astra 作品（46 款）
 
 ### 冒险、动作与竞速
@@ -346,7 +352,7 @@
 | --- | --- | --- |
 | 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
 
-## 七、GPT-6.3 Astra 作品（55 款）
+## 七、GPT-6.3 Astra 作品（82 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -411,7 +417,45 @@
 | 342 · **Jelajah Antariksa** | 在单文件三维太空游戏中驾驶并探索星际场景。 | [源码](https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa/blob/main/jelajah-antariksa.html) · [模型与运行说明](https://github.com/RafiulM/gpt-6.3-astra-jelajah-antariksa#readme) · `直接打开 jelajah-antariksa.html，或 npx serve .` |
 | 343 · **Rocket Arena 3D · Night Circuit（GPT-6.3 Astra 版）** | 驾驶小车争抢足球并把球送入对方球门。 | [试玩](https://mausertheking.github.io/ai-rocket-battle/) · [源码](https://github.com/Mausertheking/ai-rocket-battle/tree/main/codex) · [模型与运行说明](https://github.com/Mausertheking/ai-rocket-battle#readme) |
 
-## 八、Gemini 4 Carbon 作品（15 款）
+### 本轮补录（2026-12-19）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 353 · **Crossfall** | 在多张竞技地图中进行单人或好友对战，挑战计时赛程。 | [试玩](https://jinkgames.com/crossfall/) · [源码](https://github.com/jinkgames/crossfall) · [作者模型说明](https://www.reddit.com/r/vibecoding/comments/1ymki39/i_let_gpt63_astra_watch_youtube_overnight_to/) |
+| 354 · **Project MAYHEM** | 在索拉群岛驾驶和步行，接取工作并探索不同载具。 | [源码](https://github.com/Raj-dev07/MAYHEM) · npm ci && npm run dev |
+| 355 · **Rimefall** | 选择滑雪或单板，在雪山线路中完成练习并挑战自由滑行。 | [试玩](https://ammosu.github.io/rimefall/) · [源码](https://github.com/ammosu/rimefall) |
+| 356 · **Dustwake · Freeride Descent** | 骑山地自行车穿过峡谷赛道，选择路线并完成计时下坡。 | [试玩](https://ammosu.github.io/dustwake/) · [源码](https://github.com/ammosu/dustwake) |
+| 357 · **雾灯渔记 · Mistlight Bay** | 驾驶小船钓取十二种鱼，完成灯塔委托并升级渔具。 | [源码](https://github.com/yonghua848/MistlightBay) · 直接打开 index.html |
+| 358 · **岚境 · 风暴灯塔** | 骑车探索海岸，向导处领取任务并前往风暴灯塔。 | [源码](https://github.com/zhishui315/AI_game_1) · Godot 4.4.1 打开 game/project.godot 后按 F5；另有 Windows 试玩版 |
+| 359 · **Above the Forgotten Kingdom** | 骑乘巨龙穿越枫林与云层，寻找六座风铃。 | [含源码的发行 ZIP](https://github.com/pradeepxkapoor/above-the-forgotten-kingdom/releases/download/v2.0.0/Above-the-Forgotten-Kingdom-Game.zip) · [作者模型说明](https://www.reddit.com/r/TopologyAI/comments/1ylgai7/a_playable_dragonriding_demo_built_with_gpt63/) · 下载 v2.0.0 游戏 ZIP，解压后运行 Play.cmd；源码在 ZIP 的 src/，可用 Build.cmd 构建 |
+
+| 360 · **落日之后 · After Sunset** | 驾车探索澄湾市，完成照片线索与电台故事任务。 | [含内联源码的 HTML](https://github.com/Lyn-zzj/after-sunset/releases/download/v10/after-sunset-v10.html) · [作者说明](https://github.com/Lyn-zzj/after-sunset#readme) · 下载后用桌面 Chrome 打开 |
+
+### 本轮补录续（2026-12-19）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 363 · **第九间商店 · The Ninth Shop** | 在雨后东京商店街寻找第九间店，观察倒影与声音线索。 | [试玩](https://yuanaruru.com/the-ninth-shop/) · [源码](https://github.com/workingyuanyuan/the-ninth-shop) |
+| 364 · **Salmon Run** | 操纵鲑鱼沿河游动，潜入水下并跃过障碍。 | [试玩](https://salmon.petergostev.chatgpt.site/) · [源码](https://github.com/petergpt/salmon-run) |
+| 365 · **RIFT** | 在极小的网页街机中躲避障碍并争取得分。 | [试玩](https://emiryz-162.github.io/kb-oyunlari/1kb/) · [源码](https://github.com/Emiryz-162/kb-oyunlari/tree/main/1kb) |
+| 366 · **Son Yörünge** | 操纵轨道上的飞行体，完成躲避与收集挑战。 | [试玩](https://emiryz-162.github.io/kb-oyunlari/10kb/) · [源码](https://github.com/Emiryz-162/kb-oyunlari/tree/main/10kb) |
+| 367 · **Neon Rush · 100 KB** | 在霓虹街机赛场中移动并完成挑战。 | [试玩](https://emiryz-162.github.io/kb-oyunlari/100kb/) · [源码](https://github.com/Emiryz-162/kb-oyunlari/tree/main/100kb) |
+| 368 · **赛博攻城 3D · Astra** | 在可破坏的三维场景中完成对战关卡。 | [试玩](https://mitfleg.github.io/cyber-siege-3d-ai-battle/astra/) · [源码](https://github.com/mitfleg/cyber-siege-3d-ai-battle/tree/main/astra) |
+| 369 · **棕榈海湾 · Palmline** | 沿海岸驾驶，选择计时赛或速递任务。 | [试玩](https://tingfeng347.github.io/windart/?demo=palmline) · [源码](https://github.com/tingfeng347/windart/tree/main/src/studios/palmline) |
+| 370 · **Astra Adventures · 星际奇航** | 操纵飞行器穿越太空关卡。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/astra.js) · 在掌机中选择对应卡带 |
+| 371 · **Mossbound · 苔原奇旅** | 在苔原平台间跳跃前进。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/mossbound.js) · 在掌机中选择对应卡带 |
+| 372 · **Neon Maze · 霓虹迷宫** | 穿过迷宫，收集能量并躲避追逐。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/maze.js) · 在掌机中选择对应卡带 |
+| 373 · **Sunset Skip · 落日冲浪** | 跃过浮标并收集金币。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/horizon.js) · 在掌机中选择对应卡带 |
+| 374 · **Glow Grove · 萤光森林** | 在森林中追逐并捕捉萤火虫。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/horizon.js) · 在掌机中选择对应卡带 |
+| 375 · **Neon Drive · 霓虹飞驰** | 在霓虹道路上避开前车。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/horizon.js) · 在掌机中选择对应卡带 |
+| 376 · **Polar Post · 极地邮差** | 在冰面滑行并收集信件。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/tempo.js) · 在掌机中选择对应卡带 |
+| 377 · **Lunar Guard · 月球卫士** | 旋转护盾拦截来袭的彗星。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/tempo.js) · 在掌机中选择对应卡带 |
+| 378 · **Bento Beat · 便当节拍** | 按音符节奏输入对应方向。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/tempo.js) · 在掌机中选择对应卡带 |
+| 379 · **Cloud Chaser · 追云者** | 踩着云朵向上跳跃。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/worlds.js) · 在掌机中选择对应卡带 |
+| 380 · **Sand Vault · 黄沙宝库** | 在沙漠迷宫里寻找宝石。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/worlds.js) · 在掌机中选择对应卡带 |
+| 381 · **Bubble Reef · 泡泡珊瑚礁** | 控制上浮并收集水中气泡。 | [试玩](https://tingfeng347.github.io/windart/?demo=arcade) · [源码](https://github.com/tingfeng347/windart/blob/main/src/pixel/worlds.js) · 在掌机中选择对应卡带 |
+
+## 八、Gemini 4 Carbon 作品（16 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -436,7 +480,13 @@
 | 344 · **Çarşı Operasyonu** | 在三维关卡中完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur1/neon-carbon) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
 | 345 · **Karbon Protokolü** | 在三维关卡中完成对战挑战。 | [试玩](https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/neon-carbon/) · [源码](https://github.com/zafylmz/yapay-zeka-fps-testi/tree/main/tur2/neon-carbon) · [模型与运行说明](https://github.com/zafylmz/yapay-zeka-fps-testi#readme) |
 
-## 九、Gemini 4 Neon 作品（49 款）
+### 本轮补录续（2026-12-19）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 382 · **赛博攻城 3D · Carbon** | 在可破坏的三维场景中完成对战关卡。 | [试玩](https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/) · [源码](https://github.com/mitfleg/cyber-siege-3d-ai-battle/tree/main/carbon) |
+
+## 九、Gemini 4 Neon 作品（53 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -480,7 +530,6 @@
 | --- | --- | --- |
 | 254 · **Project Meridian**（Gemini 4 Neon、GPT-6.2 Astra 与 Claude Opus 5.5 协作） | 经营文明从远古发展到现代，通过征服、太空飞行、经济或文化胜利达成目标。 | [试玩](https://project-meridian-11s.pages.dev/) · [源码与 About 模型说明](https://github.com/Jdiller-86/project-meridian) · [源码运行说明](https://github.com/Jdiller-86/project-meridian#readme) |
 | 255 · **Your Mug Is Now a Game**（Gemini 4 Neon 与 Nano Banana 3 协作） | 操纵拟人杯子跳过平台、收集星星并抵达终点，途中切换不同材质风格。 | [试玩](https://aiarcade.games/play/your-mug) · [源码与游戏报告](https://github.com/artem-kaseka/nbt-style-swap/blob/main/REPORT.md) · [About 模型说明](https://github.com/artem-kaseka/nbt-style-swap)<br>本地 `npm install && npm run dev` |
-| 256 · **WebSweeper**（Claude Fable 5.2） | 玩扫雷并查看每格地雷概率，也可让求解器替你走下一步。 | [试玩](https://mrybok.github.io/SlopSweeper/) · [源码与模型说明](https://github.com/mrybok/SlopSweeper/blob/main/README.md) |
 | 257 · **The Starry Night — Living 3D World**（Gemini 4 Neon） | 骑行探索《星夜》风格的山谷，发现六处地标并游览动态夜景。 | [试玩](https://the-starry-night-living-3d-world.ai.studio) · [源码与模型说明](https://github.com/RahulNaugariya/starry-night-3d-world#ai-development-attribution) |
 | 258 · **Quadrillion Carrots Coop**（社区联机 Mod；GPT-6.2 Astra 与 Gemini 4 Neon 协作） | 为原作加入最多 16 人合作农场；需 Windows 版《Quadrillion Carrots》Build 27146853。 | [源码、模型分工与安装说明](https://github.com/xDVitxD/Quadrillion-Carrots-Coop#readme) |
 | 262 · **AI Girls Silicon Valley HQ · 硅谷双层 AI 总部**（Gemini 4 Neon 与 Nano Banana 3 协作） | 操控五名 AI 角色在双层总部穿行，并在玻璃桥对战中击破对手三层护盾。 | [试玩](https://fanhhh1103.github.io/ai-girls-silicon-valley-hq/) · [源码与模型说明](https://github.com/fanhhh1103/ai-girls-silicon-valley-hq#readme) |
@@ -503,6 +552,13 @@
 | 350 · **Silicon Breadboard** | 连接数字逻辑元件，按真值表完成电路谜题。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/silicon-breadboard/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/13-silicon-breadboard) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
 | 351 · **Signal Junction** | 实时切换铁路道岔，为列车安排安全线路。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/signal-junction/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/14-signal-junction) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
 | 352 · **Pinball Ricochet** | 操纵弹珠台完成目标并累积得分。 | [试玩](https://mehditalebi.dev/showcase/gemini-4-neon/pinball-ricochet/) · [源码](https://github.com/mehditalebidev/gemini-4-neon-showcase/tree/main/15-pinball-ricochet) · [模型与运行说明](https://github.com/mehditalebidev/gemini-4-neon-showcase#readme) |
+
+### 本轮补录（2026-12-19）
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 361 · **Geetanagar 3D**（Gemini 4 Neon 与 Claude Opus 5.5 协作） | 在阿萨姆街区探索、与居民交谈并骑车。 | [源码](https://github.com/dhrrishitvdeka/geetanagar-3d-playable) · [Windows 发行版](https://github.com/dhrrishitvdeka/geetanagar-3d-playable/releases) · 源码运行 cargo run --release -p geet-app |
+| 362 · **Beanie Masters**（Gemini 4 Neon、Claude Opus 5.5 与 Grok 4.7 协作） | 选择角色，在回合制物理对战中挑战对手。 | [源码](https://github.com/pixelgravity79/da-dream-team) · [模型分工](https://github.com/pixelgravity79/da-dream-team/blob/main/PLAN.md) · Godot 4 打开 project.godot 后运行 |
 
 ## 十、GLM-5.4 作品（14 款）
 
@@ -691,6 +747,19 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - 同提示词的不同模型版本分别收录，多模型协作按作者披露标注。
 
 ## 收录与核验
+
+**2026-12-19 检索记录（Asia/Taipei）**。六个模型均完成从 12/18 检查点续查，GitHub 创建与推送查询覆盖 12/15 UTC 至本轮，另核对合集、原作者仓库及发布帖。
+
+- Claude Fable 5.2 从 12/18 02:47:52 检查点续查，于 12/19 02:33:05 完成查询，零新增。
+- GPT-6.3 Astra 从 12/18 02:48:34 检查点续查，于 12/19 02:33:41 完成查询，新增 27 款。
+- Gemini 4 Carbon 从 12/18 02:48:42 检查点续查，于 12/19 02:33:48 完成查询，新增 1 款。
+- Gemini 4 Neon 从 12/18 02:48:52 检查点续查，于 12/19 02:33:57 完成查询，新增 2 款协作作品。
+- GLM-5.4 从 12/18 02:49:13 检查点续查，于 12/19 02:34:17 完成查询，覆盖 GLM-5.4、GLM 5.4、GLM5.4，零新增。
+- Claude Opus 5.6 从 12/18 02:49:27 检查点续查，于 12/19 02:34:31 完成查询，零新增。Anthropic [模型目录](https://platform.claude.com/docs/en/models/overview)及[状态表](https://platform.claude.com/docs/en/about-claude/model-deprecations)仍未确认公开发布。
+- 8848 专项复查 Perplexity 组织、Aravind Srinivas 账号及 8848、Everest、everest.pplx.app 线索，仍未找到公开游戏源码。
+
+本轮收录 30 款、15 个仓库；其中 18 款来自上次检查点之前已推送的仓库，作为补录。含 12 款可在同一掌机中选择的游戏及同仓库的两种模型版本。41 个新增源码、说明及试玩链接返回 HTTP 200（HEAD），仅核验可访问性，未逐款完整游玩。目录现有 382 条、259 个仓库、275 条浏览器试玩链接。
+
 
 **2026-12-18 检索记录（Asia/Taipei）**。六个模型均完成从各自 12/17 成功检查点续查，GitHub 创建与推送查询覆盖 12/14 UTC 至本轮，回溯超过 48 小时，并核对合集与作者仓库。
 

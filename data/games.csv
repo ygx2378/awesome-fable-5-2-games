@@ -381,3 +381,24 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 380,Sand Vault · 黄沙宝库,tingfeng347/windart,GPT-6.3 Astra,https://tingfeng347.github.io/windart/?demo=arcade,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,Vite + npm,打开蓝图掌机，选择 Sand Vault；本地 npm ci && npm run lan,JavaScript,0,迷宫,2026-12-19
 381,Bubble Reef · 泡泡珊瑚礁,tingfeng347/windart,GPT-6.3 Astra,https://tingfeng347.github.io/windart/?demo=arcade,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,Vite + npm,打开蓝图掌机，选择 Bubble Reef；本地 npm ci && npm run lan,JavaScript,0,潜水街机,2026-12-19
 382,赛博攻城 3D · Carbon,mitfleg/cyber-siege-3d-ai-battle,Gemini 4 Carbon,https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/,https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/,Three.js + cannon-es,无构建,python3 -m http.server 8000，打开 /carbon/,JavaScript,0,物理对战,2026-12-19
+383,Jungle Loop,burnout293/Jungle-Loop,Claude Fable 5.2,https://burnout293.github.io/Jungle-Loop/,https://burnout293.github.io/Jungle-Loop/,Godot,Godot,Godot 项目；打开 project.godot 后运行,GDScript,2,跑酷,2026-12-20
+384,Umbral,Dejesumensaje/umbral,Claude Fable 5.2,,,PixiJS,Vite + npm,npm ci && npm run dev,TypeScript,0,生存恐怖解谜,2026-12-20
+385,长夜回声 · Echoes of Aeons,Epsilon07Lab/long-night-echoes,GPT-6.3 Astra,https://epsilon07lab.github.io/long-night-echoes/,https://epsilon07lab.github.io/long-night-echoes/,Canvas / Web Audio,无构建,下载 index.html 后用浏览器打开,HTML,0,文明模拟,2026-12-20
+386,Cyberpunk — Night City 3D,shunichi19990314-oss/cyberpunk-night-city-3d-game,GPT-6.3 Astra,,,Three.js + React + WebGL,Vite + npm,npm ci && npm run dev,TypeScript,0,城市探索,2026-12-20
+387,HARDWOOD 2K,Brenden112/GPT6.3-Astra-NBA2K,GPT-6.3 Astra,,,HTML / JavaScript,无构建,直接打开 index.html,HTML,1,篮球,2026-12-20
+388,Stampede Dash,Emma-amechi/stampede-dash,GPT-6.3 Astra,https://emma-amechi.github.io/stampede-dash/,https://emma-amechi.github.io/stampede-dash/,HTML / JavaScript,无构建,直接打开 index.html,HTML,0,竞速跑酷,2026-12-20
+389,Housemouse,andeplane/housemouse,GPT-6.3 Astra,https://andeplane.github.io/demos/housemouse/,https://andeplane.github.io/demos/housemouse/,Three.js + WebGL,Vite + npm,npm ci && npm run dev,TypeScript,0,冒险探索,2026-12-20
+390,栖川志 · Qichuan,helloworldzzx/qichuan,GPT-6.3 Astra,,,Three.js + WebGL,Vite / Node.js,npm ci && npm run build 后打开 栖川志.html,JavaScript,2,城镇经营,2026-12-20
+391,星夜大掼蛋,ktmud/guandan,GPT-6.3 Astra,https://ktmud.github.io/guandan/xingye/,https://ktmud.github.io/guandan/xingye/,HTML / JavaScript,无构建,打开 xingye/index.html,HTML,0,纸牌,2026-12-20
+392,微境回响 · HexaChime,Liubailu-code/liubailu-toys,GPT-6.3 Astra; Gemini 4 Neon,,,HTML / JavaScript,无构建,打开 toys/hexachime/hexachime.html,HTML,0,策略肉鸽,2026-12-20
+393,Silverilla Reloaded,Kuberwastaken/silverilla-reloaded,GPT-6.3 Astra,https://kuber.studio/silverilla-reloaded/,https://kuber.studio/silverilla-reloaded/,Three.js + WebGL,Vite + npm,npm ci && npm run dev,JavaScript,0,生存动作,2026-12-20
+394,Horizon: Xiamen Coast,dvtd21/horizon-xiamen,GPT-6.3 Astra,,,Three.js + WebGL,Vite + npm,npm install && npm run dev,TypeScript,0,驾驶竞速,2026-12-20
+395,弑神奇点 · Slay the Singularity,HLgangban/slay-the-singularity,GPT-6.3 Astra,,,HTML / JavaScript / WebGL,Vite + npm,npm ci && npm run dev,JavaScript,4,卡牌构筑,2026-12-20
+396,Volcano Run,StarKnightt/volcano-run,GPT-6.3 Astra,https://starknightt.github.io/volcano-run/,https://starknightt.github.io/volcano-run/,Three.js + WebGL,Vite + npm,npm ci && npm run dev,JavaScript,1,飞行竞速,2026-12-20
+397,Junkyard Titan,anstapnever/junkyard-titan,GPT-6.3 Astra,,,Unreal Engine 5.9,Unreal Python / PowerShell,按 README 使用 Unreal 5.9 与 Tripo 准备资产，运行 source/ 下构建脚本,Python,0,第三人称冒险,2026-12-20
+398,República Zombie,josemarindelafuente/Republica-Zombie-Tucuman,GPT-6.3 Astra,,,Three.js + WebGL / Web Audio,无构建,用 Chrome 或 Edge 打开 index.html,JavaScript,0,第一人称生存,2026-12-20
+399,雪栖小镇 · Winter Haven,3496669617-code/winter-haven-gpt,GPT-6.3 Astra,,,Three.js / WebGL,无构建,直接打开 index.html,HTML,0,寻物探索,2026-12-20
+400,Moonwake · 달고래의 바다,wing0828/moonwake,GPT-6.3 Astra,,,Three.js / WebGL,无构建,直接打开 index.html,HTML,0,航海探索,2026-12-20
+401,鈴狐夜行,shioa2006-game/ONE_PROMPT_WORLDS,GPT-6.3 Astra,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game44/,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game44/,HTML / JavaScript,无构建,打开 game44/index.html,JavaScript,2,物理解谜,2026-12-20
+402,一手泥棒 · 黒猫は夜明けを盗み返す,shioa2006-game/ONE_PROMPT_WORLDS,GPT-6.3 Astra,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/,HTML / JavaScript,无构建,打开 game46/index.html,JavaScript,2,回合制战术,2026-12-20
+403,家系樹 · きみの木陰で、また会おう,shioa2006-game/ONE_PROMPT_WORLDS,GPT-6.3 Astra,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/,HTML / JavaScript,无构建,打开 game48/index.html,JavaScript,2,世代探索,2026-12-20

@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**403 款游戏与交互体验 · 285 款有浏览器试玩链接 · 附录另有 63 款**
+**403 款游戏与交互体验 · 288 款有浏览器试玩链接 · 附录另有 66 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（63 款）](#附录站上还有这-63-款)
+- [附录（66 款）](#附录站上还有这-66-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -479,9 +479,9 @@
 | 395 · **弑神奇点 · Slay the Singularity** | 选择角色构筑卡组，在单人回合战斗中击败敌人。 | [源码](https://github.com/HLgangban/slay-the-singularity) · npm ci && npm run dev |
 | 396 · **Volcano Run** | 驾驶救援直升机穿过夜间喷发的火山。 | [试玩](https://starknightt.github.io/volcano-run/) · [源码](https://github.com/StarKnightt/volcano-run) |
 | 397 · **Junkyard Titan** | 修复机器人伙伴，穿越沙漠峡谷并启动沉睡的巨型机甲。 | [源码](https://github.com/anstapnever/junkyard-titan) · 按 README 使用 Unreal 5.9 与 Tripo 准备资产，运行 source/ 下构建脚本 |
-| 398 · **República Zombie** | 在图库曼广场抵御三波感染者，随后前往历史建筑逃生。 | [源码](https://github.com/josemarindelafuente/Republica-Zombie-Tucuman) · 用 Chrome 或 Edge 打开 index.html |
-| 399 · **雪栖小镇 · Winter Haven** | 旋转与缩放雪镇地图，找出并触发八处小镇奇遇。 | [源码](https://github.com/3496669617-code/winter-haven-gpt) · 直接打开 index.html |
-| 400 · **Moonwake · 달고래의 바다** | 驾驶帆船点亮三座岛屿，唤醒月鲸。 | [源码](https://github.com/wing0828/moonwake) · 直接打开 index.html |
+| 398 · **República Zombie** | 在图库曼广场抵御三波感染者，随后前往历史建筑逃生。 | [试玩](https://aiarcade.games/play/republica-zombie) · [源码](https://github.com/josemarindelafuente/Republica-Zombie-Tucuman) · 用 Chrome 或 Edge 打开 index.html |
+| 399 · **雪栖小镇 · Winter Haven** | 旋转与缩放雪镇地图，找出并触发八处小镇奇遇。 | [试玩](https://aiarcade.games/play/winter-haven) · [源码](https://github.com/3496669617-code/winter-haven-gpt) · 直接打开 index.html |
+| 400 · **Moonwake · 달고래의 바다** | 驾驶帆船点亮三座岛屿，唤醒月鲸。 | [试玩](https://aiarcade.games/play/moonwake) · [源码](https://github.com/wing0828/moonwake) · 直接打开 index.html |
 | 401 · **鈴狐夜行** | 弹射白狐穿过月夜街道，连击妖怪以夺回路灯。 | [试玩](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game44/) · [源码](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/tree/main/game44) · [模型说明](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/blob/main/assets/js/games.js) |
 | 402 · **一手泥棒 · 黒猫は夜明けを盗み返す** | 盗取敌人的下一招技能，操纵黑猫怪盗攀登十二层钟楼。 | [试玩](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/) · [源码](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/tree/main/game46) · [模型说明](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/blob/main/assets/js/games.js) |
 | 403 · **家系樹 · きみの木陰で、また会おう** | 派出三位芽之子探索荒野，让归来的树繁衍后代并寻找源泉。 | [试玩](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/) · [源码](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/tree/main/game48) · [模型说明](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/blob/main/assets/js/games.js) |
@@ -629,7 +629,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 63 款
+## 附录：站上还有这 66 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -696,6 +696,9 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Seven Seconds Early（OpenAI Codex，作者自述）** | 两名玩家交换无线电台日志与四盘磁带的线索，拼回父女最后的口哨二重奏。 | [试玩](https://aiarcade.games/play/seven-seconds-early-nsqdth) |
 | **Splitlight 250 — Lights Out（GPT-6 / OpenAI Codex，作者自述）** | 五盏起步灯全灭时立刻点击或按空格，三轮取反应时间中位数定胜负。 | [试玩](https://aiarcade.games/play/splitlight-250-lights-out-ula4zp) |
 | **Zeeqit（ChatGPT 与 Codex，作者自述）** | 把野生生物打弱到半血，再抓准时机用封印瓶收服，随后骑乘它们在山谷里探索和对战。 | [试玩](https://aiarcade.games/play/zeeqit-icitnf) |
+| **口袋精灵·Click（GPT-6.3 Astra）** | 选一只初始波姆，每场胜利后丢球捕捉野生精灵，让像素小队挂机种田。 | [试玩](https://aiarcade.games/play/click-4ivca4) |
+| **Snapwreck（GPT-6.3 Astra）** | 把咧嘴笑的破坏球射向九座摇摇欲坠的机器人塔，炸断支架再拉回球触发连锁反应。 | [试玩](https://aiarcade.games/play/snapwreck-azbgei) |
+| **欢乐掼蛋（Claude Opus 5.5 版）** | 两副牌两队，从 2 级打到 A，挑战三个 AI 房间，红桃级牌百搭，可选进贡。 | [试玩](https://aiarcade.games/play/huanle-guandan) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -834,5 +837,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-17 复查站点 229 个在线试玩页，新增 9 页中仅 #330《零時電台 II ｜逆光航線・破拍》一款属于清单待补作品（页内 `codeRepository` 为 GasXGun/signal-04，作者 Gas，标题与玩法一致），已补入试玩链接并实测 HTTP 200；其余 8 页中 2 页为清单内已有试玩链接作品的镜像页（#327 Bellweather、#328/#329 Eclipse Tokyo），6 页为不属于清单任何条目的站点独占作品，已列入附录。
 - **aiarcade 巡检**：2026-12-18 复查站点 249 个在线试玩页，新增 20 页中 #333《Cotton and Tide》、#339《ROT RUN · Neon 777》两款属于清单待补作品（页内 `codeRepository` 分别为 SmKou/model-liberty-fable 与 deathknowing-boop/rot-run，标题与玩法一致），已补入试玩链接并实测 HTTP 200；其余 18 页中 15 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的 Claude Opus 5.5 版本作品（Çarşı、Çelik Fırtına、Rocket Arena 3D · Night Circuit），已列入附录。
 - **aiarcade 巡检**：2026-12-19 复查站点 256 个在线试玩页，新增 7 页均不属于清单待补的 107 款作品，主榜试玩链接数不变（275 款），7 款站点独占作品（After Hours Arcade、Bellwater: Last Crossing、Luma Shoals、Pip’s Gift Hunt – 3 Riddles、Seven Seconds Early、Splitlight 250 — Lights Out、Zeeqit）已列入附录，链接均实测 HTTP 200。
+- **aiarcade 巡检**：2026-12-20 复查站点 290 个在线试玩页，新增 34 页中 #398《República Zombie》、#399《雪栖小镇 · Winter Haven》、#400《Moonwake · 달고래의 바다》三款属于清单待补作品（页内 `codeRepository` 分别为 josemarindelafuente/Republica-Zombie-Tucuman、3496669617-code/winter-haven-gpt、wing0828/moonwake），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 285 → 288；其余 31 页中 28 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的站点独占作品（《口袋精灵·Click》《Snapwreck》《欢乐掼蛋》Claude Opus 5.5 版），已列入附录，链接均实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

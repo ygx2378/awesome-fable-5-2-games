@@ -396,9 +396,9 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 395,弑神奇点 · Slay the Singularity,HLgangban/slay-the-singularity,GPT-6.3 Astra,,,HTML / JavaScript / WebGL,Vite + npm,npm ci && npm run dev,JavaScript,4,卡牌构筑,2026-12-20
 396,Volcano Run,StarKnightt/volcano-run,GPT-6.3 Astra,https://starknightt.github.io/volcano-run/,https://starknightt.github.io/volcano-run/,Three.js + WebGL,Vite + npm,npm ci && npm run dev,JavaScript,1,飞行竞速,2026-12-20
 397,Junkyard Titan,anstapnever/junkyard-titan,GPT-6.3 Astra,,,Unreal Engine 5.9,Unreal Python / PowerShell,按 README 使用 Unreal 5.9 与 Tripo 准备资产，运行 source/ 下构建脚本,Python,0,第三人称冒险,2026-12-20
-398,República Zombie,josemarindelafuente/Republica-Zombie-Tucuman,GPT-6.3 Astra,,,Three.js + WebGL / Web Audio,无构建,用 Chrome 或 Edge 打开 index.html,JavaScript,0,第一人称生存,2026-12-20
-399,雪栖小镇 · Winter Haven,3496669617-code/winter-haven-gpt,GPT-6.3 Astra,,,Three.js / WebGL,无构建,直接打开 index.html,HTML,0,寻物探索,2026-12-20
-400,Moonwake · 달고래의 바다,wing0828/moonwake,GPT-6.3 Astra,,,Three.js / WebGL,无构建,直接打开 index.html,HTML,0,航海探索,2026-12-20
+398,República Zombie,josemarindelafuente/Republica-Zombie-Tucuman,GPT-6.3 Astra,https://aiarcade.games/play/republica-zombie,,Three.js + WebGL / Web Audio,无构建,用 Chrome 或 Edge 打开 index.html,JavaScript,0,第一人称生存,2026-12-20
+399,雪栖小镇 · Winter Haven,3496669617-code/winter-haven-gpt,GPT-6.3 Astra,https://aiarcade.games/play/winter-haven,,Three.js / WebGL,无构建,直接打开 index.html,HTML,0,寻物探索,2026-12-20
+400,Moonwake · 달고래의 바다,wing0828/moonwake,GPT-6.3 Astra,https://aiarcade.games/play/moonwake,,Three.js / WebGL,无构建,直接打开 index.html,HTML,0,航海探索,2026-12-20
 401,鈴狐夜行,shioa2006-game/ONE_PROMPT_WORLDS,GPT-6.3 Astra,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game44/,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game44/,HTML / JavaScript,无构建,打开 game44/index.html,JavaScript,2,物理解谜,2026-12-20
 402,一手泥棒 · 黒猫は夜明けを盗み返す,shioa2006-game/ONE_PROMPT_WORLDS,GPT-6.3 Astra,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/,HTML / JavaScript,无构建,打开 game46/index.html,JavaScript,2,回合制战术,2026-12-20
 403,家系樹 · きみの木陰で、また会おう,shioa2006-game/ONE_PROMPT_WORLDS,GPT-6.3 Astra,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/,HTML / JavaScript,无构建,打开 game48/index.html,JavaScript,2,世代探索,2026-12-20

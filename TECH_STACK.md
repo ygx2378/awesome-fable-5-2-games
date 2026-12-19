@@ -459,9 +459,9 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | 弑神奇点 · Slay the Singularity | HLgangban/slay-the-singularity | JavaScript | HTML / JavaScript / WebGL | Vite + npm | npm ci && npm run dev | — | 仓库 About 标注个人测试 GPT6.3Astra 的作品 | GPT-6.3 Astra |
 | Volcano Run | StarKnightt/volcano-run | JavaScript | Three.js + WebGL | Vite + npm | npm ci && npm run dev | — | 仓库 About 标注 Built by GPT-6.3 Astra | GPT-6.3 Astra |
 | Junkyard Titan | anstapnever/junkyard-titan | Python | Unreal Engine 5.9 | Unreal Python / PowerShell | 按 README 使用 Unreal 5.9 与 Tripo 准备资产，运行 source/ 下构建脚本 | — | README 标注 GPT-6.3 Astra，source/ 提供生成与运行脚本；需准备 Tripo 资产 | GPT-6.3 Astra |
-| República Zombie | josemarindelafuente/Republica-Zombie-Tucuman | JavaScript + Python | Three.js + WebGL / Web Audio | 无构建 | 用 Chrome 或 Edge 打开 index.html | — | 仓库 About 标注 Juego realizado con GPT-6.3 Astra | GPT-6.3 Astra |
-| 雪栖小镇 · Winter Haven | 3496669617-code/winter-haven-gpt | HTML | Three.js / WebGL | 无构建 | 直接打开 index.html | — | 仓库 About 标注 GPT 6.3 Astra 版本；页面提供八处发现目标 | GPT-6.3 Astra |
-| Moonwake · 달고래의 바다 | wing0828/moonwake | HTML | Three.js / WebGL | 无构建 | 直接打开 index.html | — | 仓库 About 标注 Built with GPT-6.3 Astra；页面给出点亮三岛目标 | GPT-6.3 Astra |
+| República Zombie | josemarindelafuente/Republica-Zombie-Tucuman | JavaScript + Python | Three.js + WebGL / Web Audio | 无构建 | [🎮 试玩](https://aiarcade.games/play/republica-zombie)；用 Chrome 或 Edge 打开 index.html | — | 仓库 About 标注 Juego realizado con GPT-6.3 Astra | GPT-6.3 Astra |
+| 雪栖小镇 · Winter Haven | 3496669617-code/winter-haven-gpt | HTML | Three.js / WebGL | 无构建 | [🎮 试玩](https://aiarcade.games/play/winter-haven)；直接打开 index.html | — | 仓库 About 标注 GPT 6.3 Astra 版本；页面提供八处发现目标 | GPT-6.3 Astra |
+| Moonwake · 달고래의 바다 | wing0828/moonwake | HTML | Three.js / WebGL | 无构建 | [🎮 试玩](https://aiarcade.games/play/moonwake)；直接打开 index.html | — | 仓库 About 标注 Built with GPT-6.3 Astra；页面给出点亮三岛目标 | GPT-6.3 Astra |
 | 鈴狐夜行 | shioa2006-game/ONE_PROMPT_WORLDS | JavaScript | HTML / JavaScript | 无构建 | 打开 game44/index.html | — | 作者 assets/js/games.js 标注 game44 为 GPT-6.3 Astra | GPT-6.3 Astra |
 | 一手泥棒 · 黒猫は夜明けを盗み返す | shioa2006-game/ONE_PROMPT_WORLDS | JavaScript | HTML / JavaScript | 无构建 | 打开 game46/index.html | — | 作者 assets/js/games.js 标注 game46 为 GPT-6.3 Astra | GPT-6.3 Astra |
 | 家系樹 · きみの木陰で、また会おう | shioa2006-game/ONE_PROMPT_WORLDS | JavaScript | HTML / JavaScript | 无构建 | 打开 game48/index.html | — | 作者 assets/js/games.js 标注 game48 为 GPT-6.3 Astra | GPT-6.3 Astra |

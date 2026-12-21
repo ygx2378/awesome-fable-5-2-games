@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**403 款游戏与交互体验 · 288 款有浏览器试玩链接 · 附录另有 67 款**
+**433 款游戏与交互体验 · 310 款有浏览器试玩链接 · 附录另有 67 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,13 +12,13 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（79 款）](#五claude-fable-52-新作79-款)
+- [五、Claude Fable 5.2 新作（84 款）](#五claude-fable-52-新作84-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
-- [七、GPT-6.3 Astra 作品（101 款）](#七gpt-63-astra-作品101-款)
+- [七、GPT-6.3 Astra 作品（122 款）](#七gpt-63-astra-作品122-款)
 - [八、Gemini 4 Carbon 作品（16 款）](#八gemini-4-carbon-作品16-款)
-- [九、Gemini 4 Neon 作品（54 款）](#九gemini-4-neon-作品54-款)
-- [十、GLM-5.4 作品（14 款）](#十glm-54-作品14-款)
+- [九、Gemini 4 Neon 作品（57 款）](#九gemini-4-neon-作品57-款)
+- [十、GLM-5.4 作品（15 款）](#十glm-54-作品15-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
 - [附录（67 款）](#附录站上还有这-67-款)
@@ -152,7 +152,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（79 款）
+## 五、Claude Fable 5.2 新作（84 款）
 
 ### 开放世界与恐怖对照
 
@@ -286,6 +286,16 @@
 | 383 · **Jungle Loop** | 带着神殿遗物穿越丛林，挑战剧情、无尽和多人竞速。 | [试玩](https://burnout293.github.io/Jungle-Loop/) · [源码](https://github.com/burnout293/Jungle-Loop/tree/godot) |
 | 384 · **Umbral** | 在停电多年的公寓里探索五层楼，解开妹妹失踪的线索。 | [源码](https://github.com/Dejesumensaje/umbral) · npm ci && npm run dev |
 
+### 2026-12-22 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 404 · **Slashforward · The Birthday Blade** | 切换房间的现在与未来，穿过纸剧场并追赶对手。 | [试玩](https://thefilmshooter.github.io/slashforward/) · [源码](https://github.com/TheFilmShooter/slashforward) · [作者说明](https://github.com/TheFilmShooter/slashforward) |
+| 405 · **Worm Rider** | 骑乘沙虫绕行沙漠公路，在车队返回前完成拦截。 | [源码](https://github.com/amirmushichge/worm-rider) · [作者说明](https://github.com/amirmushichge/worm-rider) |
+| 406 · **Hamster Waker 3000** | 启动连锁机关，用一连串物理碰撞叫醒仓鼠。 | [试玩](https://kostikoneuro.github.io/fable-5-2-solo/2-goldberg/) · [源码](https://github.com/KostiKoNeuro/fable-5-2-solo/tree/main/2-goldberg) · [作者说明](https://github.com/KostiKoNeuro/fable-5-2-solo) |
+| 407 · **The Moat Heist** | 拖动并释放球杆，在带护城河和传送门的球场过洞。 | [试玩](https://kostikoneuro.github.io/fable-5-2-solo/4-minigolf/) · [源码](https://github.com/KostiKoNeuro/fable-5-2-solo/tree/main/4-minigolf) · [作者说明](https://github.com/KostiKoNeuro/fable-5-2-solo) |
+| 408 · **TAILBITE · 꼬리물기** | 在生存动作关卡中移动，拾取升级并撑过敌群。 | [试玩](https://jonghyun-an.github.io/ai-game-duel-play/tailbite/) · [源码](https://github.com/Jonghyun-An/ai-game-duel-play/tree/main/tailbite) · [作者说明](https://github.com/Jonghyun-An/ai-game-duel-play) |
+
 ## 六、GPT-6.2 Astra 作品（46 款）
 
 ### 冒险、动作与竞速
@@ -359,7 +369,7 @@
 | --- | --- | --- |
 | 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
 
-## 七、GPT-6.3 Astra 作品（101 款）
+## 七、GPT-6.3 Astra 作品（122 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -486,6 +496,34 @@
 | 402 · **一手泥棒 · 黒猫は夜明けを盗み返す** | 盗取敌人的下一招技能，操纵黑猫怪盗攀登十二层钟楼。 | [试玩](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/) · [源码](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/tree/main/game46) · [模型说明](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/blob/main/assets/js/games.js) |
 | 403 · **家系樹 · きみの木陰で、また会おう** | 派出三位芽之子探索荒野，让归来的树繁衍后代并寻找源泉。 | [试玩](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/) · [源码](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/tree/main/game48) · [模型说明](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS/blob/main/assets/js/games.js) |
 
+### 2026-12-22 新增
+
+《Battle for Eranthir》中的 GPT-6.3 Astra 用于改进 3D 模型；《Powder Line》和《Goblin Boss Battle》的协作分工见[技术栈](TECH_STACK.md)。
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 409 · **Cats vs. Seagulls · 고양이 대 갈매기** | 召唤猫咪抵挡海鸥，按随机出现的升级组合闯关。 | [试玩](https://jonghyun-an.github.io/ai-game-duel-play/cats-vs-seagulls/) · [源码](https://github.com/Jonghyun-An/ai-game-duel-play/tree/main/cats-vs-seagulls) · [作者说明](https://github.com/Jonghyun-An/ai-game-duel-play) |
+| 410 · **LOOPURR · 루프냥** | 操纵猫咪在连续出现的敌群中生存，逐步升级能力。 | [试玩](https://jonghyun-an.github.io/ai-game-duel-play/loopurr/) · [源码](https://github.com/Jonghyun-An/ai-game-duel-play/tree/main/loopurr) · [作者说明](https://github.com/Jonghyun-An/ai-game-duel-play) |
+| 411 · **Powder Line** | 沿程序生成的雪山滑降，躲过树石与雪崩。 | [试玩](https://powder-line-six.vercel.app/) · [源码](https://github.com/SignalShinobi/powder-line) · [作者说明](https://github.com/SignalShinobi/powder-line) |
+| 412 · **SWARMFALL · 害虫防御** | 轮换防御岗位，撑过六波虫潮并守住基地核心。 | [源码](https://github.com/RockySong/pest_defense) · [作者说明](https://github.com/RockySong/pest_defense) |
+| 413 · **Forbidden City 3D** | 在紫禁城主题的 3D 场景中探索并完成动作冒险任务。 | [试玩](https://keyelifeai.github.io/forbidden-city-3d/) · [源码](https://github.com/keyelifeai/forbidden-city-3d) · [作者说明](https://github.com/keyelifeai/forbidden-city-3d) |
+| 414 · **FELINE NAVIDAD** | 扮演圣诞树，阻止猫咪摘走树上的装饰。 | [试玩](https://danyiimp.github.io/astra-worlds-2026-feline-navidad/) · [源码](https://github.com/danyiimp/astra-worlds-2026-feline-navidad) · [作者说明](https://github.com/danyiimp/astra-worlds-2026-feline-navidad) |
+| 415 · **Lowtrace** | 驾驶翼装穿越山谷航线，穿过计时门后安全降落。 | [试玩](https://ammosu.github.io/lowtrace/) · [源码](https://github.com/ammosu/lowtrace/blob/main/dist/index.html) · [作者说明](https://github.com/ammosu/lowtrace) |
+| 416 · **SOLARA BAY** | 在海滨城市步行或驾车，按顺序经过五个路标并挑战最佳用时。 | [源码](https://github.com/holetexvn/solara-bay) · [作者说明](https://github.com/holetexvn/solara-bay) |
+| 417 · **Seoraksan · 설악산** | 沿三条真实地形步道规划体力，徒步登上大青峰。 | [试玩](https://freeboxwork.github.io/seoraksan/) · [源码](https://github.com/freeboxwork/seoraksan) · [作者说明](https://github.com/freeboxwork/seoraksan) |
+| 418 · **Bocachica · La memoria del agua** | 在六年规划中分配资源、协商项目并比较海岛社区的变化。 | [试玩](https://bocachica-memoria-del-agua.alejose120.chatgpt.site/) · [源码](https://github.com/aldeahorizontecanal-arch/bocachica-memoria-del-agua) · [作者说明](https://github.com/aldeahorizontecanal-arch/bocachica-memoria-del-agua) |
+| 419 · **Palm Run** | 在小型开放城市收集圆环，换车并躲避追捕。 | [源码](https://github.com/Vernora0/Palm-Run) · [作者说明](https://github.com/Vernora0/Palm-Run) |
+| 420 · **Battle for Eranthir** | 选择阵营建造据点，在遭遇战中指挥陆海空部队。 | [试玩](https://erago-entertainment.github.io/Battle-for-Eranthir/) · [源码](https://github.com/Erago-Entertainment/Battle-for-Eranthir) · [作者说明](https://github.com/Erago-Entertainment/Battle-for-Eranthir) |
+| 421 · **Star Raid · 星际突袭** | 横向移动拦截敌机，升级后挑战不同模式的飞碟。 | [试玩](https://ma-jt.github.io/star-raid/) · [源码](https://github.com/Ma-Jt/star-raid/tree/main/source) · [作者说明](https://github.com/Ma-Jt/star-raid) |
+| 422 · **Cota Cero** | 沿瓦尔帕莱索的街道和台阶骑山地车，挑战下坡计时。 | [试玩](https://ammosu.github.io/cota-cero/) · [源码](https://github.com/ammosu/cota-cero/blob/main/dist/index.html) · [作者说明](https://github.com/ammosu/cota-cero) |
+| 423 · **Heart Grove** | 跟随飞蛾穿过四座花园，完成十二项修复让山谷复苏。 | [试玩](https://heartgrove.vercel.app/) · [源码](https://github.com/burconsult/Heart-Grove) · [作者说明](https://github.com/burconsult/Heart-Grove) |
+| 424 · **Tunnel Maze Zoom** | 穿越不断旋转的隧道迷宫，寻找传送门并挑战无尽关卡。 | [试玩](https://eviltester.github.io/tunnel-maze-zoom/) · [源码](https://github.com/eviltester/tunnel-maze-zoom) · [作者说明](https://github.com/eviltester/tunnel-maze-zoom) |
+| 425 · **Emberwatch** | 驾驶消防飞机取水、灭火、救援并完成评级降落。 | [源码](https://github.com/q99266/emberwatch-flight) · [作者说明](https://github.com/q99266/emberwatch-flight) |
+| 426 · **Goblin Boss Battle** | 扮演哥布林保护王座宝物，在短篇战斗中对抗来袭骑士。 | [源码](https://github.com/gamedev-resources/goblin-boss-battle) · [作者说明](https://github.com/gamedev-resources/goblin-boss-battle) |
+| 427 · **Find the USB** | 在两层共享办公室中查找线索，找回遗失的演示 U 盘。 | [试玩](https://nuromirzak.github.io/find-the-usb/) · [源码](https://github.com/nuromirzak/find-the-usb) · [作者说明](https://github.com/nuromirzak/find-the-usb) |
+| 428 · **A Snowball in Hell** | 控制会融化的雪球穿过管道，为三位客人中的至少两位送餐。 | [试玩](https://nlhackerton.itch.io/a-snowball-in-hell/) · [源码](https://github.com/NL-Hackerton/winter-genjam-snowball) · [作者说明](https://github.com/NL-Hackerton/winter-genjam-snowball) |
+| 429 · **Sustain** | 在科罗拉多山间车站探索，围绕钢琴、录音带和对话作出选择。 | [试玩](https://sustain.q32.chatgpt.site/) · [源码](https://github.com/someone-in-texas/Sustain) · [作者说明](https://github.com/someone-in-texas/Sustain) |
+
 ## 八、Gemini 4 Carbon 作品（16 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
@@ -517,7 +555,7 @@
 | --- | --- | --- |
 | 382 · **赛博攻城 3D · Carbon** | 在可破坏的三维场景中完成对战关卡。 | [试玩](https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/) · [源码](https://github.com/mitfleg/cyber-siege-3d-ai-battle/tree/main/carbon) |
 
-## 九、Gemini 4 Neon 作品（54 款）
+## 九、Gemini 4 Neon 作品（57 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -591,9 +629,17 @@
 | 361 · **Geetanagar 3D**（Gemini 4 Neon 与 Claude Opus 5.5 协作） | 在阿萨姆街区探索、与居民交谈并骑车。 | [源码](https://github.com/dhrrishitvdeka/geetanagar-3d-playable) · [Windows 发行版](https://github.com/dhrrishitvdeka/geetanagar-3d-playable/releases) · 源码运行 cargo run --release -p geet-app |
 | 362 · **Beanie Masters**（Gemini 4 Neon、Claude Opus 5.5 与 Grok 4.7 协作） | 选择角色，在回合制物理对战中挑战对手。 | [源码](https://github.com/pixelgravity79/da-dream-team) · [模型分工](https://github.com/pixelgravity79/da-dream-team/blob/main/PLAN.md) · Godot 4 打开 project.godot 后运行 |
 
-另见 [392 · 微境回响 HexaChime](#七gpt-63-astra-作品101-款)，由 Gemini 4 Neon 与 GPT-6.3 Astra 协作。
+另见 [392 · 微境回响 HexaChime](#七gpt-63-astra-作品122-款)，由 Gemini 4 Neon 与 GPT-6.3 Astra 协作。
 
-## 十、GLM-5.4 作品（14 款）
+### 2026-12-22 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 430 · **Sky Vanguard · 天穹防线** | 守住基地，收集补给升级并挑战异星母舰。 | [试玩](https://ma-jt.github.io/sky-vanguard/) · [源码](https://github.com/Ma-Jt/sky-vanguard) · [作者说明](https://github.com/Ma-Jt/sky-vanguard) |
+| 431 · **Exhibit 07 · The Over-Engineered Hamster Alarm** | 启动八阶段物理机关，让铃声叫醒沉睡的仓鼠。 | [试玩](https://kostikoneuro.github.io/gemini-4-neon-solo/2-goldberg/game/?lang=en) · [源码](https://github.com/KostiKoNeuro/gemini-4-neon-solo/tree/main/2-goldberg/game) · [作者说明](https://github.com/KostiKoNeuro/gemini-4-neon-solo) |
+| 433 · **STAR-X 7** | 驾驶星际战机穿过五个场景，在补给站升级并挑战首领。 | [源码](https://github.com/Blizarre/ai-star-shooter) · [作者说明](https://github.com/Blizarre/ai-star-shooter) |
+
+## 十、GLM-5.4 作品（15 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -611,6 +657,12 @@
 | 266 · **Table for Trouble**（GLM-5.4 与其他模型协作） | 安排婚宴宾客座位，触发关系事件并完成四轮宴会挑战。 | [试玩](https://avenuevalley.github.io/table-for-trouble/) · [源码与模型说明](https://github.com/AvenueValley/table-for-trouble#readme) |
 | 319 · **俄罗斯方块** | 旋转和堆叠七种方块，通过消行升级并刷新最高分。 | [源码](https://github.com/phariseelee/tetris-game) · [模型与运行说明](https://github.com/phariseelee/tetris-game#readme) · `直接打开 index.html` |
 | 320 · **霓虹心事 · 林夏的手机** | 通过手机消息与电话选择回应对象，解锁不同结局和收集品。 | [试玩](https://pixian5.github.io/game1/) · [源码](https://github.com/pixian5/game1) · [模型与运行说明](https://github.com/pixian5/game1/blob/main/docs/20261202-1937-v0.9.34存档导入导出与结局路径-GLM-5.4.md) |
+
+### 2026-12-22 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 432 · **The Daily Grind** | 接单、冲煮并端上咖啡，用收入升级店铺以应对更忙碌的营业日。 | [源码](https://github.com/balibabu/coffee-shop) · [作者说明](https://github.com/balibabu/coffee-shop) |
 
 ## 十一、Claude Opus 5.6 作品（1 款）
 
@@ -791,6 +843,18 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - 同提示词的不同模型版本分别收录，多模型协作按作者披露标注。
 
 ## 收录与核验
+
+**2026-12-22 检索记录（Asia/Taipei）**。从 12/20 各模型成功检查点续查，GitHub 创建与推送查询覆盖 12/19 UTC 至本轮；复核社区合集、作者仓库及发布说明。
+
+- Claude Fable 5.2：从 02:49:26 续查，成功至 02:43:44，新增 5 款。
+- GPT-6.3 Astra：从 02:49:35 续查，成功至 02:43:44，新增 21 款。
+- Gemini 4 Carbon：从 02:49:42 续查，成功至 02:43:44，新增 0 款。
+- Gemini 4 Neon：从 02:49:49 续查，成功至 02:43:47，新增 3 款。
+- GLM-5.4：从 02:50:09 续查，成功至 02:43:48，新增 1 款。覆盖 GLM-5.4、GLM 5.4、GLM5.4。
+- Claude Opus 5.6：从 02:50:21 续查，成功至 02:43:45，新增 0 款。[Anthropic 模型目录](https://platform.claude.com/docs/en/models/overview)与[状态表](https://platform.claude.com/docs/en/about-claude/model-deprecations)仍未确认公开发布。
+- 8848：复查 Perplexity 官方组织、同名账号及 8848、Everest、everest.pplx.app 线索，仍未找到公开游戏源码；原帖 Gemini Neon 未注明 4。
+
+本轮新增 30 条、26 个新仓库；22 条浏览器试玩链接及源码入口已检查可访问性，未逐款完整游玩。目录现有 433 条、303 个仓库、310 条浏览器试玩链接。
 
 **2026-12-20 检索记录（Asia/Taipei）**。六组均从 12/19 各自成功检查点续查，并回溯超过 48 小时。GitHub 创建、推送与 README 查询覆盖 12/16 UTC 至本轮；复核模型合集、原作者仓库与发布帖。
 

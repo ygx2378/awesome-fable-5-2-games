@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**433 款游戏与交互体验 · 310 款有浏览器试玩链接 · 附录另有 67 款**
+**433 款游戏与交互体验 · 310 款有浏览器试玩链接 · 附录另有 78 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（15 款）](#十glm-54-作品15-款)
 - [十一、Claude Opus 5.6 作品（1 款）](#十一claude-opus-56-作品1-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（67 款）](#附录站上还有这-67-款)
+- [附录（78 款）](#附录站上还有这-78-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -681,7 +681,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 67 款
+## 附录：站上还有这 78 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -752,6 +752,17 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Snapwreck（GPT-6.3 Astra）** | 把咧嘴笑的破坏球射向九座摇摇欲坠的机器人塔，炸断支架再拉回球触发连锁反应。 | [试玩](https://aiarcade.games/play/snapwreck-azbgei) |
 | **欢乐掼蛋（Claude Opus 5.5 版）** | 两副牌两队，从 2 级打到 A，挑战三个 AI 房间，红桃级牌百搭，可选进贡。 | [试玩](https://aiarcade.games/play/huanle-guandan) |
 | **Bento Ferry（OpenAI Codex，作者自述）** | 把鲑鱼、鸡蛋和寿司装进十二个便当盒，食材不能旋转也不能留空隙。 | [试玩](https://aiarcade.games/play/bento-ferry-bwudzs) |
+| **Bits & Bobbers（GPT-6.3 Astra，作者自述）** | 在像素小岛上派出自己的 AI 机器人钓鱼，看它们自行决定在哪里抛竿。 | [试玩](https://aiarcade.games/play/bits-bobbers-la0xri) |
+| **Block Puzzle Torture（Claude，版本未注明）** | 在木质托盘上摆放三维多格骨牌，解开带验证解法的二十关。 | [试玩](https://aiarcade.games/play/block-puzzle-torture-ibge3y) |
+| **Bull Tap Arena（OpenAI Codex，版本未注明）** | 在球穿过绿色弧线的瞬间点击累积连击，冲刺 500 分或与朋友手机对决。 | [试玩](https://aiarcade.games/play/bull-tap-arena-c0wvam) |
+| **Calm Colors: Color Reveal（OpenAI Codex 与 ChatGPT，版本未注明）** | 按数字给三幅隐藏图案填色，边涂边猜画的是什么。 | [试玩](https://aiarcade.games/play/calm-colors-color-reveal-exby7w) |
+| **CrazyNaters World（OpenAI Codex，版本未注明）** | 在卡通小岛领养随机属性的宠物，完成每日十秒任务，并在玩家商店交易收集品。 | [试玩](https://aiarcade.games/play/crazynaters-world-wuadet) |
+| **Hidden States（OpenAI Codex，版本未注明）** | 把每日三道线索句的单词连起来读，找出藏在句子里的美国州名。 | [试玩](https://aiarcade.games/play/hidden-states-wdhibb) |
+| **One Breath: The Red Ledger（AI 辅助，模型未注明）** | 屏住呼吸把握唯一一次突进时机，弹开守卫的刀并在限时内将其斩落。 | [试玩](https://aiarcade.games/play/one-breath-the-red-ledger-ujnofx) |
+| **Oz: The Road Home（AI 辅助，模型未注明）** | 走完九章绿野仙踪互动故事：抓住托托、转动黄砖路，循着发光音符回家。 | [试玩](https://aiarcade.games/play/oz-the-road-home-ozbikp) |
+| **Pebble Curl（Claude Opus 5.5，作者自述）** | 绕过冰壶石块、扫冰加长滑行，连闯六支企鹅队争夺冬季杯。 | [试玩](https://aiarcade.games/play/pebble-curl-4dz46m) |
+| **Peter Pan: The Thread to Neverland（AI 辅助，模型未注明）** | 陪彼得潘走完九章故事书：安回影子、追蓝星，再操控飞行路线得分。 | [试玩](https://aiarcade.games/play/peter-pan-the-thread-to-neverland-8gxvuy) |
+| **The Christmas Tree: Draw Me Home（AI 辅助，模型未注明）** | 在水晶球里画出发光轨迹，引导小雪人一路回家，并把路线分享给朋友。 | [试玩](https://aiarcade.games/play/the-christmas-tree-draw-me-home-kaqpyc) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -904,5 +915,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-19 复查站点 256 个在线试玩页，新增 7 页均不属于清单待补的 107 款作品，主榜试玩链接数不变（275 款），7 款站点独占作品（After Hours Arcade、Bellwater: Last Crossing、Luma Shoals、Pip’s Gift Hunt – 3 Riddles、Seven Seconds Early、Splitlight 250 — Lights Out、Zeeqit）已列入附录，链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-20 复查站点 290 个在线试玩页，新增 34 页中 #398《República Zombie》、#399《雪栖小镇 · Winter Haven》、#400《Moonwake · 달고래의 바다》三款属于清单待补作品（页内 `codeRepository` 分别为 josemarindelafuente/Republica-Zombie-Tucuman、3496669617-code/winter-haven-gpt、wing0828/moonwake），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 285 → 288；其余 31 页中 28 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的站点独占作品（《口袋精灵·Click》《Snapwreck》《欢乐掼蛋》Claude Opus 5.5 版），已列入附录，链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-21 复查站点 291 个在线试玩页，新增 1 页《Bento Ferry》不属于清单任何条目（作者 Chirpdeck / SparkFarm，页内标注模型 OpenAI Codex，站点原生托管单文件游戏，无源码仓库），已列入附录，链接实测 HTTP 200；主榜试玩链接数不变。
+- **aiarcade 巡检**：2026-12-22 复查站点 302 个在线试玩页，新增 11 页均不属于清单 433 款中的任何条目（均为 aiarcade 收录的第三方作者站游戏，页内标注模型为 GPT-6.3 Astra、Claude、Claude Opus 5.5、OpenAI Codex 或 AI 辅助，多数标记 unverified），主榜试玩链接数不变，11 款已列入附录，链接均实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

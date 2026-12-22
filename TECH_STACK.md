@@ -55,6 +55,8 @@ GitHub 创建与推送日期查询覆盖 12/13 UTC 至本轮检查，回溯超�
 
 ## 一览
 
+**2026-12-23 新增 112 款、57 个新仓库（Asia/Taipei）**。试玩链接仅核验 HTTP 可访问性，未逐款完整游玩。模型检查点见 [README](README.md#收录与核验)。
+
 **2026-12-22 新增 30 款、26 个新仓库（Asia/Taipei）**。源码与 22 条试玩链接已检查可访问性，未完整游玩。模型检查点见 [README](README.md#收录与核验)。
 
 **2026-12-13** 新增 8 款、8 个新仓库：Claude Fable 5.2 两款（Deep Court、参与 VITREUM），GPT-6.3 Astra 四款（Fruit Blade、NADIR · Sector 07、Storm Run、参与 VITREUM），Gemini 4 Carbon 参与 VITREUM，Gemini 4 Neon 两款（GHOSTWIRE // PROTOCOL、AI Girls Silicon Valley HQ；后者与 Nano Banana 3 协作），GLM-5.4 参与 Table for Trouble 多模型协作；Claude Opus 5.6 零新增。7 个作者试玩页与 NADIR Release 页返回 HTTP 200，仅核验可访问性，未完整游玩。GPT-6.3 Astra 首次独立建点。目录现有 266 条、184 个仓库、186 条带浏览器试玩链接的作品。8848 仍无公开源码。
@@ -497,6 +499,123 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Exhibit 07 · The Over-Engineered Hamster Alarm | KostiKoNeuro/gemini-4-neon-solo | HTML | Matter.js + HTML | 无构建 | [🎮 试玩](https://kostikoneuro.github.io/gemini-4-neon-solo/2-goldberg/game/?lang=en)；打开 2-goldberg/game/index.html，需联网加载依赖 | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
 | The Daily Grind | balibabu/coffee-shop | GDScript | Godot 4.7 + GDScript | Godot | 用 Godot 导入 project/project.godot 并运行 | — | 作者 About 明确标注 GLM 5.4 | GLM-5.4 |
 | STAR-X 7 | Blizarre/ai-star-shooter | TypeScript | React + TypeScript + Canvas 2D | npm | npm install && npm run dev | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
+
+### 2026-12-23 新增
+
+| 作品 | 仓库 | 主语言 | 渲染 / 框架 | 构建 | 交付形态 | 素材来源 | 生成规模与成本 | 模型归属 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dollop | ololo-dev/jelly-tilt-fable-5-2 | JavaScript | JavaScript + Canvas | npm | [🎮 试玩](https://ololo-dev.github.io/jelly-tilt-fable-5-2/)；npm start | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| Tether | oks2024/ludion-grapple-experiment | Rust | Rust + Ludion | Cargo + Git submodule | 递归克隆后进入 runs/fable-5.2，运行 cargo run --release -- --window | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| Martı · Claude Fable 5.2 | ozgung/marti-benchmark | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://ozgungenc.com/marti/)；按该版本目录的 README 安装并启动 | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| HANDSPRING · Claude Fable 5.2 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/puzzle)；进入 puzzle/fable-5.2，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| China Shop · Claude Fable 5.2 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/marble)；进入 marble/fable-5.2，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| Lasthearth · Claude Fable 5.2 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/arpg)；进入 arpg/fable-5.2，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| Tilt Foundry · Claude Fable 5.2 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/pinball)；进入 pinball/fable-5.2，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| MURMUR — stars, and the swarms that take them · Claude Fable 5.2 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/star-swarm)；进入 star-swarm/fable-5.2，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| Midnight Market · Claude Fable 5.2 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/tower-defense)；进入 tower-defense/fable-5.2，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| RIM RIOT · Claude Fable 5.2 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/hoops)；进入 hoops/fable-5.2，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Fable 5.2 |
+| PUNCHCARD '66 | aljoni/punchcard-66 | Fortran | Fortran + SDL3 | Make | 安装 GNU Fortran、SDL3 和 Make 后运行 make run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| WETLINE（GPT-6.3 Astra 版） | RemakeBench/wetline-gpt-6.3-astra | TypeScript | Three.js + WebGPU / WebGL2 | npm | 在仓库根目录运行 python3 -m http.server 5318 --directory game/dist | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| LANTERN | RemakeBench/lantern-gpt-6.3-astra | TypeScript | Three.js + WebGPU / WebGL2 | npm | 在仓库根目录运行 python3 -m http.server 5623 --directory game/dist | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Skip It | Alisina-ai/skip-it | JavaScript | HTML + JavaScript + WebGL | 无构建 | [🎮 试玩](https://skip-it-beige.vercel.app)；打开试玩页或运行 python3 -m http.server 8000 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Hide and Seek · Room B | cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek | HTML | HTML + JavaScript | 无构建 | 打开 rooms/room-b/index.html | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| 钢铁雷雨 · Iron Tempest | williamyangcn/iron-tempest | HTML | HTML + JavaScript | 按仓库说明 | [🎮 试玩](https://tank.willyang.me/)；打开作者提供的网页版或下载单文件 HTML | — | README 标注 GPT-6.3 Astra Persistent 为游戏主架构师 | GPT-6.3 Astra |
+| Paper Boxing | mehmetdedeler/paper-boxing | TypeScript | Three.js + TypeScript + MediaPipe | npm | [🎮 试玩](https://paper-boxing.vercel.app/)；npm install && npm run dev | — | README 明确 GPT-6.3 Astra 负责竞技场与动画 | GPT-6.3 Astra |
+| GHOST // PROTOCOL | Pablo-GNU/ghost-protocol | JavaScript | HTML + ES modules | 无构建 | [🎮 试玩](https://pablo-gnu.github.io/ghost-protocol/)；运行 python3 -m http.server 8173 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Sunvale | kovakb/Sunvale | HTML | Three.js + WebGL | 无构建 | 打开 index.html，联网加载 Three.js | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Bladesong 2: Miriel’s Quest | Luisanna20/bladesong-2-miriels-quest | JavaScript | HTML5 Canvas + JavaScript | 无构建 | [🎮 试玩](https://luisanna20.github.io/bladesong-2-miriels-quest/)；打开 index.html | — | README 分别说明核心开发与后续迭代使用的模型，Gemini Neon 未注明 4 | GPT-5.6 Thinking; GPT-6.0 Astra; GPT-6.3 Astra; Gemini Neon |
+| City Days | codemircan/My-GPT6.3-Astra-Demos | JavaScript | JavaScript + Three.js | 按子目录说明 | [🎮 试玩](https://city-days-eight.vercel.app/)；按 city-days/README.md 启动 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Martı · GPT-6.3 Astra | ozgung/marti-benchmark | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://ozgungenc.com/marti/)；按该版本目录的 README 安装并启动 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Swoop! · GPT-6.3 Astra | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/puzzle)；进入 puzzle/astra-6.3，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Tobiko · The Porcelain Pond · GPT-6.3 Astra | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/marble)；进入 marble/astra-6.3，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Bellwake · GPT-6.3 Astra | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/arpg)；进入 arpg/astra-6.3，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Night Drive Pinball · GPT-6.3 Astra | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/pinball)；进入 pinball/astra-6.3，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Vesper · GPT-6.3 Astra | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/star-swarm)；进入 star-swarm/astra-6.3，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Reef Rush · GPT-6.3 Astra | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/tower-defense)；进入 tower-defense/astra-6.3，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| RIM RIOT · GPT-6.3 Astra | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/hoops)；进入 hoops/astra-6.3，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| NIGHTFALL | 0xFersah/nightfall | JavaScript | Three.js + JavaScript | 按仓库说明 | [🎮 试玩](https://0xfersah.github.io/nightfall/)；按 README 运行本地服务 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Skybreak | rickykhulal/Skybreak | GDScript | Godot 4.8 + GDScript | Godot | 下载 Windows 发布包，或按 README 构建 game/project.godot | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| élan | KimmNT/elan | TypeScript | WebGL 2 + TypeScript | npm | npm ci && npm run dev | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Midnight Spades | aringo/game-room | JavaScript | Three.js + JavaScript | 静态服务 | [🎮 试玩](https://aringo.github.io/game-room/spades/)；运行 npx serve . 后打开 /spades/ | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Tokyo Midnight · Blackjack II | aringo/game-room | JavaScript | Three.js + JavaScript | 静态服务 | [🎮 试玩](https://aringo.github.io/game-room/blackjack/)；运行 npx serve . 后打开 /blackjack/ | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| KaiCraft | Chococapy/KaiCraft | HTML | HTML + JavaScript | 无构建 | 按 README 打开网页游戏 | — | 作者 README、About 或项目说明标注模型 | Gemini Helium; Claude Sonnet; GPT-6.3 Astra |
+| Casino Heist | Sokenzane/REPO-CasinoHeist | C# | C# + Unity | BepInEx mod | 按 README 安装 Thunderstore 模组，需原游戏 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra; Claude |
+| Monster Bait | Sokenzane/REPO-MonsterBait | C# | C# + Unity | BepInEx mod | 按 README 安装 Thunderstore 模组，需原游戏 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra; Claude |
+| Martı · Gemini 4 Carbon | ozgung/marti-benchmark | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://ozgungenc.com/marti/)；按该版本目录的 README 安装并启动 | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Carbon |
+| Hide and Seek · Room C | cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek | HTML | HTML + JavaScript | 无构建 | 打开 rooms/room-c/index.html | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| Plip | ololo-dev/jelly-tilt-gemini-4-neon | JavaScript | JavaScript + Canvas | 按仓库说明 | [🎮 试玩](https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/)；打开试玩页或按仓库说明启动 | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| 3D FIFA 27 Showdown · Gemini 4 Neon 版 | marvijo-code/ai-fifa27-chatgpt-vs-gemini4 | JavaScript | Three.js + JavaScript | 静态服务 | 运行 npx serve . 后打开 /gemini4/ | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| Martı · Gemini 4 Neon | ozgung/marti-benchmark | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://ozgungenc.com/marti/)；按该版本目录的 README 安装并启动 | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| SEXTANT · Gemini 4 Neon | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/puzzle)；进入 puzzle/neon-4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| Cadence · Gemini 4 Neon | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/marble)；进入 marble/neon-4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| VESPERMARK — An Online Isometric Action RPG · Gemini 4 Neon | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/arpg)；进入 arpg/neon-4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| HYPERBALL — Configurable 3D Pinball Engine · Gemini 4 Neon | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/pinball)；进入 pinball/neon-4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| LYRA — Stars, and the Swarms That Take Them · Gemini 4 Neon | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/star-swarm)；进入 star-swarm/neon-4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| VERDIGRIS — The Glasshouse Conservatory · Gemini 4 Neon | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/tower-defense)；进入 tower-defense/neon-4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| RIMSHOCK '96 — Two on Two, Over the Rim · Gemini 4 Neon | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/hoops)；进入 hoops/neon-4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| ABYSSAL — hold the Lumen Heart · GLM-5.4 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/tower-defense)；进入 tower-defense/glm-5.4，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | GLM-5.4 |
+| Hide and Seek · Room A | cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek | HTML | HTML + JavaScript | 无构建 | 打开 rooms/room-a/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 抽一根就好 | emilyduet/rapier-wood-tower | JavaScript | Rapier + Tone.js + Three.js | 静态服务 | [🎮 试玩](https://emilyduet.github.io/rapier-wood-tower/)；运行 python -m http.server 8000 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| SKIP | BigAL1486/skip | HTML | HTML + WebGL2 | 无构建 | 打开 index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| WETLINE（Claude Opus 5.6 版） | RemakeBench/wetline-claude-opus-5.6 | TypeScript | Three.js + WebGPU / WebGL2 | npm | 运行 python3 -m http.server 5501 --directory game/dist | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Beat the Clock | guoxuansun325-dotcom/beat-the-clock | JavaScript | HTML + JavaScript + Web Audio | 按仓库说明 | [🎮 试玩](https://guoxuansun325-dotcom.github.io/beat-the-clock/)；打开试玩页或按 README 的离线说明运行 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| GRIDLOCK '02 | OminousIndustries/gridlock-02 | C++ | C++17 + OpenGL | Clang + macOS 框架 | 按 README 使用 clang++ 编译 gridlock.cpp 后运行 ./gridlock | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Arepa Run | sebastianbastidasricardo/arepa-run | JavaScript | JavaScript + WebGL2 | npm | [🎮 试玩](https://sebastianbastidasricardo.github.io/arepa-run/)；npm install && npm run dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| TIRE MONEY | DanteboIz420/tire-money | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://tire-money.vercel.app)；npm install && npm run dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| SUPRA | petruhonk/supra | TypeScript | Three.js + TypeScript | npm | [🎮 试玩](https://supra.games.petruhonk.com)；npm install && node build.mjs，或运行 ./play.sh | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Tiltyard | az9713/opus-5.6-one-shot-game | HTML | Three.js + HTML | 无构建 | [🎮 试玩](https://az9713.github.io/opus-5.6-one-shot-game/)；打开 index.html，需联网加载 Three.js | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Sanjay City Life | sanju3014/sanjay-city-life-2027 | JavaScript | Three.js + JavaScript | 无构建 | [🎮 试玩](https://sanju3014.github.io/sanjay-city-life-2027/)；打开 index.html | — | 仓库 About 明确标注 Claude Opus 5.6 | Claude Opus 5.6 |
+| Unknown Star Adventures | charles3399/unkown-star-adventures | JavaScript | HTML Canvas + JavaScript | 无构建 | 打开 public/index.html，或运行 node tools/serve.js | — | 仓库 About 明确标注 Claude Opus 5.6 | Claude Opus 5.6 |
+| Seven Lanterns | Aamir1873/3D-Test-Snow-Opus-5.6 | JavaScript | Three.js + Vite | npm | npm install && npm run dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Plumb | ololo-dev/jelly-tilt-opus-5-6 | JavaScript | JavaScript + Canvas | 按仓库说明 | [🎮 试玩](https://ololo-dev.github.io/jelly-tilt-opus-5-6/)；打开试玩页或按仓库说明启动 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Low Sun | Tanveer-rajpurohit/low-sun | TypeScript | Three.js + TypeScript | pnpm | [🎮 试玩](https://low-sun-game.vercel.app/)；pnpm install && pnpm dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| The Droplet | xuetong932-hub/droplet | HTML | HTML + JavaScript | 无构建 | 打开 index.html | — | 仓库 About 明确标注 Claude Opus 5.6 | Claude Opus 5.6 |
+| Undelivered | Likhith02/undelivered | JavaScript | Three.js + Web Audio | npm | [🎮 试玩](https://likhith02.github.io/undelivered/)；npm install && npm run dev | — | 仓库 About 明确标注 Claude Opus 5.6 | Claude Opus 5.6 |
+| 雨線 Rainline | ammosu/rainline | JavaScript | Three.js + WebGL | npm | [🎮 试玩](https://ammosu.github.io/rainline/)；npm install && npm run serve | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Black Ice | flxrnc/black-ice | JavaScript | Three.js + JavaScript | 静态服务 | [🎮 试玩](https://flxrnc.github.io/black-ice/)；运行 python -m http.server 8000 --directory docs | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Potkukelkka | timborovkov/potkukelkka | JavaScript | Three.js + Web Audio | 静态服务 | [🎮 试玩](https://potkukelkka.timb.dev/)；运行 npx serve public | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Wrong Meeting | Nucleon2/wrong-meeting | TypeScript | TypeScript + Three.js | npm | [🎮 试玩](https://wrong-meeting.vercel.app)；npm install && npm run dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Silt Crown | imYashChaudhary973/silt-crown | JavaScript | Three.js + JavaScript | 按仓库说明 | 下载 Releases 中的 Silt-Crown-mac.zip，解压运行 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Tin Canon | suryasreenivasan/tin-canon | JavaScript | HTML Canvas + JavaScript | 无构建 | [🎮 试玩](https://suryasreenivasan.github.io/tin-canon/)；打开 index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Bhatiyali | mdsakib0090/bhatiyali | JavaScript | HTML + JavaScript | 静态服务 | [🎮 试玩](https://bhatiyali.pplx.app)；运行 python3 -m http.server 8080 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| ANA | bps2414/ana-4d | HTML | HTML + WebGL2 | 无构建 | [🎮 试玩](https://bps2414.github.io/ana-4d/)；打开 index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Dex over San Francisco | partnerships2-ship-it/dex-over-sf | JavaScript | Three.js + JavaScript | 静态服务 | 运行 python3 -m http.server 8000 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Sunset GP: Last Light | Yusufkuscu/sunset-gp-last-light | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://yusufkuscu.github.io/sunset-gp-last-light/)；npm ci && npm run dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Paper Prix | harshpreet931/paper-prix | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://paperprix.harshpreet.com)；npm install && npm run dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| War Chess | b2avar/war-chess | GDScript | Godot 4.8 + GDScript | Godot | 用 Godot 4.8 打开 project.godot，按 F5 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Rescue at Dawn | kaliberoce-ui/rescue-at-dawn | HTML | HTML + JavaScript | 无构建 | 打开 index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Yarn Basket | helderandre/yarn-basket-game | JavaScript | Three.js + JavaScript | 静态服务 | [🎮 试玩](https://claude.ai/artifact/B7hfbhwnqy22iziDkboMYq)；运行 python3 -m http.server 8000 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Swell Street | DervinEvolve/swellstreet | JavaScript | JavaScript + Three.js | npm | [🎮 试玩](https://swellstreet.vercel.app)；npm install && npm run dev | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Aynı fikir · 长提示词版 | perihangozukara/ayni-fikir-iki-prompt | HTML | Three.js + HTML | 无构建 | [🎮 试玩](https://perihangozukara.github.io/ayni-fikir-iki-prompt/dolu-temiz.html)；打开 dolu-temiz.html，需联网加载依赖 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Martı · Claude Opus 5.6 | ozgung/marti-benchmark | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://ozgungenc.com/marti/)；按该版本目录的 README 安装并启动 | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 方塊塞滿滿 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/block/)；打开 games/block/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 箭頭逃出去 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/arrow/)；打开 games/arrow/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 迴轉壽司分色 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/sushi/)；打开 games/sushi/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 湯圓合合看 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/tang/)；打开 games/tang/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 雜貨店收納王 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/shop/)；打开 games/shop/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 木板拆螺絲 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/screw/)；打开 games/screw/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 公車站大塞車 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/bus/)；打开 games/bus/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 黑洞吃夜市 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/hole/)；打开 games/hole/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 珍奶丟給你 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/boba/)；打开 games/boba/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 一顆珍珠變一億 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/pearl/)；打开 games/pearl/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 端湯滑雪 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/soup/)；打开 games/soup/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 倉鼠過馬路 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/hamster/)；打开 games/hamster/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 鬆餅疊疊樂 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/pancake/)；打开 games/pancake/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 畫什麼變什麼 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/draw/)；打开 games/draw/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 雪夜守燈塔 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/tower/)；打开 games/tower/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 彩色試管 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/tube/)；打开 games/tube/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 港邊釣魚 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/fishing/)；打开 games/fishing/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 末班車請關門 | emilyduet/opus-games | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-games/games/door/)；打开 games/door/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 夜市撈金魚 | emilyduet/opus-demos | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-demos/works/fish/xhigh/)；打开 works/fish/xhigh/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 多煮一碗 | emilyduet/opus-demos | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-demos/works/bowl/xhigh/)；打开 works/bowl/xhigh/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| 自動門不理我 | emilyduet/opus-demos | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://emilyduet.github.io/opus-demos/works/door/xhigh/)；打开 works/door/xhigh/index.html | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Ropewalk · Claude Opus 5.6 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/puzzle)；进入 puzzle/opus-5.6，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Ostinato · Claude Opus 5.6 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/marble)；进入 marble/opus-5.6，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| The Long Ebb · Claude Opus 5.6 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/arpg)；进入 arpg/opus-5.6，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Pinball · Claude Opus 5.6 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/pinball)；进入 pinball/opus-5.6，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| Tarn · Claude Opus 5.6 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/star-swarm)；进入 star-swarm/opus-5.6，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| DARN · Claude Opus 5.6 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/tower-defense)；进入 tower-defense/opus-5.6，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
+| HOT IRON · Claude Opus 5.6 | dested/bakeoff-results | JavaScript / TypeScript | 按子目录说明 | 按子目录 build | [🎮 试玩](https://bakeoff.dested.com/compare/hoops)；进入 hoops/opus-5.6，按 README 运行 ./build 和 ./run | — | 作者 README、About 或项目说明标注模型 | Claude Opus 5.6 |
 
 ## 交付形态与平台
 

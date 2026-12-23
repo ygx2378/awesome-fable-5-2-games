@@ -498,7 +498,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Sky Vanguard · 天穹防线 | Ma-Jt/sky-vanguard | HTML | HTML + JavaScript + Web Audio | 无构建 | [🎮 试玩](https://ma-jt.github.io/sky-vanguard/)；打开 index.html 或天穹防线.html | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
 | Exhibit 07 · The Over-Engineered Hamster Alarm | KostiKoNeuro/gemini-4-neon-solo | HTML | Matter.js + HTML | 无构建 | [🎮 试玩](https://kostikoneuro.github.io/gemini-4-neon-solo/2-goldberg/game/?lang=en)；打开 2-goldberg/game/index.html，需联网加载依赖 | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
 | The Daily Grind | balibabu/coffee-shop | GDScript | Godot 4.7 + GDScript | Godot | 用 Godot 导入 project/project.godot 并运行 | — | 作者 About 明确标注 GLM 5.4 | GLM-5.4 |
-| STAR-X 7 | Blizarre/ai-star-shooter | TypeScript | React + TypeScript + Canvas 2D | npm | npm install && npm run dev | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
+| STAR-X 7 | Blizarre/ai-star-shooter | TypeScript | React + TypeScript + Canvas 2D | npm | [🎮 试玩](https://aiarcade.games/play/star-x-7)；npm install && npm run dev | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
 
 ### 2026-12-23 新增
 
@@ -518,7 +518,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | WETLINE（GPT-6.3 Astra 版） | RemakeBench/wetline-gpt-6.3-astra | TypeScript | Three.js + WebGPU / WebGL2 | npm | 在仓库根目录运行 python3 -m http.server 5318 --directory game/dist | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
 | LANTERN | RemakeBench/lantern-gpt-6.3-astra | TypeScript | Three.js + WebGPU / WebGL2 | npm | 在仓库根目录运行 python3 -m http.server 5623 --directory game/dist | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
 | Skip It | Alisina-ai/skip-it | JavaScript | HTML + JavaScript + WebGL | 无构建 | [🎮 试玩](https://skip-it-beige.vercel.app)；打开试玩页或运行 python3 -m http.server 8000 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
-| Hide and Seek · Room B | cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek | HTML | HTML + JavaScript | 无构建 | 打开 rooms/room-b/index.html | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
+| Hide and Seek · Room B | cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://aiarcade.games/play/hide-and-seek-room-b)；打开 rooms/room-b/index.html | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
 | 钢铁雷雨 · Iron Tempest | williamyangcn/iron-tempest | HTML | HTML + JavaScript | 按仓库说明 | [🎮 试玩](https://tank.willyang.me/)；打开作者提供的网页版或下载单文件 HTML | — | README 标注 GPT-6.3 Astra Persistent 为游戏主架构师 | GPT-6.3 Astra |
 | Paper Boxing | mehmetdedeler/paper-boxing | TypeScript | Three.js + TypeScript + MediaPipe | npm | [🎮 试玩](https://paper-boxing.vercel.app/)；npm install && npm run dev | — | README 明确 GPT-6.3 Astra 负责竞技场与动画 | GPT-6.3 Astra |
 | GHOST // PROTOCOL | Pablo-GNU/ghost-protocol | JavaScript | HTML + ES modules | 无构建 | [🎮 试玩](https://pablo-gnu.github.io/ghost-protocol/)；运行 python3 -m http.server 8173 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra |
@@ -542,7 +542,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Casino Heist | Sokenzane/REPO-CasinoHeist | C# | C# + Unity | BepInEx mod | 按 README 安装 Thunderstore 模组，需原游戏 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra; Claude |
 | Monster Bait | Sokenzane/REPO-MonsterBait | C# | C# + Unity | BepInEx mod | 按 README 安装 Thunderstore 模组，需原游戏 | — | 作者 README、About 或项目说明标注模型 | GPT-6.3 Astra; Claude |
 | Martı · Gemini 4 Carbon | ozgung/marti-benchmark | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://ozgungenc.com/marti/)；按该版本目录的 README 安装并启动 | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Carbon |
-| Hide and Seek · Room C | cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek | HTML | HTML + JavaScript | 无构建 | 打开 rooms/room-c/index.html | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
+| Hide and Seek · Room C | cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://aiarcade.games/play/hide-and-seek-room-c)；打开 rooms/room-c/index.html | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
 | Plip | ololo-dev/jelly-tilt-gemini-4-neon | JavaScript | JavaScript + Canvas | 按仓库说明 | [🎮 试玩](https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/)；打开试玩页或按仓库说明启动 | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
 | 3D FIFA 27 Showdown · Gemini 4 Neon 版 | marvijo-code/ai-fifa27-chatgpt-vs-gemini4 | JavaScript | Three.js + JavaScript | 静态服务 | 运行 npx serve . 后打开 /gemini4/ | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |
 | Martı · Gemini 4 Neon | ozgung/marti-benchmark | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://ozgungenc.com/marti/)；按该版本目录的 README 安装并启动 | — | 作者 README、About 或项目说明标注模型 | Gemini 4 Neon |

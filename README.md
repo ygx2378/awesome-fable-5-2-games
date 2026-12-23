@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**545 款游戏与交互体验 · 398 款有浏览器试玩链接 · 附录另有 78 款**
+**545 款游戏与交互体验 · 401 款有浏览器试玩链接 · 附录另有 80 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（16 款）](#十glm-54-作品16-款)
 - [十一、Claude Opus 5.6 作品（63 款）](#十一claude-opus-56-作品63-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（78 款）](#附录站上还有这-78-款)
+- [附录（80 款）](#附录站上还有这-80-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -547,7 +547,7 @@
 | 445 · **WETLINE（GPT-6.3 Astra 版）** | 驾驶赛车穿越湿滑赛道，挑战拉力竞速。 | [源码](https://github.com/RemakeBench/wetline-gpt-6.3-astra) · [作者说明](https://github.com/RemakeBench/wetline-gpt-6.3-astra#readme) · 在仓库根目录运行 python3 -m http.server 5318 --directory game/dist |
 | 446 · **LANTERN** | 驾驶回收拖船与即将坠落的空间站对接，取回飞行记录器。 | [源码](https://github.com/RemakeBench/lantern-gpt-6.3-astra) · [作者说明](https://github.com/RemakeBench/lantern-gpt-6.3-astra#readme) · 在仓库根目录运行 python3 -m http.server 5623 --directory game/dist |
 | 447 · **Skip It** | 选择石头并调整抛掷角度，在河面挑战打水漂纪录。 | [试玩](https://skip-it-beige.vercel.app) · [源码](https://github.com/Alisina-ai/skip-it) · [作者说明](https://github.com/Alisina-ai/skip-it#readme) |
-| 448 · **Hide and Seek · Room B** | 探索三维房间并找出藏在场景中的金钥匙。 | [源码](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/tree/main/rooms/room-b) · [作者说明](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek#readme) · 打开 rooms/room-b/index.html |
+| 448 · **Hide and Seek · Room B** | 探索三维房间并找出藏在场景中的金钥匙。 | [试玩](https://aiarcade.games/play/hide-and-seek-room-b) · [源码](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/tree/main/rooms/room-b) · [作者说明](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek#readme) · 打开 rooms/room-b/index.html |
 | 449 · **钢铁雷雨 · Iron Tempest** | 驾驶装甲车辆穿过战场，完成任务并挑战不同关卡。 | [试玩](https://tank.willyang.me/) · [源码](https://github.com/williamyangcn/iron-tempest) · [作者说明](https://github.com/williamyangcn/iron-tempest#readme) |
 | 450 · **Paper Boxing** | 通过摄像头或键盘控制拳击角色，与另一名玩家对战。 | [试玩](https://paper-boxing.vercel.app/) · [源码](https://github.com/mehmetdedeler/paper-boxing) · [作者说明](https://github.com/mehmetdedeler/paper-boxing#readme) |
 | 451 · **GHOST // PROTOCOL** | 穿越十个赛区，协作追踪并清除城市网络中的入侵者。 | [试玩](https://pablo-gnu.github.io/ghost-protocol/) · [源码](https://github.com/Pablo-GNU/ghost-protocol) · [作者说明](https://github.com/Pablo-GNU/ghost-protocol#readme) |
@@ -690,13 +690,13 @@
 | --- | --- | --- |
 | 430 · **Sky Vanguard · 天穹防线** | 守住基地，收集补给升级并挑战异星母舰。 | [试玩](https://ma-jt.github.io/sky-vanguard/) · [源码](https://github.com/Ma-Jt/sky-vanguard) · [作者说明](https://github.com/Ma-Jt/sky-vanguard) |
 | 431 · **Exhibit 07 · The Over-Engineered Hamster Alarm** | 启动八阶段物理机关，让铃声叫醒沉睡的仓鼠。 | [试玩](https://kostikoneuro.github.io/gemini-4-neon-solo/2-goldberg/game/?lang=en) · [源码](https://github.com/KostiKoNeuro/gemini-4-neon-solo/tree/main/2-goldberg/game) · [作者说明](https://github.com/KostiKoNeuro/gemini-4-neon-solo) |
-| 433 · **STAR-X 7** | 驾驶星际战机穿过五个场景，在补给站升级并挑战首领。 | [源码](https://github.com/Blizarre/ai-star-shooter) · [作者说明](https://github.com/Blizarre/ai-star-shooter) |
+| 433 · **STAR-X 7** | 驾驶星际战机穿过五个场景，在补给站升级并挑战首领。 | [试玩](https://aiarcade.games/play/star-x-7) · [源码](https://github.com/Blizarre/ai-star-shooter) · [作者说明](https://github.com/Blizarre/ai-star-shooter) |
 
 ### 2026-12-23 新增
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
-| 472 · **Hide and Seek · Room C** | 探索三维房间并找出藏在场景中的金钥匙。 | [源码](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/tree/main/rooms/room-c) · [作者说明](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek#readme) · 打开 rooms/room-c/index.html |
+| 472 · **Hide and Seek · Room C** | 探索三维房间并找出藏在场景中的金钥匙。 | [试玩](https://aiarcade.games/play/hide-and-seek-room-c) · [源码](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/tree/main/rooms/room-c) · [作者说明](https://github.com/cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek#readme) · 打开 rooms/room-c/index.html |
 | 473 · **Plip** | 倾斜草地让软团穿过关卡，跳过障碍抵达旗帜。 | [试玩](https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/) · [源码](https://github.com/ololo-dev/jelly-tilt-gemini-4-neon) · [作者说明](https://github.com/ololo-dev/jelly-tilt-gemini-4-neon#readme) |
 | 474 · **3D FIFA 27 Showdown · Gemini 4 Neon 版** | 选择球队，在三维足球场进行比赛与点球挑战。 | [源码](https://github.com/marvijo-code/ai-fifa27-chatgpt-vs-gemini4/tree/main/gemini4) · [作者说明](https://github.com/marvijo-code/ai-fifa27-chatgpt-vs-gemini4#readme) · 运行 npx serve . 后打开 /gemini4/ |
 | 475 · **Martı · Gemini 4 Neon** | 化身海鸥追随伊斯坦布尔渡轮，接住乘客抛来的面包圈。 | [试玩](https://ozgungenc.com/marti/) · [源码](https://github.com/ozgung/marti-benchmark/tree/main/gemini-4-neon-2) · [作者说明](https://github.com/ozgung/marti-benchmark#readme) |
@@ -823,7 +823,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 78 款
+## 附录：站上还有这 80 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -905,6 +905,8 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Pebble Curl（Claude Opus 5.5，作者自述）** | 绕过冰壶石块、扫冰加长滑行，连闯六支企鹅队争夺冬季杯。 | [试玩](https://aiarcade.games/play/pebble-curl-4dz46m) |
 | **Peter Pan: The Thread to Neverland（AI 辅助，模型未注明）** | 陪彼得潘走完九章故事书：安回影子、追蓝星，再操控飞行路线得分。 | [试玩](https://aiarcade.games/play/peter-pan-the-thread-to-neverland-8gxvuy) |
 | **The Christmas Tree: Draw Me Home（AI 辅助，模型未注明）** | 在水晶球里画出发光轨迹，引导小雪人一路回家，并把路线分享给朋友。 | [试玩](https://aiarcade.games/play/the-christmas-tree-draw-me-home-kaqpyc) |
+| **Jackpot Diner · 대박 식당（Claude Opus 5.5）** | 拉杆摇出三种食材，把随机的料理端给饥饿的怪物，连续经营十二天。 | [试玩](https://aiarcade.games/play/jackpot-diner) |
+| **雾野 · 狩猎手记 — Mistwood Hunting Journal（Seele02-Flash）** | 在雾气弥漫的三维森林里追踪鹿、兔与赤狐，谨慎开枪并在八分钟内带手记返回营地。 | [试玩](https://aiarcade.games/play/mistwood-hunting-journal-jt729s) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -1070,5 +1072,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-20 复查站点 290 个在线试玩页，新增 34 页中 #398《República Zombie》、#399《雪栖小镇 · Winter Haven》、#400《Moonwake · 달고래의 바다》三款属于清单待补作品（页内 `codeRepository` 分别为 josemarindelafuente/Republica-Zombie-Tucuman、3496669617-code/winter-haven-gpt、wing0828/moonwake），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 285 → 288；其余 31 页中 28 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的站点独占作品（《口袋精灵·Click》《Snapwreck》《欢乐掼蛋》Claude Opus 5.5 版），已列入附录，链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-21 复查站点 291 个在线试玩页，新增 1 页《Bento Ferry》不属于清单任何条目（作者 Chirpdeck / SparkFarm，页内标注模型 OpenAI Codex，站点原生托管单文件游戏，无源码仓库），已列入附录，链接实测 HTTP 200；主榜试玩链接数不变。
 - **aiarcade 巡检**：2026-12-22 复查站点 302 个在线试玩页，新增 11 页均不属于清单 433 款中的任何条目（均为 aiarcade 收录的第三方作者站游戏，页内标注模型为 GPT-6.3 Astra、Claude、Claude Opus 5.5、OpenAI Codex 或 AI 辅助，多数标记 unverified），主榜试玩链接数不变，11 款已列入附录，链接均实测 HTTP 200。
+- **aiarcade 巡检**：2026-12-23 复查站点 335 个在线试玩页，新增 33 页中 #433《STAR-X 7》、#448《Hide and Seek · Room B》、#472《Hide and Seek · Room C》三款属于清单待补作品（页内标题、作者与仓库一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 398 → 401；其余 28 页为清单内已有试玩链接作品的镜像，2 页为站点独占新作（《Jackpot Diner · 대박 식당》Claude Opus 5.5、《雾野 · 狩猎手记 — Mistwood Hunting Journal》Seele02-Flash），已列入附录，链接均实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

@@ -55,6 +55,8 @@ GitHub 创建与推送日期查询覆盖 12/13 UTC 至本轮检查，回溯超�
 
 ## 一览
 
+**2026-12-24 新增 32 条、28 个新仓库**。链接核验可访问性，未逐款完整游玩。
+
 **2026-12-23 新增 112 款、57 个新仓库（Asia/Taipei）**。试玩链接仅核验 HTTP 可访问性，未逐款完整游玩。模型检查点见 [README](README.md#收录与核验)。
 
 **2026-12-22 新增 30 款、26 个新仓库（Asia/Taipei）**。源码与 22 条试玩链接已检查可访问性，未完整游玩。模型检查点见 [README](README.md#收录与核验)。
@@ -499,6 +501,44 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Exhibit 07 · The Over-Engineered Hamster Alarm | KostiKoNeuro/gemini-4-neon-solo | HTML | Matter.js + HTML | 无构建 | [🎮 试玩](https://kostikoneuro.github.io/gemini-4-neon-solo/2-goldberg/game/?lang=en)；打开 2-goldberg/game/index.html，需联网加载依赖 | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
 | The Daily Grind | balibabu/coffee-shop | GDScript | Godot 4.7 + GDScript | Godot | 用 Godot 导入 project/project.godot 并运行 | — | 作者 About 明确标注 GLM 5.4 | GLM-5.4 |
 | STAR-X 7 | Blizarre/ai-star-shooter | TypeScript | React + TypeScript + Canvas 2D | npm | [🎮 试玩](https://aiarcade.games/play/star-x-7)；npm install && npm run dev | — | 作者 README 或 About 明确标注 Gemini 4 Neon | Gemini 4 Neon |
+
+
+### 2026-12-24 新增
+
+| 作品 | 仓库 | 主语言 | 渲染 / 框架 | 构建 | 交付形态 | 素材来源 | 生成规模与成本 | 模型归属 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Atlanta Drive | BrandeisPatrick/web-engine | JavaScript | Three.js + WebGL2 | npm | [🎮 试玩](https://brandeispatrick.github.io/web-engine/atlanta-full/)；npm install && npm run dev，打开 /atlanta-full/ | — | 作者 README 或仓库说明 | Claude Fable 5.2 |
+| Wobble Rush | stekhub/webrtc-games | HTML | HTML + WebRTC | 无构建 | [🎮 试玩](https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html)；通过试玩页选择在线游戏 | — | 作者 README 或仓库说明 | Claude Fable 5.2 |
+| MEGAMAN MAVERICK | JohnLavender474/Megaman-Maverick | Java | LibGDX + Java | Gradle | 按 README 使用 Gradle 构建 JAR | — | 作者 README 或仓库说明 | Claude Fable 5.2; GPT-6.3 Astra |
+| Floppy Horror | PunkImagine/floppy-horror | Assembly | x86 汇编 | 按源码构建 | [🎮 试玩](https://punkimagine.com/v/floppy)；下载 Release 中的 FloppyHorror.exe，Windows 11 运行 | — | 作者 README 或仓库说明 | GPT-6.3 Astra; Claude Fable 5.2; Claude Opus 5.6 |
+| They Gave Me a Rocket | calmaetvince-tech/they-gave-me-a-rocket | JavaScript | JavaScript + WebGL | npm | [🎮 试玩](https://stickmanstartup.itch.io/they-gave-me-a-rocket)；npm install && npm run dev | — | 作者 README 或仓库说明 | GPT-6.3 Astra |
+| Night Feed | jakozaur/advent-of-slop-23-seasonal-thing | TypeScript | TypeScript + Vite | pnpm | [🎮 试玩](https://jakozaur.github.io/advent-of-slop-23-seasonal-thing/)；pnpm install && pnpm dev | — | 作者 README 或仓库说明 | GPT-6.3 Astra |
+| Bounce Buds | stekhub/webrtc-games | HTML | HTML + WebGL2 + WebRTC | 无构建 | [🎮 试玩](https://stekhub.github.io/webrtc-games/wobble-rush/index-astra-6.3.html)；通过试玩页选择在线游戏 | — | 作者 README 或仓库说明 | GPT-6.3 Astra |
+| Black Pass | patexplaintech/offroad-game | JavaScript | JavaScript + WebGL | 无构建 | [🎮 试玩](https://patexplaintech.github.io/offroad-game/)；运行 python3 -m http.server 后打开 localhost | — | 作者 README 或仓库说明 | GPT-6.3 Astra |
+| Particularly Greedy Snake | prbbing/GreedySnake | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://prbbing.github.io/GreedySnake/)；打开 index.html | — | 作者 README 或仓库说明 | GPT-6.3 Astra |
+| Cloudbreak · GPT-6.3 Astra | Sam1983Aing/opus-5-6-vs-astra-6-3 | HTML | Three.js + HTML | 无构建 | [🎮 试玩](https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/cloudbreak/)；打开 cloudbreak/index.html | — | 作者 README 或仓库说明 | GPT-6.3 Astra |
+| 雪球大战 · GPT-6.3 Astra | Omarali4321/opus-vs-astra | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html)；打开 astra/snowball-game.html | — | 作者 README 或仓库说明 | GPT-6.3 Astra |
+| 月满苍澜 · Canglan Moon | wangshengithub/canglanmoon | HTML | 单文件 HTML | 无构建 | [🎮 试玩](https://canglanmoon.pages.dev/)；打开 index.html，可离线运行 | — | 作者 README 或仓库说明 | GLM-5.4 |
+| ARGÆUS | eraybalatt/argaeus | C++ | Unreal Engine 5.9 + C++ | Unreal Engine | Mac M2 或更新芯片下载 Release 中的应用 | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Skywright | pibytectl/skywright | JavaScript | Three.js + JavaScript | 无构建 | [🎮 试玩](https://pibytectl.github.io/skywright/)；打开试玩页或通过静态服务器打开 index.html | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Silent Killer | 0xCardiE/opus-5.6-submarine | JavaScript | JavaScript + WebGL | npm | [🎮 试玩](https://0xcardie.github.io/opus-5.6-submarine/)；npm install 后按 README 启动 | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Starship Catch | astronomer-alkor/starship-catch | JavaScript | HTML + JavaScript | 无构建 | [🎮 试玩](https://astronomer-alkor.github.io/starship-catch/)；打开试玩页或 index.html | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Googly Gauntlet | stekhub/webrtc-games | HTML | HTML + WebRTC | 无构建 | [🎮 试玩](https://stekhub.github.io/webrtc-games/wobble-rush/index-opus.5.6.html)；通过试玩页选择在线游戏 | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| FOGLINE | Rikinshah787/fogline | TypeScript | Three.js + TypeScript | npm | [🎮 试玩](https://rikinshah787.github.io/fogline/)；npm install && npm run dev | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Hoarfrost | iamMonzurul/hoarfrost | JavaScript | HTML + JavaScript | 无构建 | [🎮 试玩](https://iammonzurul.github.io/hoarfrost/)；打开试玩页或 index.html | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Meuss Padel Club | Meuss/padel-2v2 | TypeScript | Three.js + WebSocket | pnpm | [🎮 试玩](https://meuss.github.io/padel-2v2/)；pnpm install && pnpm dev | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Alpine Descent | parik36/alpine-descent | JavaScript | Three.js + Vite | npm | [🎮 试玩](https://parik36.github.io/alpine-descent/)；npm install && npm run dev | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Echo Beam | vnmoorthy/echo-beam | JavaScript | HTML + JavaScript | 无构建 | [🎮 试玩](https://vnmoorthy.github.io/echo-beam/)；运行 python3 -m http.server 8000 | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Gary vs. Gravity | UESTC-NAD/gary-vs-gravity | JavaScript | JavaScript + WebGL | npm | [🎮 试玩](https://uestc-nad.github.io/gary-vs-gravity/)；按 README 安装依赖并启动 | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Farlight | zeljkokalezic/farlight | JavaScript | Three.js + Vite | npm | [🎮 试玩](https://claude.ai/artifact/6beqJwRCvKjBBXGsLTzxbd)；npm install && npm run dev | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Ember Wastes 2 | aoancea/ember-wastes-v2 | TypeScript | Three.js + TypeScript | npm | npm install && npm run dev | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Lummock | ololo-dev/jelly-tilt-opus-5-6-blender | JavaScript | JavaScript + Canvas | npm | [🎮 试玩](https://ololo-dev.github.io/jelly-tilt-opus-5-6-blender/)；npm install && npm start | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Lisbon Bike | drcollect/bike-lisbon | JavaScript | Three.js + JavaScript | npm | [🎮 试玩](https://drcollect.github.io/bike-lisbon/)；npm install && npm run dev | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| 夜市夹夹乐 | emilyduet/rapier-claw-machine | HTML | Three.js + Rapier + Tone.js | 无构建 | [🎮 试玩](https://emilyduet.github.io/rapier-claw-machine/)；运行 python -m http.server 8000 | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| 夜市弹珠台 | emilyduet/rapier-pinball | HTML | Three.js + Rapier + Tone.js | 无构建 | [🎮 试玩](https://emilyduet.github.io/rapier-pinball/)；运行 python -m http.server 8000 | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Petrichor · Claude Opus 5.6 | Sam1983Aing/opus-5-6-vs-astra-6-3 | HTML | Three.js + HTML | 无构建 | [🎮 试玩](https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/petrichor/)；打开 petrichor/index.html | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| 雪球大战 · Claude Opus 5.6 | Omarali4321/opus-vs-astra | HTML | HTML + JavaScript | 无构建 | [🎮 试玩](https://omarali4321.github.io/opus-vs-astra/opus/snowball-game.html)；打开 opus/snowball-game.html | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
+| Blockfall | jrb-ai/binary-blockfall-native | Assembly / 二进制 | 原生 macOS | Python 3 | Apple silicon Mac 运行 python3 build.py，再运行 open Blockfall.app | — | 作者 README 或仓库说明 | Claude Opus 5.6 |
 
 ### 2026-12-23 新增
 

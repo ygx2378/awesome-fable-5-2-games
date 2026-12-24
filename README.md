@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**698 款游戏与交互体验 · 501 款有浏览器试玩链接 · 附录另有 80 款**
+**698 款游戏与交互体验 · 502 款有浏览器试玩链接 · 附录另有 81 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（17 款）](#十glm-54-作品17-款)
 - [十一、Claude Opus 5.6 作品（151 款）](#十一claude-opus-56-作品151-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（80 款）](#附录站上还有这-80-款)
+- [附录（81 款）](#附录站上还有这-81-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -629,7 +629,7 @@
 | 599 · **Sapphire Vs Ruby** | 在两张地图里攀上掩体、挂住窗沿，争夺英雄射击对战目标。 | [源码](https://github.com/iFalcoCyberNest/SapphireVsRuby) · npm install && npm start |
 | 600 · **Rift Arena** | 选择机甲，在竞技场里移动、瞄准并攻击敌人。 | [源码](https://github.com/pctutu/gpt6.3-astra-game/tree/HEAD/rift-arena) · 打开 rift-arena/index.html |
 | 601 · **Guangzhou Drive** | 驾驶车辆穿行广州街区。 | [源码](https://github.com/pctutu/gpt6.3-astra-game/tree/HEAD/guangzhou-drive) · 打开 guangzhou-drive/index.html |
-| 602 · **盒里有个镇 · 星夜长卷** | 在五个街区探索绘本小镇，走访两座殿堂。 | [源码](https://github.com/ayi-ai/box-starlight-town) · 打开 index.html |
+| 602 · **盒里有个镇 · 星夜长卷** | 在五个街区探索绘本小镇，走访两座殿堂。 | [试玩](https://aiarcade.games/play/box-starlight-town) · [源码](https://github.com/ayi-ai/box-starlight-town) · 打开 index.html |
 | 603 · **Breakwater · Sunport** | 在两座海岛接送乘客、赛车、开直升机或冲浪。 | [源码](https://github.com/Vernora0/Breakwater) · npm ci && npm run dev |
 | 604 · **Palma Heat** | 沿海岸与对手竞速，飞越运河或乘快艇躲避巡逻。 | [源码](https://github.com/Vernora0/Palma-Heat) · 打开 index.html；开发时 npm ci && npm run build |
 | 605 · **STEEL FRONT · Operation Iron Valley** | 在工业山谷里参加离线射击战或局域网决斗。 | [源码](https://github.com/yasin2343jaberynsar/AstraSteel) · 运行 ./play.sh |
@@ -1021,7 +1021,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 80 款
+## 附录：站上还有这 81 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -1105,6 +1105,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **The Christmas Tree: Draw Me Home（AI 辅助，模型未注明）** | 在水晶球里画出发光轨迹，引导小雪人一路回家，并把路线分享给朋友。 | [试玩](https://aiarcade.games/play/the-christmas-tree-draw-me-home-kaqpyc) |
 | **Jackpot Diner · 대박 식당（Claude Opus 5.5）** | 拉杆摇出三种食材，把随机的料理端给饥饿的怪物，连续经营十二天。 | [试玩](https://aiarcade.games/play/jackpot-diner) |
 | **雾野 · 狩猎手记 — Mistwood Hunting Journal（Seele02-Flash）** | 在雾气弥漫的三维森林里追踪鹿、兔与赤狐，谨慎开枪并在八分钟内带手记返回营地。 | [试玩](https://aiarcade.games/play/mistwood-hunting-journal-jt729s) |
+| **Strada Passo Sera（GPT-6.3 Astra）** | 驾驶三辆意式跑车穿越 24 公里黄昏山路，挑战幽灵计时、六车竞速与拍照模式。 | [试玩](https://aiarcade.games/play/strada-passo-sera-iyzn0n) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -1295,5 +1296,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-21 复查站点 291 个在线试玩页，新增 1 页《Bento Ferry》不属于清单任何条目（作者 Chirpdeck / SparkFarm，页内标注模型 OpenAI Codex，站点原生托管单文件游戏，无源码仓库），已列入附录，链接实测 HTTP 200；主榜试玩链接数不变。
 - **aiarcade 巡检**：2026-12-22 复查站点 302 个在线试玩页，新增 11 页均不属于清单 433 款中的任何条目（均为 aiarcade 收录的第三方作者站游戏，页内标注模型为 GPT-6.3 Astra、Claude、Claude Opus 5.5、OpenAI Codex 或 AI 辅助，多数标记 unverified），主榜试玩链接数不变，11 款已列入附录，链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-23 复查站点 335 个在线试玩页，新增 33 页中 #433《STAR-X 7》、#448《Hide and Seek · Room B》、#472《Hide and Seek · Room C》三款属于清单待补作品（页内标题、作者与仓库一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 398 → 401；其余 28 页为清单内已有试玩链接作品的镜像，2 页为站点独占新作（《Jackpot Diner · 대박 식당》Claude Opus 5.5、《雾野 · 狩猎手记 — Mistwood Hunting Journal》Seele02-Flash），已列入附录，链接均实测 HTTP 200。
+- **aiarcade 巡检**：2026-12-25 复查站点 372 个在线试玩页，新增 28 页中 #602《盒里有个镇 · 星夜长卷》属于清单待补作品（页内 `codeRepository` 为 ayi-ai/box-starlight-town，标题与玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 501 → 502；其余 27 页中 26 页为清单内已有试玩链接作品的镜像页，1 页为站点独占新作《Strada Passo Sera》（GPT-6.3 Astra，Leon Lin and Strada contributors，作者站托管、无公开源码），已列入附录，链接实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

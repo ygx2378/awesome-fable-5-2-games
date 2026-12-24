@@ -576,3 +576,124 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 575,Petrichor · Claude Opus 5.6,Sam1983Aing/opus-5-6-vs-astra-6-3,Claude Opus 5.6,https://sam1983aing.github.io/opus-5-6-vs-astra-6-3/petrichor/,https://github.com/Sam1983Aing/opus-5-6-vs-astra-6-3/tree/HEAD/petrichor,Three.js + HTML,无构建,打开 petrichor/index.html,HTML,0,山地骑行,2026-12-24
 576,雪球大战 · Claude Opus 5.6,Omarali4321/opus-vs-astra,Claude Opus 5.6,https://omarali4321.github.io/opus-vs-astra/opus/snowball-game.html,https://github.com/Omarali4321/opus-vs-astra/blob/HEAD/opus/snowball-game.html,HTML + JavaScript,无构建,打开 opus/snowball-game.html,HTML,0,休闲竞技,2026-12-24
 577,Blockfall,jrb-ai/binary-blockfall-native,Claude Opus 5.6,,https://github.com/jrb-ai/binary-blockfall-native#readme,原生 macOS,Python 3,Apple silicon Mac 运行 python3 build.py，再运行 open Blockfall.app,Assembly / 二进制,0,方块益智,2026-12-24
+578,Mizzle,HelgeSverre/mizzle,Claude Fable 5.2,https://mizzle-eight.vercel.app,,—,Bun,浏览器站点；bun install && bun run dev,JavaScript,0,交互游戏,2026-12-25
+579,Agent Jones,Imaginative-Universal/agent-jones,Claude Fable 5.2; Claude Opus 5.5,,,PICO Spatial SDK,Gradle,PICO 头显安装 Release APK；构建 ./gradlew :app:assembleRelease,Kotlin,0,交互游戏,2026-12-25
+580,Fun Fun Ouija!,Imaginative-Universal/fun-fun-ouija,Claude Fable 5.2; Claude Opus 5.6; Claude Opus 5.5,,,PICO Spatial SDK,Gradle,PICO 头显安装 APK；JDK 17、Android SDK 35，./gradlew :app:assembleRelease,Kotlin,0,探索冒险,2026-12-25
+581,Airways Inc.,utuhhhh/airways-inc,Claude Fable 5.2; Claude Opus 5.5; Claude Opus 5.6; Claude Sonnet 5.5,,,—,无构建,打开 index.html,HTML,0,经营策略,2026-12-25
+582,からり、国盗り ― 賽の目 戦国絵巻,shioa2006-game/ONE_PROMPT_WORLDS,Claude Fable 5.2,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html,,—,无构建,浏览器站点；打开 game13/index.html；路径 game13,JavaScript,3,交互游戏,2026-12-25
+583,REALMFORGE I — TOWN,shioa2006-game/ONE_PROMPT_WORLDS,Claude Fable 5.2,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html,,—,无构建,浏览器站点；打开 game23/index.html；路径 game23,JavaScript,3,经营策略,2026-12-25
+584,GUILDWARD,shioa2006-game/ONE_PROMPT_WORLDS,Claude Fable 5.2; Claude Opus 5.5,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/beyond2/index.html,,—,无构建,浏览器站点；打开 beyond2/index.html；路径 beyond2,JavaScript,3,探索冒险,2026-12-25
+585,LITTLE LIEVE,shioa2006-game/ONE_PROMPT_WORLDS,GPT-6.3 Astra; Claude Opus 5.5,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/beyond5/index.html,,—,无构建,浏览器站点；打开 beyond5/index.html；路径 beyond5,JavaScript,3,经营策略,2026-12-25
+586,Petalwake,jjcm/petalwake,Claude Fable 5.2,https://petalwake.non.io/v2/,,Three.js,按 README,浏览器站点；python3 tools/serve.py,Python,212,竞速与驾驶,2026-12-25
+587,Tiny Planet,StarKnightt/tiny-planet,Claude Fable 5.2; Claude Opus 5.5,https://starknightt.github.io/tiny-planet/,,WebGL,无构建,浏览器站点；打开 index.html,TypeScript,7,探索冒险,2026-12-25
+588,日蚀 · PrismNile 60,0-0Nm/PrismNile,GPT-6.3 Astra,,,Canvas 2D,无构建,下载 Release 的 HTML，用 Chrome 打开；Android 可安装 APK,HTML,0,益智解谜,2026-12-25
+589,A World Within,AlanJLJ2202/a_world_within,GPT-6.3 Astra,https://alanjlj2202.github.io/a_world_within/,,WebGL,无构建,浏览器站点；下载并打开 index.html，需 WebGL 2,HTML,0,探索冒险,2026-12-25
+590,Kestrel · Open Skies,Mohammed-Shazeb/Kestrel,GPT-6.3 Astra,https://kestrel-open-skies.kestrelstudios.workers.dev/,,WebGL,npm,浏览器站点；npm ci && npm run build；按 README 打开构建文件,JavaScript,2,交互游戏,2026-12-25
+591,ZK DRIVE · Meridian Life,techbaseml/zk-drive,GPT-6.3 Astra,,,WebGL,按 README,按 README 的桌面安装与启动说明运行,Go,0,竞速与驾驶,2026-12-25
+592,灵魂熔炉 · Soulforge,ithinkyuri514-ctrl/C-Games,GPT-6.3 Astra,,,—,CMake,Windows：cmake -S . -B cmake-build -A x64，再构建 Release,C++,1,动作平台,2026-12-25
+593,Under the Street,snowmaker/under-the-street,GPT-6.3 Astra,https://underthestreetsf.com,,WebGL,Python 静态服务,浏览器站点；python3 -m http.server -d web 8000,HTML,0,竞速与驾驶,2026-12-25
+594,Bay Pilot,snowmaker/bay-pilot,GPT-6.3 Astra,https://cargoshipcaptain.com,,WebGPU,Python 静态服务,浏览器站点；python3 -m http.server -d web 8000,HTML,0,竞速与驾驶,2026-12-25
+595,Grip School,snowmaker/grip-school,GPT-6.3 Astra,https://cablecardriver.com,,WebGPU,Python 静态服务,浏览器站点；python3 -m http.server -d web 8000,HTML,0,竞速与驾驶,2026-12-25
+596,Recycling Sorter,snowmaker/recycling-sorter,GPT-6.3 Astra,https://recyclingsorter.com,,React,Python 静态服务,浏览器站点；python3 -m http.server -d web 8000,HTML,0,交互游戏,2026-12-25
+597,Cargo Ship Crane Operator,snowmaker/cargo-crane-operator,GPT-6.3 Astra,https://cargocraneoperator.com,,—,Python 静态服务,浏览器站点；python3 -m http.server -d web 8000,HTML,0,交互游戏,2026-12-25
+598,Road Zipper,snowmaker/road-zipper,GPT-6.3 Astra,https://sfroadzipper.com,,WebGL,Python 静态服务,浏览器站点；python3 -m http.server -d web 8000,JavaScript,0,竞速与驾驶,2026-12-25
+599,Sapphire Vs Ruby,iFalcoCyberNest/SapphireVsRuby,GPT-6.3 Astra,,,WebGL,npm,npm install && npm start,HTML,0,射击,2026-12-25
+600,Rift Arena,pctutu/gpt6.3-astra-game,GPT-6.3 Astra,,,—,无构建,打开 rift-arena/index.html；路径 rift-arena,HTML,0,交互游戏,2026-12-25
+601,Guangzhou Drive,pctutu/gpt6.3-astra-game,GPT-6.3 Astra,,,—,无构建,打开 guangzhou-drive/index.html；路径 guangzhou-drive,HTML,0,竞速与驾驶,2026-12-25
+602,盒里有个镇 · 星夜长卷,ayi-ai/box-starlight-town,GPT-6.3 Astra,,,—,无构建,打开 index.html,HTML,0,探索冒险,2026-12-25
+603,Breakwater · Sunport,Vernora0/Breakwater,GPT-6.3 Astra,,,WebGL,npm,npm ci && npm run dev,TypeScript,0,竞速与驾驶,2026-12-25
+604,Palma Heat,Vernora0/Palma-Heat,GPT-6.3 Astra,,,WebGL,npm,打开 index.html；开发时 npm ci && npm run build,HTML,0,竞速与驾驶,2026-12-25
+605,STEEL FRONT · Operation Iron Valley,yasin2343jaberynsar/AstraSteel,GPT-6.3 Astra,,,Godot,按 README,运行 ./play.sh,GDScript,0,射击,2026-12-25
+606,Resi Game,almeidiano/resi-zombie-game,Claude Opus 5.6; Grok 4.5,,,—,npm,npm install && npm start,JavaScript,0,交互游戏,2026-12-25
+607,Skoki narciarskie 3D · Zakopane,bkotrys/advent-of-slop-17-sport-simulation,GPT-6.3 Astra,https://bkotrys.github.io/advent-of-slop-17-sport-simulation/,,Three.js,无构建,浏览器站点；打开 index.html,TypeScript,0,竞速与驾驶,2026-12-25
+608,Obrona Rohanu,bkotrys/advent-of-slop-18-tower-defense,GPT-6.3 Astra,https://bkotrys.github.io/advent-of-slop-18-tower-defense/,,Three.js,无构建,浏览器站点；打开 index.html,TypeScript,0,交互游戏,2026-12-25
+609,Psia Przystań · Paw Haven,bkotrys/advent-of-slop-19-your-own-sims,GPT-6.3 Astra,https://bkotrys.github.io/advent-of-slop-19-your-own-sims/,,Three.js,无构建,浏览器站点；打开 index.html,TypeScript,0,经营策略,2026-12-25
+610,Mic Drop Karaoke,bkotrys/advent-of-slop-20-vibe-karaoking,GPT-6.3 Astra,https://bkotrys.github.io/advent-of-slop-20-vibe-karaoking/,,—,无构建,浏览器站点；打开 index.html,TypeScript,0,交互游戏,2026-12-25
+611,STORMWAKE GP,teprice92/stormwake-gp,Claude Opus 5.6,,,—,Python 静态服务,python3 -m http.server 后打开 index.html,JavaScript,0,竞速与驾驶,2026-12-25
+612,Crush It All · Press Lab,saturndec/press-it-all,GPT-6.3 Astra,https://pressitall.pages.dev/,,WebGL,按 README,浏览器站点；按 README 启动网页版本,Python,46,交互游戏,2026-12-25
+613,游园 · Youyuan,justaboringname/youyuan,GPT-6.3 Astra,https://justaboringname.github.io/youyuan/,,WebGPU,无构建,浏览器站点；打开 index.html,HTML,0,交互游戏,2026-12-25
+614,APEX Riviera,Joshbomb75/apex-riviera,GPT-6.3 Astra,,,—,按 README,下载 Release 的 Windows x64 压缩包，按 PLAY.txt 启动,JavaScript,0,竞速与驾驶,2026-12-25
+615,Northline,Cryptopiy/Opus5.6-ETS2-Clone,GPT-6.3 Astra; Claude Opus 5.6,,,Godot,按 README,下载 Low 的 Windows EXE；路径 Low,C#,1,竞速与驾驶,2026-12-25
+616,Nordline,Cryptopiy/Opus5.6-ETS2-Clone,GPT-6.3 Astra; Claude Opus 5.6,,,Godot,按 README,下载 Medium 的 Windows EXE；路径 Medium,C#,1,竞速与驾驶,2026-12-25
+617,North Relay,Cryptopiy/Opus5.6-ETS2-Clone,GPT-6.3 Astra; Claude Opus 5.6,,,Godot,按 README,下载 High 的 Windows EXE；路径 High,C#,1,交互游戏,2026-12-25
+618,Nordspur Extra,Cryptopiy/Opus5.6-ETS2-Clone,GPT-6.3 Astra; Claude Opus 5.6,,,Godot,按 README,下载 Extra 的 Windows EXE；路径 Extra,C#,1,竞速与驾驶,2026-12-25
+619,Nordspur Max,Cryptopiy/Opus5.6-ETS2-Clone,GPT-6.3 Astra; Claude Opus 5.6,,,Godot,按 README,下载 Max 的 Windows EXE；路径 Max,C#,1,竞速与驾驶,2026-12-25
+620,Kammweg,Cryptopiy/Opus5.6-ETS2-Clone,GPT-6.3 Astra; Claude Opus 5.6,,,Godot,按 README,下载 Max-Ultracode 的 Windows EXE；路径 Max-Ultracode,C#,1,竞速与驾驶,2026-12-25
+621,Fly inside a Van Gogh,GalianoAI/fly-inside-van-gogh,Claude Opus 5.6,,,—,无构建,打开 index.html,HTML,0,交互游戏,2026-12-25
+622,Sea Salt & Paper,kuimetra/sea-salt-and-paper,Claude Opus 5.6,https://kuimetra.github.io/sea-salt-and-paper/,,—,无构建,浏览器站点；打开 index.html,JavaScript,0,交互游戏,2026-12-25
+623,Ikar,nikb12e/ikar,Claude Opus 5.6,https://ikar.xtrslab.com,,Three.js,npm,浏览器站点；npm install --legacy-peer-deps；按 README 启动,Python,0,竞速与驾驶,2026-12-25
+624,Gutter Funk,RemcoConsten/GutterFunk,Claude Opus 5.6,https://remcoconsten.github.io/GutterFunk/,,Three.js,Python 静态服务,浏览器站点；python3 -m http.server 后打开网页,HTML,0,体育运动,2026-12-25
+625,Lantern Lake,zynQ6969/lantern-lake,Claude Opus 5.6,https://zynq6969.github.io/lantern-lake/,,—,Python 静态服务,浏览器站点；python3 -m http.server 8000,JavaScript,0,交互游戏,2026-12-25
+626,Windward,zynQ6969/windward,Claude Opus 5.6,https://zynq6969.github.io/windward/,,Three.js,Python 静态服务,浏览器站点；python3 -m http.server 8000,HTML,0,交互游戏,2026-12-25
+627,Sir Clonk 3D,saovadee/Sir-Clonk-3D,Claude Opus 5.6,https://saovadee.github.io/Sir-Clonk-3D/,,Three.js,Python 静态服务,浏览器站点；python3 -m http.server 8000,HTML,0,交互游戏,2026-12-25
+628,Seven Wonders,HarshitCV808/seven-wonders,Claude Opus 5.6,https://seven-wonders-mocha.vercel.app,,Three.js,npm,浏览器站点；npm install && npm run dev,JavaScript,0,交互游戏,2026-12-25
+629,Mochi and the Moon Bell,Fimigon/AItest,Claude Opus 5.6,,,—,Make,按 README 使用 make run 或 mingw32-make run,C++,0,探索冒险,2026-12-25
+630,WebGL Prehistoric World,prempalhade3-code/webgl-prehistoric-world,Claude Opus 5.6,https://before-names.pages.dev,,Three.js,按 README,浏览器站点；python3 tools/serve.py,JavaScript,0,探索冒险,2026-12-25
+631,88 Keys,devolopereph/88-keys,Claude Opus 5.6,https://devolopereph.github.io/88-keys/,,Three.js,无构建,浏览器站点；打开 index.html,HTML,0,交互游戏,2026-12-25
+632,Woven Sahara,Botir/wonen-sahara,Claude Opus 5.6,,,WebGL,Python 静态服务,python3 -m http.server 8000,CSS,0,交互游戏,2026-12-25
+633,廟口套圈圈,emilyduet/rapier-ring-toss,Claude Opus 5.6,https://emilyduet.github.io/rapier-ring-toss/,,—,无构建,浏览器站点；打开 index.html,HTML,0,交互游戏,2026-12-25
+634,积木砸塔,2689547743-eng/jimu-zata,Claude Opus 5.6,,,—,无构建,打开 index.html,HTML,0,交互游戏,2026-12-25
+635,Shoot or Die,divyanshupatel17/shoot-or-die,Claude Opus 5.6,https://play.divyanshupatel.com/shoot-or-die,,Three.js,npm,浏览器站点；npm install && npm start,TypeScript,0,射击,2026-12-25
+636,Dex over San Francisco,adharsh-gif/dex-over-sf,Claude Opus 5.6,https://adharsh-gif.github.io/dex-over-sf/,,—,Python 静态服务,浏览器站点；python3 -m http.server 8000,JavaScript,0,交互游戏,2026-12-25
+637,PUFF-1N: Skyloop Bay,nullvoid10/puff-1n,Claude Opus 5.6,,,WebGPU,npm,npm install && npm run dev,Python,0,竞速与驾驶,2026-12-25
+638,Delhi Supersonic,karikay18/delhi-supersonic,Claude Opus 5.6,https://delhi-supersonic.vercel.app,,Three.js,npm,浏览器站点；npm install && npm run dev,JavaScript,0,竞速与驾驶,2026-12-25
+639,Pocket ecosystem,jakozaur/advent-of-slop-22-pocket-ecosystem,Claude Opus 5.6,,,Three.js,pnpm,pnpm install && pnpm dev,TypeScript,0,交互游戏,2026-12-25
+640,Slop Smashers,CreativLLC/slop-smashers,Claude Opus 5.6,https://creativllc.github.io/slop-smashers/,,—,无构建,浏览器站点；打开 index.html,Python,1,交互游戏,2026-12-25
+641,Derin Kum · Deep Sand,emiryoztyurk71-byte/derin-kum,Claude Opus 5.6,,,Godot,无构建,按 README 下载游戏或用 Godot 打开项目,GDScript,0,交互游戏,2026-12-25
+642,Pune Rickshaw Rush,kunalchikte/pune-rickshaw-rush,Claude Opus 5.6,,,Three.js,无构建,打开 docs/index.html,JavaScript,0,竞速与驾驶,2026-12-25
+643,KOMOREBI,Leonxlnx/komorebi,Claude Opus 5.6,,,WebGL,npm,npm install && npm run dev,JavaScript,19,竞速与驾驶,2026-12-25
+644,Kilometer 9,0xInsiderhq/kilometer-9,Claude Opus 5.6,,,—,Python 静态服务,python3 -m http.server 8000,HTML,1,探索冒险,2026-12-25
+645,Dusk Ace,tomstagg/dusk-ace,Claude Opus 5.6,https://tomstagg.github.io/dusk-ace/,,WebGL,无构建,浏览器站点；打开 index.html，需 WebGL 2,HTML,0,竞速与驾驶,2026-12-25
+646,Rescue at Dawn,Kali-SI/rescue-at-dawn,Claude Opus 5.6; Claude Sonnet 5.6,,,—,无构建,打开 index.html,HTML,0,探索冒险,2026-12-25
+647,Rulers of India,pkhanna123/rulers-of-india,Claude Opus 5.6,https://pkhanna123.github.io/rulers-of-india/,,—,无构建,浏览器站点；打开 index.html,HTML,0,交互游戏,2026-12-25
+648,Grey Harbour,patexplaintech/grey-harbour,Claude Opus 5.6,https://patexplaintech.github.io/grey-harbour/,,WebGL,Python 静态服务,浏览器站点；python3 -m http.server,JavaScript,0,竞速与驾驶,2026-12-25
+649,HIT & RIDE,RitulKumawat/hit-and-ride,Claude Opus 5.6,,,—,按 README,按 README 运行 play.command 或构建桌面版,Objective-C++,13,竞速与驾驶,2026-12-25
+650,Lumur,simonlichtinger/lumur-game,Claude Opus 5.6,,,—,无构建,打开 index.html,HTML,0,益智解谜,2026-12-25
+651,The Light Made Me Do It,bkotrys/advent-of-slop-24-dancing-lights,Claude Opus 5.6,https://bkotrys.github.io/advent-of-slop-24-dancing-lights/,,Three.js,无构建,浏览器站点；打开 index.html,TypeScript,0,动作平台,2026-12-25
+652,Looptown,cxkki/looptown,Claude Opus 5.6; Claude Sonnet 5.6,https://cxkki.github.io/looptown/,,Three.js,无构建,浏览器站点；打开 index.html,JavaScript,0,探索冒险,2026-12-25
+653,COVADA,gavilanbe/covada,Claude Opus 5.6,https://gavilanbe.github.io/covada/,,—,无构建,浏览器站点；打开 index.html,JavaScript,0,经营策略,2026-12-25
+654,Pantastic!,gavilanbe/pantastic,Claude Fable 5.2,https://gavilanbe.github.io/pantastic/,,WebGL,npm,浏览器站点；npm ci && npm start,JavaScript,1,交互游戏,2026-12-25
+655,Sudo Kerja,inkrafi/sudokerja,Claude Opus 5.6,,,—,Python 静态服务,python3 -m http.server 8000,JavaScript,0,交互游戏,2026-12-25
+656,Sukaribut: Gas Pol!,inkrafi/sukaribut,Claude Opus 5.6,,,—,无构建,通过静态服务打开 index.html,JavaScript,0,竞速与驾驶,2026-12-25
+657,Nazaré Surf,lukestimson/nazare-surf,Claude Opus 5.6,https://lukestimson.github.io/nazare-surf/,,Three.js,Python 静态服务,浏览器站点；打开 index.html 或 python3 -m http.server 8000,HTML,1,竞速与驾驶,2026-12-25
+658,Endless Winter,poro/endless-winter,Claude Opus 5.6,https://endless-winter-kappa.vercel.app,,WebGL,Python 静态服务,浏览器站点；python -m http.server 8080,JavaScript,2,竞速与驾驶,2026-12-25
+659,Surf,poro/surf,Claude Opus 5.6,https://surf-ruby.vercel.app,,WebGL,Python 静态服务,浏览器站点；python -m http.server 8000,JavaScript,1,竞速与驾驶,2026-12-25
+660,Arctic Drive,shahriarsajeeb/arctic-drive,Claude Opus 5.6,https://arcticdrive.becodemy.com/,,—,npm,浏览器站点；npm ci && npm run dev,JavaScript,0,竞速与驾驶,2026-12-25
+661,Infini-Rally,tryagainfpv/infini-rally,Claude Opus 5.6,,,—,npm,npm start，打开 http://localhost:8080,JavaScript,1,竞速与驾驶,2026-12-25
+662,FS,ZIZIES/fs,Claude Opus 5.6,,,raylib,Make,安装 C/C++、make 和 OpenGL 依赖后运行 make run,C++,1,竞速与驾驶,2026-12-25
+663,Tel Aviv Tayelet Racer,isaachorowitz/Tel-Aviv-Tayelet-Racer,Claude Opus 5.6,https://tayelet.ziplyne.agency,,Unreal Engine,npm,浏览器站点；按 README 在 site 目录运行 npm run dev,Python,3,竞速与驾驶,2026-12-25
+664,CROSSTOWN '02,MOHAMED-EL-HADDIOUI/crosstown-02-game,Claude Opus 5.6,,,OpenGL,按 README,macOS 按 README 用 clang++ 构建 gridlock.cpp；Windows 运行 build-win.bat,C++,0,交互游戏,2026-12-25
+665,The world through the eyes of a lion,Dishit2204/lion-eyes,Claude Opus 5.6,https://dishit2204.github.io/lion-eyes/,,WebGL,无构建,浏览器站点；打开 index.html，需 WebGL 2,HTML,0,交互游戏,2026-12-25
+666,CEBADOS: Operación Última Yerba,developerFer/cebados,Claude Opus 5.6,https://developerfer.github.io/cebados/,,WebGL,无构建,浏览器站点；打开 index.html,JavaScript,0,射击,2026-12-25
+667,Dancing Robots,Demian-7/dancing-robots,Claude Opus 5.6; Claude Sonnet 5.6,,,Canvas 2D,npm,npm install && npm run dev,TypeScript,0,射击,2026-12-25
+668,Echo,rgijerde/Arcade-Alley,Claude Opus 5.6,https://rgijerde.github.io/Arcade-Alley/echo/,,—,无构建,浏览器站点；打开 echo/index.html；路径 echo,HTML,0,动作平台,2026-12-25
+669,Origami,rgijerde/Arcade-Alley,Claude Opus 5.6,https://rgijerde.github.io/Arcade-Alley/origami/,,—,无构建,浏览器站点；打开 origami/index.html；路径 origami,HTML,0,益智解谜,2026-12-25
+670,Out in 480,rgijerde/Arcade-Alley,Claude Opus 5.6,https://rgijerde.github.io/Arcade-Alley/out-in-480/,,—,无构建,浏览器站点；打开 out-in-480/index.html；路径 out-in-480,HTML,0,交互游戏,2026-12-25
+671,The Drowned Bell,rgijerde/Arcade-Alley,Claude Opus 5.6,https://rgijerde.github.io/Arcade-Alley/the-drowned-bell/,,—,无构建,浏览器站点；打开 the-drowned-bell/index.html；路径 the-drowned-bell,HTML,0,探索冒险,2026-12-25
+672,Evcil Kara Delik,ratelonai/opus56,Claude Opus 5.6,https://ratelonai.github.io/opus56/kara-delik/,,—,无构建,浏览器站点；打开 kara-delik/index.html；路径 kara-delik,HTML,0,交互游戏,2026-12-25
+673,Gelgit,ratelonai/opus56,Claude Opus 5.6,https://ratelonai.github.io/opus56/gelgit/,,—,无构建,浏览器站点；打开 gelgit/index.html；路径 gelgit,HTML,0,竞速与驾驶,2026-12-25
+674,Kulaç,ratelonai/opus56,Claude Opus 5.6,https://ratelonai.github.io/opus56/kulac/,,—,无构建,浏览器站点；打开 kulac/index.html；路径 kulac,HTML,0,交互游戏,2026-12-25
+675,Tekirdağ,ratelonai/opus56,Claude Opus 5.6,https://ratelonai.github.io/opus56/tekirdag/,,—,无构建,浏览器站点；打开 tekirdag/index.html；路径 tekirdag,HTML,0,交互游戏,2026-12-25
+676,Kırpık,ratelonai/opus56,Claude Opus 5.6,https://ratelonai.github.io/opus56/kirpik/,,—,无构建,浏览器站点；打开 kirpik/index.html；路径 kirpik,HTML,0,交互游戏,2026-12-25
+677,ホドマリの灯,Isusun/RPG-5.6,Claude Opus 5.6,,,—,无构建,打开 dist/index.html,TypeScript,0,交互游戏,2026-12-25
+678,Pase al hueco,masugus/pase-al-hueco,Claude Opus 5.6,https://masugus.github.io/pase-al-hueco/,,—,无构建,浏览器站点；打开 index.html,JavaScript,0,体育运动,2026-12-25
+679,Tugger Tycoon,triumphantflame/tugger-tycoon,Claude Opus 5.6,,,—,无构建,打开 Tugger-Tycoon.html,HTML,1,经营策略,2026-12-25
+680,霓虹峽谷 · Opus 5.6,emilyduet/ai-model-bench,Claude Opus 5.6,https://emilyduet.github.io/ai-model-bench/projects/g1_3d/opus56_high/?demo=1,,—,无构建,浏览器站点；打开 projects/g1_3d/opus56_high/index.html；路径 projects/g1_3d/opus56_high,HTML,0,竞速与驾驶,2026-12-25
+681,霓虹峽谷 · GPT-6.3 Astra,emilyduet/ai-model-bench,GPT-6.3 Astra,https://emilyduet.github.io/ai-model-bench/projects/g1_3d/astra63_high/?demo=1,,—,无构建,浏览器站点；打开对应 index.html；路径 projects/g1_3d/astra63_high,HTML,0,竞速与驾驶,2026-12-25
+682,霓虹峽谷 · Claude Fable 5.2,emilyduet/ai-model-bench,Claude Fable 5.2,https://emilyduet.github.io/ai-model-bench/projects/g1_3d/fable52_high/?demo=1,,—,无构建,浏览器站点；打开对应 index.html；路径 projects/g1_3d/fable52_high,HTML,0,竞速与驾驶,2026-12-25
+683,夜市疊疊樂 · Opus 5.6,emilyduet/ai-model-bench,Claude Opus 5.6,https://emilyduet.github.io/ai-model-bench/projects/g2_2d/opus56_high/?demo=1,,—,无构建,浏览器站点；打开对应 index.html；路径 projects/g2_2d/opus56_high,HTML,0,交互游戏,2026-12-25
+684,夜市疊疊樂 · GPT-6.3 Astra,emilyduet/ai-model-bench,GPT-6.3 Astra,https://emilyduet.github.io/ai-model-bench/projects/g2_2d/astra63_high/?demo=1,,—,无构建,浏览器站点；打开对应 index.html；路径 projects/g2_2d/astra63_high,HTML,0,交互游戏,2026-12-25
+685,夜市疊疊樂 · Claude Fable 5.2,emilyduet/ai-model-bench,Claude Fable 5.2,https://emilyduet.github.io/ai-model-bench/projects/g2_2d/fable52_high/?demo=1,,—,无构建,浏览器站点；打开对应 index.html；路径 projects/g2_2d/fable52_high,HTML,0,交互游戏,2026-12-25
+686,Super Gusto,Kyrob321/opus-5-6-vs-5-5,Claude Opus 5.6,https://kyrob321.github.io/opus-5-6-vs-5-5/mario-opus-5-6/,,Three.js,Python 静态服务,浏览器站点；python3 -m http.server 后打开 mario-opus-5-6/；路径 mario-opus-5-6,HTML,0,动作平台,2026-12-25
+687,Simit Oyunu · Opus 5.6,umutkulgi-png/simit-oyunu,Claude Opus 5.6,,,—,无构建,打开 opus-5-6.html；路径 opus-5-6.html,HTML,0,交互游戏,2026-12-25
+688,Simit Oyunu · GPT-6.3 Astra,umutkulgi-png/simit-oyunu,GPT-6.3 Astra,,,—,无构建,打开 astra-6-3.html；路径 astra-6-3.html,HTML,0,交互游戏,2026-12-25
+689,La Loire sans bruit · Opus 5.6,Ligerian-labs/opus-vs-astra,Claude Opus 5.6,https://ligerian-labs.github.io/opus-vs-astra/games/opus-v2/,,WebGL,无构建,浏览器站点；打开 games/opus-v2/；路径 games/opus-v2,HTML,0,探索冒险,2026-12-25
+690,La Loire sans bruit · GPT-6.3 Astra,Ligerian-labs/opus-vs-astra,GPT-6.3 Astra,https://ligerian-labs.github.io/opus-vs-astra/games/astra-v2/,,WebGL,无构建,浏览器站点；打开 games/astra-v2/；路径 games/astra-v2,HTML,0,探索冒险,2026-12-25
+691,The Age of Colonials,adriancs2/The-Age-of-Colonials,Gemini 4 Neon; Claude Opus 5.5; Claude Sonnet 5.5; Gemini 4 Hydrogen,,,—,按 README,按 README 构建 Windows 或 WebAssembly 版本,Rust,0,交互游戏,2026-12-25
+692,Night Nine,pakbaz/Night-Nine,Gemini 4 Neon; Claude Opus 5.5,,,Godot,按 README,按 README 用 Godot 运行,GDScript,1,探索冒险,2026-12-25
+693,AtlasCraft,sersegmd/AtlasCraft,Claude Fable 5.2; GLM-5.4; GLM-5.3 Flash; GLM-5.3,,,OpenGL,按 README,运行 ./run.sh 或 java -jar AtlasCraft.jar,Java,1,探索冒险,2026-12-25
+694,RAIJIN RUN,monleru/raijin-run,Claude Opus 5.6; GPT-6.3 Astra,https://claude.ai/artifact/QkHknuBhEr6DG6GBiKhBsK,,Three.js,Bun,浏览器站点；bun install && bun run dev,JavaScript,0,交互游戏,2026-12-25
+695,Perihelion,shwan-ps5/perihelion,Claude Opus 5.6,,,OpenGL,Make,桌面预览 make play，需 SDL2 和 OpenGL 4.6；PS VR2 按 README 安装,C++,0,益智解谜,2026-12-25
+696,借光,jerryliu369/43gg,Claude Opus 5.6,https://jerryliu369.github.io/43gg/?app=jie-guang,,WebGL,按 README,浏览器站点；按 README 本地运行；路径 src/apps/jie-guang,TypeScript,2,交互游戏,2026-12-25
+697,Diamond Anvil,josh-english-2k18/webgl-games,Gemini 4 Carbon,https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/gemini-4-carbon/index.html,,WebGL,按 README,浏览器站点；python3 scripts/serve.py --port 8000；路径 experiments/games/space-combat/asteroids/gemini-4-carbon/index.html,HTML,5,竞速与驾驶,2026-12-25
+698,NEON // SHEAR,josh-english-2k18/webgl-games,Gemini 4 Neon,https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/gemini-4-neon/index.html,,WebGL,按 README,浏览器站点；python3 scripts/serve.py --port 8000；路径 experiments/games/space-combat/asteroids/gemini-4-neon/index.html,HTML,5,交互游戏,2026-12-25

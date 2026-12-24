@@ -683,7 +683,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Sapphire Vs Ruby | [iFalcoCyberNest/SapphireVsRuby](https://github.com/iFalcoCyberNest/SapphireVsRuby) | HTML | WebGL | npm | npm install && npm start | — | — | GPT-6.3 Astra |
 | Rift Arena | [pctutu/gpt6.3-astra-game](https://github.com/pctutu/gpt6.3-astra-game/tree/HEAD/rift-arena) | HTML | — | 无构建 | 打开 rift-arena/index.html；路径 rift-arena | — | — | GPT-6.3 Astra |
 | Guangzhou Drive | [pctutu/gpt6.3-astra-game](https://github.com/pctutu/gpt6.3-astra-game/tree/HEAD/guangzhou-drive) | HTML | — | 无构建 | 打开 guangzhou-drive/index.html；路径 guangzhou-drive | — | — | GPT-6.3 Astra |
-| 盒里有个镇 · 星夜长卷 | [ayi-ai/box-starlight-town](https://github.com/ayi-ai/box-starlight-town) | HTML | — | 无构建 | 打开 index.html | — | — | GPT-6.3 Astra |
+| 盒里有个镇 · 星夜长卷 | [ayi-ai/box-starlight-town](https://github.com/ayi-ai/box-starlight-town) | HTML | — | 无构建 | [🎮 试玩](https://aiarcade.games/play/box-starlight-town)；打开 index.html | — | — | GPT-6.3 Astra |
 | Breakwater · Sunport | [Vernora0/Breakwater](https://github.com/Vernora0/Breakwater) | TypeScript | WebGL | npm | npm ci && npm run dev | — | — | GPT-6.3 Astra |
 | Palma Heat | [Vernora0/Palma-Heat](https://github.com/Vernora0/Palma-Heat) | HTML | WebGL | npm | 打开 index.html；开发时 npm ci && npm run build | — | — | GPT-6.3 Astra |
 | STEEL FRONT · Operation Iron Valley | [yasin2343jaberynsar/AstraSteel](https://github.com/yasin2343jaberynsar/AstraSteel) | GDScript | Godot | 按 README | 运行 ./play.sh | — | — | GPT-6.3 Astra |

@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**840 款游戏与交互体验 · 574 款有浏览器试玩链接 · 附录另有 81 款**
+**840 款游戏与交互体验 · 589 款有浏览器试玩链接 · 附录另有 81 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -346,20 +346,20 @@
 | 701 · **Halcyon Ridge** | 在海岸赛道驾驶赛车，与三名电脑车手竞速。 | [源码](https://github.com/makarov-mm/ai-racing-benchmark-2/tree/HEAD/Fable) · Windows 安装 Vulkan SDK 后运行 build.bat Release 与 run.bat |
 | 702 · **BREAKWATER · Claude Fable 5.2** | 驾驶战斗机拦截海湾敌机并返回机场着陆。 | [源码](https://github.com/makarov-mm/ai-air-benchmark/tree/HEAD/Fable) · Windows 安装 Vulkan SDK 后运行 build.bat Release 与 run.bat |
 | 703 · **Shardfront · Claude Fable 5.2** | 建立矿区前哨并指挥即时战略战斗。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/shardfront) · 根目录 npm ci && npm run setup 后 npm start |
-| 704 · **Ashfall Covenant · Claude Fable 5.2** | 在灰烬世界操纵英雄探索并战斗。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/ashfall) · 根目录 npm ci && npm run setup 后 npm start |
-| 705 · **Breachline · Claude Fable 5.2** | 在快节奏射击关卡中移动并完成交战。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/breachline) · 根目录 npm ci && npm run setup 后 npm start |
-| 706 · **Last Protocol · Claude Fable 5.2** | 在战术射击回合中购买装备并争夺目标。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/protocol) · 根目录 npm ci && npm run setup 后 npm start |
-| 707 · **Crownfall · Claude Fable 5.2** | 选择英雄，突破防御并争夺王冠。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/crownfall) · 根目录 npm ci && npm run setup 后 npm start |
+| 704 · **Ashfall Covenant · Claude Fable 5.2** | 在灰烬世界操纵英雄探索并战斗。 | [试玩](https://aiarcade.games/play/ashfall-covenant-oneshot-fable) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/ashfall) · 根目录 npm ci && npm run setup 后 npm start |
+| 705 · **Breachline · Claude Fable 5.2** | 在快节奏射击关卡中移动并完成交战。 | [试玩](https://aiarcade.games/play/breachline-oneshot-fable) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/breachline) · 根目录 npm ci && npm run setup 后 npm start |
+| 706 · **Last Protocol · Claude Fable 5.2** | 在战术射击回合中购买装备并争夺目标。 | [试玩](https://aiarcade.games/play/last-protocol-oneshot-fable) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/protocol) · 根目录 npm ci && npm run setup 后 npm start |
+| 707 · **Crownfall · Claude Fable 5.2** | 选择英雄，突破防御并争夺王冠。 | [试玩](https://aiarcade.games/play/crownfall-oneshot-fable) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/crownfall) · 根目录 npm ci && npm run setup 后 npm start |
 | 708 · **Skybreak · Claude Fable 5.2** | 搜集装备，在不断收缩的战场中生存。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/skybreak) · 根目录 npm ci && npm run setup 后 npm start |
-| 709 · **Meridian Run · Claude Fable 5.2** | 在开放城市里以快递员身份完成任务。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/meridian) · 根目录 npm ci && npm run setup 后 npm start |
-| 710 · **Farestorm · Claude Fable 5.2** | 沿海岸驾驶接送乘客，争取在时限内完成任务。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/farestorm) · 根目录 npm ci && npm run setup 后 npm start |
+| 709 · **Meridian Run · Claude Fable 5.2** | 在开放城市里以快递员身份完成任务。 | [试玩](https://aiarcade.games/play/meridian-run-oneshot-fable) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/meridian) · 根目录 npm ci && npm run setup 后 npm start |
+| 710 · **Farestorm · Claude Fable 5.2** | 沿海岸驾驶接送乘客，争取在时限内完成任务。 | [试玩](https://aiarcade.games/play/farestorm-oneshot-fable) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/claude-fable-5.2-high/farestorm) · 根目录 npm ci && npm run setup 后 npm start |
 | 711 · **PARAPET · Claude Fable 5.2** | 在高楼屋顶完成跑酷路线，利用墙跑、翻越与滑索争取时间。 | [试玩](https://parkour.cubityfir.st/fable52-max/) · [源码](https://github.com/CubityFirst/parkour-bench/tree/HEAD/packages/fable52-max/source) |
 | 712 · **Toon Prix** | 驾驶卡通赛车，在珊瑚海湾的环形赛道中竞速。 | [试玩](https://alexkli.github.io/toon-prix/) · [源码](https://github.com/alexkli/toon-prix#readme) |
 | 713 · **Bumblebee — Echo Garden** | 扮演蜜蜂穿越巨型花园竞速，与自己过去的幽灵轨迹比赛。 | [试玩](https://bumblebee-echo-garden.vercel.app/) · [源码](https://github.com/arjunreddy91100/bumblebee-echo-garden#readme) |
 | 714 · **CEBA · El mundo de siete capas** | 扮演甜洋葱探索七层世界，脱去外皮解开机关。 | [试玩](https://gavilanbe.github.io/ceba/) · [源码](https://github.com/gavilanbe/ceba#readme) |
 | 715 · **BLACK DOOR** | 与队友守住唐宁街十号，在多处防线抵挡进攻。 | [试玩](https://green-workshop.github.io/black-door/) · [源码](https://github.com/green-workshop/black-door#readme) |
 | 716 · **Vaquitas de Bloque** | 在方块世界探索、拼装三头奶牛，并在夜里守护牛群。 | [试玩](https://vaquitas-de-bloque.vercel.app) · [源码](https://github.com/ivolivares/vaquitas-de-bloque#readme) |
-| 717 · **Pluck the Halls** | 跟随六首圣诞金属乐曲弹奏对应琴弦，挑战不同难度。 | [源码](https://github.com/OgrodMichal/advent-of-slop-10-musical-instrument#readme) · 按 README 启动游戏 |
+| 717 · **Pluck the Halls** | 跟随六首圣诞金属乐曲弹奏对应琴弦，挑战不同难度。 | [试玩](https://aiarcade.games/play/pluck-the-halls) · [源码](https://github.com/OgrodMichal/advent-of-slop-10-musical-instrument#readme) · 按 README 启动游戏 |
 
 
 ## 六、GPT-6.2 Astra 作品（46 款）
@@ -673,7 +673,7 @@
 | 620 · **Kammweg · GPT-6.3 Astra; Claude Opus 5.6** | 在独立卡车模拟游戏中驾驶并交付货物；Astra 制作初版，Opus 5.6 完成打磨。 | [源码](https://github.com/Cryptopiy/Opus5.6-ETS2-Clone/tree/HEAD/Max-Ultracode) · 下载 Max-Ultracode 的 Windows EXE |
 | 681 · **霓虹峽谷 · GPT-6.3 Astra** | 驾驶飞行器穿过霓虹峡谷的障碍。 | [试玩](https://emilyduet.github.io/ai-model-bench/projects/g1_3d/astra63_high/?demo=1) · [源码](https://github.com/emilyduet/ai-model-bench/tree/HEAD/projects/g1_3d/astra63_high) |
 | 684 · **夜市疊疊樂 · GPT-6.3 Astra** | 在夜市把物件叠起来，挑战稳定的高塔。 | [试玩](https://emilyduet.github.io/ai-model-bench/projects/g2_2d/astra63_high/?demo=1) · [源码](https://github.com/emilyduet/ai-model-bench/tree/HEAD/projects/g2_2d/astra63_high) |
-| 688 · **Simit Oyunu · GPT-6.3 Astra** | 在渡轮上卖芝麻圈，挥手赶走抢食的海鸥。 | [源码](https://github.com/umutkulgi-png/simit-oyunu/blob/HEAD/astra-6-3.html) · 打开 astra-6-3.html |
+| 688 · **Simit Oyunu · GPT-6.3 Astra** | 在渡轮上卖芝麻圈，挥手赶走抢食的海鸥。 | [试玩](https://aiarcade.games/play/simit-oyunu-astra) · [源码](https://github.com/umutkulgi-png/simit-oyunu/blob/HEAD/astra-6-3.html) · 打开 astra-6-3.html |
 | 690 · **La Loire sans bruit · GPT-6.3 Astra** | 探索卢瓦尔河场景，找回六种缺失的声音；另有画面改进版。 | [试玩](https://ligerian-labs.github.io/opus-vs-astra/games/astra-v2/) · [源码](https://github.com/Ligerian-labs/opus-vs-astra/tree/HEAD/games/astra-v2) |
 
 ### 2026-12-26 新增
@@ -703,14 +703,14 @@
 | 738 · **Wake Rush** | 在水上赛道冲刺，控制方向挑战路线。 | [试玩](https://thetokendesk.github.io/3d-games/games/wake-rush.html) · [源码](https://github.com/thetokendesk/3d-games/blob/HEAD/games/wake-rush.html) |
 | 739 · **Costa Sol** | 在海岸赛道驾驶赛车，与三名电脑车手竞速。 | [源码](https://github.com/makarov-mm/ai-racing-benchmark-2/tree/HEAD/Astra) · Windows 安装 Vulkan SDK 后运行 build.bat Release 与 run.bat |
 | 740 · **BREAKWATER · GPT-6.3 Astra** | 驾驶战斗机拦截海湾敌机并返回机场着陆。 | [源码](https://github.com/makarov-mm/ai-air-benchmark/tree/HEAD/Astra) · Windows 安装 Vulkan SDK 后运行 build.bat Release 与 run.bat |
-| 741 · **Shardfront · GPT-6.3 Astra** | 建立矿区前哨并指挥即时战略战斗。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/shardfront) · 根目录 npm ci && npm run setup 后 npm start |
+| 741 · **Shardfront · GPT-6.3 Astra** | 建立矿区前哨并指挥即时战略战斗。 | [试玩](https://aiarcade.games/play/shardfront-oneshot-astra) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/shardfront) · 根目录 npm ci && npm run setup 后 npm start |
 | 742 · **Ashfall Covenant · GPT-6.3 Astra** | 在灰烬世界操纵英雄探索并战斗。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/ashfall) · 根目录 npm ci && npm run setup 后 npm start |
-| 743 · **Breachline · GPT-6.3 Astra** | 在快节奏射击关卡中移动并完成交战。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/breachline) · 根目录 npm ci && npm run setup 后 npm start |
-| 744 · **Last Protocol · GPT-6.3 Astra** | 在战术射击回合中购买装备并争夺目标。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/protocol) · 根目录 npm ci && npm run setup 后 npm start |
-| 745 · **Crownfall · GPT-6.3 Astra** | 选择英雄，突破防御并争夺王冠。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/crownfall) · 根目录 npm ci && npm run setup 后 npm start |
-| 746 · **Skybreak · GPT-6.3 Astra** | 搜集装备，在不断收缩的战场中生存。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/skybreak) · 根目录 npm ci && npm run setup 后 npm start |
-| 747 · **Meridian Run · GPT-6.3 Astra** | 在开放城市里以快递员身份完成任务。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/meridian) · 根目录 npm ci && npm run setup 后 npm start |
-| 748 · **Farestorm · GPT-6.3 Astra** | 沿海岸驾驶接送乘客，争取在时限内完成任务。 | [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/farestorm) · 根目录 npm ci && npm run setup 后 npm start |
+| 743 · **Breachline · GPT-6.3 Astra** | 在快节奏射击关卡中移动并完成交战。 | [试玩](https://aiarcade.games/play/breachline-oneshot-astra) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/breachline) · 根目录 npm ci && npm run setup 后 npm start |
+| 744 · **Last Protocol · GPT-6.3 Astra** | 在战术射击回合中购买装备并争夺目标。 | [试玩](https://aiarcade.games/play/last-protocol-oneshot-astra) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/protocol) · 根目录 npm ci && npm run setup 后 npm start |
+| 745 · **Crownfall · GPT-6.3 Astra** | 选择英雄，突破防御并争夺王冠。 | [试玩](https://aiarcade.games/play/crownfall-oneshot-astra) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/crownfall) · 根目录 npm ci && npm run setup 后 npm start |
+| 746 · **Skybreak · GPT-6.3 Astra** | 搜集装备，在不断收缩的战场中生存。 | [试玩](https://aiarcade.games/play/skybreak-oneshot-astra) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/skybreak) · 根目录 npm ci && npm run setup 后 npm start |
+| 747 · **Meridian Run · GPT-6.3 Astra** | 在开放城市里以快递员身份完成任务。 | [试玩](https://aiarcade.games/play/meridian-run-oneshot-astra) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/meridian) · 根目录 npm ci && npm run setup 后 npm start |
+| 748 · **Farestorm · GPT-6.3 Astra** | 沿海岸驾驶接送乘客，争取在时限内完成任务。 | [试玩](https://aiarcade.games/play/farestorm-oneshot-astra) · [源码](https://github.com/JamesTsetsekas/oneshot-arcade/tree/HEAD/builds/gpt-6.3-astra-high/farestorm) · 根目录 npm ci && npm run setup 后 npm start |
 | 749 · **SkyRush · GPT-6.3 Astra** | 在高楼屋顶完成跑酷路线，利用墙跑、翻越与滑索争取时间。 | [试玩](https://parkour.cubityfir.st/astra-6-3-max/) · [源码](https://github.com/CubityFirst/parkour-bench/tree/HEAD/packages/astra-max/source) |
 | 750 · **Kraken Tentacle Escape** | 在巨怪触手上奔跑，跳跃滑行躲避攻击。 | [试玩](https://fanhhh1103.github.io/kraken-tentacle-escape/) · [源码](https://github.com/fanhhh1103/kraken-tentacle-escape#readme) |
 | 751 · **SkyGlide** | 穿上翼装沿山谷滑翔，利用气流挑战飞行路线。 | [试玩](https://joji228.github.io/SkyGlide/) · [源码](https://github.com/Joji228/SkyGlide#readme) |
@@ -1487,5 +1487,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-22 复查站点 302 个在线试玩页，新增 11 页均不属于清单 433 款中的任何条目（均为 aiarcade 收录的第三方作者站游戏，页内标注模型为 GPT-6.3 Astra、Claude、Claude Opus 5.5、OpenAI Codex 或 AI 辅助，多数标记 unverified），主榜试玩链接数不变，11 款已列入附录，链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-23 复查站点 335 个在线试玩页，新增 33 页中 #433《STAR-X 7》、#448《Hide and Seek · Room B》、#472《Hide and Seek · Room C》三款属于清单待补作品（页内标题、作者与仓库一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 398 → 401；其余 28 页为清单内已有试玩链接作品的镜像，2 页为站点独占新作（《Jackpot Diner · 대박 식당》Claude Opus 5.5、《雾野 · 狩猎手记 — Mistwood Hunting Journal》Seele02-Flash），已列入附录，链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-25 复查站点 372 个在线试玩页，新增 28 页中 #602《盒里有个镇 · 星夜长卷》属于清单待补作品（页内 `codeRepository` 为 ayi-ai/box-starlight-town，标题与玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 501 → 502；其余 27 页中 26 页为清单内已有试玩链接作品的镜像页，1 页为站点独占新作《Strada Passo Sera》（GPT-6.3 Astra，Leon Lin and Strada contributors，作者站托管、无公开源码），已列入附录，链接实测 HTTP 200。
+- **aiarcade 巡检**：2026-12-26 复查站点 406 个在线试玩页，新增 34 页中 15 页对应清单待补作品（#688、#704–#707、#709–#710、#717、#741、#743–#748，页内 `codeRepository` 与模型/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 574 → 589；其余 19 页均为清单内已有试玩链接作品的镜像页，附录无新增。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

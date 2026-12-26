@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**840 款游戏与交互体验 · 589 款有浏览器试玩链接 · 附录另有 81 款**
+**903 款游戏与交互体验 · 635 款有浏览器试玩链接 · 附录另有 81 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,14 +12,14 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（129 款）](#五claude-fable-52-新作129-款)
+- [五、Claude Fable 5.2 新作（130 款）](#五claude-fable-52-新作130-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
-- [七、GPT-6.3 Astra 作品（229 款）](#七gpt-63-astra-作品229-款)
-- [八、Gemini 4 Carbon 作品（20 款）](#八gemini-4-carbon-作品20-款)
-- [九、Gemini 4 Neon 作品（74 款）](#九gemini-4-neon-作品74-款)
+- [七、GPT-6.3 Astra 作品（259 款）](#七gpt-63-astra-作品259-款)
+- [八、Gemini 4 Carbon 作品（22 款）](#八gemini-4-carbon-作品22-款)
+- [九、Gemini 4 Neon 作品（75 款）](#九gemini-4-neon-作品75-款)
 - [十、GLM-5.4 作品（19 款）](#十glm-54-作品19-款)
-- [十一、Claude Opus 5.6 作品（231 款）](#十一claude-opus-56-作品231-款)
+- [十一、Claude Opus 5.6 作品（260 款）](#十一claude-opus-56-作品260-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
 - [附录（81 款）](#附录站上还有这-81-款)
 
@@ -152,7 +152,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（129 款）
+## 五、Claude Fable 5.2 新作（130 款）
 
 ### 开放世界与恐怖对照
 
@@ -361,6 +361,12 @@
 | 716 · **Vaquitas de Bloque** | 在方块世界探索、拼装三头奶牛，并在夜里守护牛群。 | [试玩](https://vaquitas-de-bloque.vercel.app) · [源码](https://github.com/ivolivares/vaquitas-de-bloque#readme) |
 | 717 · **Pluck the Halls** | 跟随六首圣诞金属乐曲弹奏对应琴弦，挑战不同难度。 | [试玩](https://aiarcade.games/play/pluck-the-halls) · [源码](https://github.com/OgrodMichal/advent-of-slop-10-musical-instrument#readme) · 按 README 启动游戏 |
 
+### 2026-12-27 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 841 · **羽球研究室 · Claude Fable 5.2** | 用滑动控制羽毛球落点，与不同水平的电脑对手进行回合比赛。 | [源码](https://github.com/emilyduet/threejs-badminton#readme) · 按 README 运行 node tools/play_server.cjs，打开 localhost:8765 |
+
 
 ## 六、GPT-6.2 Astra 作品（46 款）
 
@@ -435,7 +441,7 @@
 | --- | --- | --- |
 | 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
 
-## 七、GPT-6.3 Astra 作品（229 款）
+## 七、GPT-6.3 Astra 作品（259 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -717,8 +723,43 @@
 | 752 · **IRON DOME: AFTERSHOCK** | 控制防空系统拦截来袭目标，守住城市。 | [试玩](https://lastwhisper9312-creator.github.io/astra-games/aftershock/) · [源码](https://github.com/lastwhisper9312-creator/astra-games/tree/HEAD/aftershock) |
 | 753 · **Crownfall · Chess** | 与电脑或同伴下限时国际象棋，吃子时观看 3D 决斗。 | [试玩](https://nuel09123.github.io/Crownfall/) · [源码](https://github.com/nuel09123/Crownfall#readme) |
 
+### 2026-12-27 新增
 
-## 八、Gemini 4 Carbon 作品（20 款）
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 842 · **KanaVulo · GPT-6.3 Astra** | 在孟加拉乡村寻找给祖母收音机用的电池，调查五章恐怖异象。 | [源码](https://github.com/ahsunahmed/kanavulo#readme) · 按 README 操作；用静态服务器打开 index.html |
+| 843 · **Dawn Balloon 3D · GPT-6.3 Astra** | 控制热气球穿过山谷中的十个圆环并在草地降落。 | [试玩](https://collections.byteonchain.com/dawn-balloon-3d/) · [源码](https://github.com/duchangyu/dawn-balloon-3d#readme) |
+| 844 · **Tiny God · GPT-6.3 Astra** | 塑造浮岛并调节雨水与阳光，观察森林、动物和村庄的发展。 | [试玩](https://collections.byteonchain.com/tiny-god/) · [源码](https://github.com/duchangyu/tiny-god#readme) |
+| 845 · **Whale of the Aurora · GPT-6.3 Astra** | 骑星鲸穿过八道星座门，收集碎片并躲避风暴。 | [试玩](https://collections.byteonchain.com/aurora-whale/) · [源码](https://github.com/duchangyu/whale-of-the-aurora#readme) |
+| 846 · **Lantern Wake · GPT-6.3 Astra** | 操纵纸船收集金灯笼，按住飞起，终点将灯笼折成纸鹤。 | [试玩](https://syunkuro123.github.io/lantern-wake/) · [源码](https://github.com/syunkuro123/lantern-wake#readme) |
+| 847 · **The Cone · GPT-6.3 Astra** | 移动交通锥，观察测量结果如何影响议会投票、渡口和居民。 | [源码](https://github.com/zdy718/thecone#readme) · npm ci && npm run dev -- --hostname 127.0.0.1 --port 3141 |
+| 848 · **Dornwacht · GPT-6.3 Astra** | 在六张地图布置四类防御塔，画出冰龙飞行路线来阻挡敌人。 | [源码](https://github.com/emilkup/dornwacht#readme) · 按 README 使用 Rust 和 Cargo 构建运行 |
+| 849 · **Last Train Below · GPT-6.3 Astra** | 按住车门等待落单的小鱼赶上由沙丁鱼组成的列车。 | [试玩](https://last-train-below.yasei-no-otoko.chatgpt.site/) · [源码](https://github.com/yasei-no-otoko/last-train-below#readme) |
+| 850 · **Dusk · GPT-6.3 Astra; Claude Opus 5.5; Claude Opus 5.6; GPT-6.2 Sol; Gemini 4 Neon** | 在像素风侦探 RPG 中探索 Greyhallow、调查线索并进行战斗。 | [源码](https://github.com/victorzheng1997-netizen/dusk#readme) · 下载 Releases 的 Mac 或 Windows 压缩包，解压运行；开发用 tools/dev.sh |
+| 851 · **Twister Rush · GPT-6.3 Astra** | 在龙卷风挑战中控制旋风并穿过场景。 | [源码](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/tornado/gpt-6-3-astra) · 进入 tornado/gpt-6-3-astra 后安装依赖并构建，打开 Twister Rush.html |
+| 852 · **珍奶丟給你 · GPT-6.3 Astra 改版** | 为五种客人送珍奶，连送不同口味赚取奖励。 | [试玩](https://emilyduet.github.io/game-remix/games/boba/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/boba) |
+| 853 · **倉鼠過馬路 · GPT-6.3 Astra 改版** | 带仓鼠穿过马路，沿每日路线收集瓜子。 | [试玩](https://emilyduet.github.io/game-remix/games/hamster/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/hamster) |
+| 854 · **港邊釣魚 · GPT-6.3 Astra 改版** | 在港边连续钓鱼，寻找金色鱼影。 | [试玩](https://emilyduet.github.io/game-remix/games/fishing/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/fishing) |
+| 855 · **箭頭逃出去 · GPT-6.3 Astra 改版** | 按箭头方向解开路径谜题，挑战每日一题。 | [试玩](https://emilyduet.github.io/game-remix/games/arrow/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/arrow) |
+| 856 · **方塊塞滿滿 · GPT-6.3 Astra 改版** | 把三十块方块放入棋盘，挑战每日固定牌序。 | [试玩](https://emilyduet.github.io/game-remix/games/block/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/block) |
+| 857 · **公車站大塞車 · GPT-6.3 Astra 改版** | 移动车辆疏通公车站，连续解出堵塞路段。 | [试玩](https://emilyduet.github.io/game-remix/games/bus/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/bus) |
+| 858 · **畫什麼變什麼 · GPT-6.3 Astra 改版** | 用一笔画完成每日图形，争取更多星级。 | [试玩](https://emilyduet.github.io/game-remix/games/draw/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/draw) |
+| 859 · **小吃夾夾樂 · GPT-6.3 Astra 改版** | 操纵夹爪抓取七种小吃，收集图章。 | [试玩](https://emilyduet.github.io/game-remix/games/claw-machine/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/claw-machine) |
+| 860 · **貨櫃疊疊船 · GPT-6.3 Astra 改版** | 在船上堆放货柜，挑战每日固定顺序。 | [试玩](https://emilyduet.github.io/game-remix/games/container-stack/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/container-stack) |
+| 861 · **骨牌作曲家 · GPT-6.3 Astra 改版** | 排列骨牌触发音乐，用更少的骨牌完成挑战。 | [试玩](https://emilyduet.github.io/game-remix/games/domino-music/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/domino-music) |
+| 862 · **騎樓投籃機 · GPT-6.3 Astra 改版** | 在骑楼投篮机中投球，收集三枚猫掌章。 | [试玩](https://emilyduet.github.io/game-remix/games/hoops/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/hoops) |
+| 863 · **麻將保齡球 · GPT-6.3 Astra 改版** | 根据牌阵瞄准投球，在五局中取得梅花印。 | [试玩](https://emilyduet.github.io/game-remix/games/mahjong-bowling/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/mahjong-bowling) |
+| 864 · **夜市彈珠台 · GPT-6.3 Astra 改版** | 操纵夜市弹珠台，连续点亮灯牌获取加分。 | [试玩](https://emilyduet.github.io/game-remix/games/pinball/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/pinball) |
+| 865 · **屋頂迷你高爾夫 · GPT-6.3 Astra 改版** | 在屋顶高尔夫球场练习单洞并争取一杆进洞。 | [试玩](https://emilyduet.github.io/game-remix/games/rooftop-golf/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/rooftop-golf) |
+| 866 · **茶山小貨車 · GPT-6.3 Astra 改版** | 驾驶货车穿过五段山路，保护车上货箱。 | [试玩](https://emilyduet.github.io/game-remix/games/tea-truck/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/tea-truck) |
+| 867 · **多煮一碗 · GPT-6.3 Astra 改版** | 按顺序捞取汤圆，完成三碗订单。 | [试玩](https://emilyduet.github.io/game-remix/games/bowl/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/bowl) |
+| 868 · **再睡五分鐘 · GPT-6.3 Astra 改版** | 在叫醒挑战中控制时机，连续挑战十次。 | [试玩](https://emilyduet.github.io/game-remix/games/clock/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/clock) |
+| 869 · **自動門不理我 · GPT-6.3 Astra 改版** | 用五种动作挑战自动门感应器，命中三次开门。 | [试玩](https://emilyduet.github.io/game-remix/games/door/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/door) |
+| 870 · **跨年煙火師 · GPT-6.3 Astra 改版** | 搭配烟火图案，连续组合触发额外星光。 | [试玩](https://emilyduet.github.io/game-remix/games/firework/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/firework) |
+| 871 · **夜市撈金魚 · GPT-6.3 Astra 改版** | 在夜市连续捞金鱼获得连击分数。 | [试玩](https://emilyduet.github.io/game-remix/games/fish/) · [源码](https://github.com/emilyduet/game-remix/tree/HEAD/games/fish) |
+
+
+## 八、Gemini 4 Carbon 作品（22 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -768,8 +809,15 @@
 | 754 · **Project SCA: Sound Core Adventure** | 在开放世界中探索音乐地标，体验互动乐器与环境声音。 | [源码](https://github.com/PerfecHateyOu/sca-remake-gemini-4-carbon#readme) · npm install && npm run dev |
 | 755 · **Skybreaker: Aether Drift** | 驾驭飞行器穿过天空赛道。 | [试玩](https://thetokendesk.github.io/3d-games/games/skybreaker.html) · [源码](https://github.com/thetokendesk/3d-games/blob/HEAD/games/skybreaker.html) |
 
+### 2026-12-27 新增
 
-## 九、Gemini 4 Neon 作品（74 款）
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 872 · **Grocery Shift 3D · Gemini 4 Carbon** | 在三维超市完成购物与收银任务，支持桌面、手机和 WebXR。 | [试玩](https://grocery-shift-gemini.vercel.app) · [源码](https://github.com/donhowardpainting/grocery-shift-gemini#readme) |
+| 873 · **Carbon Core · Gemini 4 Carbon** | 驾驶喷气背包闯过四个区域并挑战首领。 | [源码](https://github.com/shaglama/nitdmg/tree/HEAD/roms/carbon-core) · 按 README 构建 nitdmg 后运行 build/play roms/carbon-core/carbon-core.gb |
+
+
+## 九、Gemini 4 Neon 作品（75 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -885,6 +933,12 @@
 | 757 · **FIFA 27 · Gemini 4 Neon** | 在 3D 足球场上控制球员完成传球与射门。 | [源码](https://github.com/marvijo-code/ai-fifa27-claude-opus-vs-gemini4/tree/HEAD/gemini-4-neon) · 打开 gemini-4-neon/index.html |
 | 758 · **Rooftop Flow · Gemini 4 Neon** | 在高楼屋顶完成跑酷路线，利用墙跑、翻越与滑索争取时间。 | [试玩](https://parkour.cubityfir.st/gemini4-neon-high/) · [源码](https://github.com/CubityFirst/parkour-bench/tree/HEAD/packages/gemini4-neon-high/source) |
 
+### 2026-12-27 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 874 · **Cyclone Fury · Gemini 4 Neon** | 在城市的限时挑战中操纵龙卷风，积累分数并尝试自由模式。 | [源码](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/tornado/gemini-4-neon) · 进入 tornado/gemini-4-neon 后 npm ci && npm run build && npm run preview，源码由发布版整理 |
+
 
 ## 十、GLM-5.4 作品（19 款）
 
@@ -931,7 +985,7 @@
 | 760 · **Rooftop Flow · GLM-5.4** | 在高楼屋顶完成跑酷路线，利用墙跑、翻越与滑索争取时间。 | [试玩](https://parkour.cubityfir.st/glm54-max/) · [源码](https://github.com/CubityFirst/parkour-bench/tree/HEAD/packages/glm54-max/source) |
 
 
-## 十一、Claude Opus 5.6 作品（231 款）
+## 十一、Claude Opus 5.6 作品（260 款）
 
 Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claude/model-deprecations)截至 2026-12-09 尚未列出 Claude Opus 5.6；本条依据作者 README 对测试路由的明确自述标注，不等同于官方发布确认。
 
@@ -1189,6 +1243,40 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | 839 · **MATE O MUERTE** | 在十个复古横版关卡中边跑边射击，支持双人。 | [试玩](https://gentleman-programming.github.io/mate-o-muerte/) · [源码](https://github.com/Gentleman-Programming/mate-o-muerte#readme) |
 | 840 · **Deep dive** | 驾驶潜艇深入海底，在三分钟的航程中探索巨型生物。 | [试玩](https://tomreilly.dev/deep-dive/) · [源码](https://github.com/thom-reilly/opus-demos/tree/HEAD/submarine) |
 
+### 2026-12-27 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 875 · **草原騎行 · 順風行 · Claude Opus 5.6; GPT-6.3 Astra** | 骑车沿山路送货，控制速度保护货物并争取准时到达。 | [试玩](https://ammosu.github.io/opus56-meadow-ride/) · [源码](https://github.com/ammosu/opus56-meadow-ride#readme) |
+| 876 · **最後一台除草機 · Claude Opus 5.6** | 扮演除草机器人，选择割草或灌溉并改变城市生态与结局。 | [试玩](https://ammosu.github.io/opus56-last-mower/) · [源码](https://github.com/ammosu/opus56-last-mower#readme) |
+| 877 · **攀雲檜 · Claude Opus 5.6** | 用双钩索在古树与轨道电梯塔之间摆荡，向塔顶攀登。 | [试玩](https://ammosu.github.io/opus56-cypress-spire/) · [源码](https://github.com/ammosu/opus56-cypress-spire#readme) |
+| 878 · **Binbirinci Sabah · Claude Opus 5.6** | 在 Vesper 山谷探索开放世界，通过选择解锁六个故事结局。 | [源码](https://github.com/arifdogan21/binbirinci-sabah#readme) · 下载 Releases 的 Binbirinci-Sabah.zip 并运行 exe，或 npm install && npm run build && npm start |
+| 879 · **坠星 Fallstar · Claude Opus 5.6** | 在三维弹球台上点亮八颗星，再将第九颗打入中央。 | [试玩](https://spark.charbos.com/fallstar/) · [源码](https://github.com/charbo23/fallstar#readme) |
+| 880 · **Homelab Tycoon · Claude Opus 5.6** | 从小型机架开始经营实验室，购买硬件并提供服务。 | [源码](https://github.com/coop-jackson/homelab-tycoon#readme) · Windows 双击 Play.bat，项目使用 Godot 4.7.2 |
+| 881 · **Grocery Shift 3D · Claude Opus 5.6** | 在超市处理订单、整理推车、归还商品并完成快速装袋。 | [试玩](https://grocery-shift-opus.vercel.app) · [源码](https://github.com/donhowardpainting/grocery-shift-opus#readme) |
+| 882 · **Checkout Express VR · Claude Opus 5.6** | 在桌面、触屏或 VR 收银台完成扫描与结账任务。 | [试玩](https://checkout-vr.vercel.app) · [源码](https://github.com/donhowardpainting/checkout-vr#readme) |
+| 883 · **Store Shift Tycoon · Claude Opus 5.6** | 以俯视视角安排超市班次，管理补货、顾客和店铺运营。 | [试玩](https://store-shift-tycoon.vercel.app) · [源码](https://github.com/donhowardpainting/store-shift-tycoon#readme) |
+| 884 · **Dungeon Lord · Claude Opus 5.6** | 挖掘并经营地下城，布置防御抵挡来袭的英雄。 | [试玩](https://dungeon.karlbreuer.com) · [源码](https://github.com/karl1b/dungeonlord#readme) |
+| 885 · **Gripen 5 · Claude Opus 5.6** | 驾驶 Gripen 战机完成飞行任务并练习起降。 | [试玩](https://grippen5.vercel.app) · [源码](https://github.com/iziuqo/grippen5#readme) |
+| 886 · **Lipograd · Claude Opus 5.6** | 在可破坏的三维开放世界中开车、跳坡并自由探索。 | [试玩](https://turbowarp.org/?project_url=https://raw.githubusercontent.com/korentmaj/lipograd/main/Lipograd.sb3) · [源码](https://github.com/korentmaj/lipograd#readme) |
+| 887 · **BREAKWATER · 浏览器 FPS · Claude Opus 5.6** | 在浏览器中进行快节奏第一人称战斗，穿过关卡完成任务。 | [试玩](https://papik47.github.io/breakwater/) · [源码](https://github.com/papik47/breakwater#readme) |
+| 888 · **Headway · Claude Opus 5.6** | 在三条铁轨间闪避列车和障碍，跳跃并拾取道具。 | [试玩](https://headway-surfers.web.app) · [源码](https://github.com/0xnairb/headway#readme) |
+| 889 · **Late Light · Claude Opus 5.6** | 移动窗口观察光传播的时间差，解开五个光影谜题。 | [源码](https://github.com/akhilgurrala1-hub/late-light#readme) · 下载 Releases 的 late-light.apk 在 PICO 上运行，或按 README 构建 |
+| 890 · **Impossibilia · Claude Opus 5.6** | 在十个不可能的世界中探索并发现不同的数学现象。 | [源码](https://github.com/dashorst/impossibilia#readme) · npm ci && npm run dev |
+| 891 · **Sauga Mile · Claude Opus 5.6** | 在密西沙加的午夜街道上驾驶赛车，挑战一英里赛段。 | [试玩](https://komkov.ca/sauga-mile/) · [源码](https://github.com/grantbrick/sauga-mile#readme) |
+| 892 · **Getaway Grid · Claude Opus 5.5; Claude Opus 5.6** | 在回合制网格街区规划逃脱路线，绕开封锁并抵达出口。 | [源码](https://github.com/hoanghieu512/getaway-grid#readme) · npm install && npm run dev |
+| 893 · **Cloud Surfer · Claude Opus 5.6** | 踏着云浪加速、跳过裂谷并甩开身后的风暴。 | [试玩](https://cloud-surfer-orcin.vercel.app) · [源码](https://github.com/mmswi/cloud-surfer#readme) |
+| 894 · **Waw-Day · Claude Opus 5.6** | 在三维华沙探索十章故事，并完成送饺子、寻找照片线索等挑战。 | [试玩](https://waw-day.vercel.app) · [源码](https://github.com/pablo-mano/waw-day-game#readme) |
+| 895 · **Photography Master · Claude Opus 5.6** | 在八处场景完成 73 项摄影任务，调整镜头和相机参数。 | [试玩](https://smallweblab.com/play/photography-master/) · [源码](https://github.com/ramonlinares/photographymaster#readme) |
+| 896 · **Stratum · Claude Opus 5.6** | 探索无尽巨型建筑，寻找空间背后的秘密，支持平面与 PC VR。 | [源码](https://github.com/shinigami92/stratum#readme) · 下载 Releases 中的压缩包，解压后按 README 启动 |
+| 897 · **Emberhold · Claude Opus 5.6** | 在冰封城市中管理资源与居民，设法维持供暖和生存。 | [源码](https://github.com/tanmay-ai-hash/emberhold#readme) · 按 README 安装 Godot 后双击 Play Emberhold.bat |
+| 898 · **Word Train · Claude Opus 5.6** | 通过拼接德语复合词让列车继续前进。 | [源码](https://github.com/thursdayvme-50/wortzug#readme) · 直接打开 index.html |
+| 899 · **Paris at sunset · Claude Opus 5.6** | 骑车从巴黎圣母院前往埃菲尔铁塔，途中收集十六张明信片。 | [试玩](https://linkoinsight.github.io/paris-at-sunset/) · [源码](https://github.com/linkoinsight/paris-at-sunset#readme) |
+| 900 · **ezguesser · Claude Opus 5.6** | 听播放列表的开头片段猜歌，支持 Spotify 和 TIDAL。 | [试玩](https://ezguesser.getclearwave.app) · [源码](https://github.com/neofoxxo/ezguessr#readme) |
+| 901 · **Lanternfall · Claude Opus 5.6** | 点亮圣诞小镇中的九盏灯笼，观察点亮后的庆祝场景。 | [试玩](https://jayl-dev.github.io/shaders/town.html) · [源码](https://github.com/jayl-dev/shaders/blob/HEAD/town.html) |
+| 902 · **Mimizu Swim · Claude Opus 5.6** | 拖动小虫避开五种捕食者，游过五十米池塘；作者说明初版由 Opus 5.6 制作。 | [试玩](https://game.chozo.net/mimizu-swim/) · [源码](https://github.com/chozo/mimizu-swim#readme) |
+| 903 · **WWIII · Claude Opus 5.6** | 选择参战国家，在纸质地图上观看自动推演的战争进程。 | [源码](https://github.com/achrysaetos/ww3-simulator-v4#readme) · npm install && npm run dev |
+
 
 ## 十二、值得收藏的社区合集
 
@@ -1375,6 +1463,19 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - 同提示词的不同模型版本分别收录，多模型协作按作者披露标注。
 
 ## 收录与核验
+
+**2026-12-27 检索记录（Asia/Taipei）**。六组从 12/26 03:13:56 成功检查点续查。GitHub 创建与推送查询覆盖 12/23 UTC 至本轮，回溯超过 48 小时；另复核社区合集、原作者 README、About、源码和运行说明。
+
+- Claude Fable 5.2：02:54:29 完成来源复核，新增 1 条。
+- GPT-6.3 Astra：02:54:29 完成来源复核，新增 31 条。
+- Gemini 4 Carbon：02:54:29 完成来源复核，新增 2 条。
+- Gemini 4 Neon：02:54:29 完成来源复核，新增 2 条。
+- GLM-5.4：02:54:29 完成来源复核，新增 0 条。覆盖 GLM-5.4、GLM 5.4、GLM5.4。
+- Claude Opus 5.6：02:54:29 完成来源复核，新增 30 条。Anthropic [模型目录](https://platform.claude.com/docs/en/models/overview)及[状态表](https://platform.claude.com/docs/en/about-claude/model-deprecations)确认该版本已公开。
+- 8848：复查 Perplexity 组织、作者同名账号、8848、Everest、everest.pplx.app 与发布帖，仍未找到公开游戏源码；原帖 Gemini Neon 未注明 4。
+
+本轮新增 63 条、43 个新仓库。目录现有 903 条、620 个仓库、635 条浏览器试玩链接。源码与试玩链接检查 HTTP 可访问性，未逐款完整游玩。协作作品可同时计入多个模型的新增数。
+
 
 **2026-12-26 检索记录（Asia/Taipei）**。六组从 12/25 03:10:59 成功检查点续查。GitHub 创建与推送查询覆盖 12/22 UTC 至本轮，回溯超过 48 小时；另复核社区合集、原作者 README、About、项目源码与运行说明。
 

@@ -1,6 +1,6 @@
 # Claude Fable 5.2、GPT-6.2 Astra、GPT-6.3 Astra、Gemini 4、GLM-5.4 与 Claude Opus 5.6 游戏技术栈对比
 
-当前收录 649 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
+当前收录 681 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
 
 **2026-12-20 新增 21 款、18 个新仓库（Asia/Taipei）**。源码入口与 10 个试玩地址通过 HTTP HEAD 检查，未逐款完整游玩。各模型检查点见 [README](README.md#收录与核验)。
 
@@ -54,6 +54,8 @@ GitHub 创建与推送日期查询覆盖 12/13 UTC 至本轮检查，回溯超�
 **2026-12-09 检索记录（Asia/Taipei）**：Claude Fable 5.2 与 GPT-6.2 Astra 于 03:49:29–03:58:54 检索，覆盖 2026-12-06 12:33 至 12-09 03:58:54；Gemini 4 Carbon 与 Gemini 4 Neon 于约 03:34–03:46:18 检索，GitHub 创建日期覆盖 12/03–12/09、更新日期覆盖 12/01–12/09，并复扫 12/06–12/09；GLM-5.4、Claude Opus 5.6 与 8848 于 03:34:48–04:03:03 检索，GitHub 创建/更新时间覆盖 12/06–12/09（比上一成功检查点早 52 小时 33 分）。六个模型组均完成检查；Gemini 4 Carbon 与 Gemini 4 Neon 零新增，GLM-5.4 新增 3 款，Claude Opus 5.6 按作者对测试路由的明确自述收录 1 款。
 
 ## 一览
+
+**2026-12-29 新增 49 条、32 个新仓库**。链接核验可访问性，未逐款完整游玩。检查点见 [README](README.md#收录与核验)。
 
 **2026-12-28 新增 30 条、29 个新仓库**。核验链接可访问性，未逐款完整游玩。检查点见 [README](README.md#收录与核验)。
 
@@ -930,7 +932,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | MATE O MUERTE | [Gentleman-Programming/mate-o-muerte](https://github.com/Gentleman-Programming/mate-o-muerte#readme) | JavaScript | Canvas | 无构建 | 按 README 打开 index.html | — | — | Claude Opus 5.6 |
 | Deep dive | [thom-reilly/opus-demos](https://github.com/thom-reilly/opus-demos/tree/HEAD/submarine) | Python | Three.js | 按 README | 按 submarine 目录说明运行 | — | — | Claude Opus 5.6 |
 
-| 羽球研究室 · Claude Fable 5.2 | [emilyduet/threejs-badminton](https://github.com/emilyduet/threejs-badminton#readme) | JavaScript | Three.js | 无构建 | 按 README 运行 node tools/play_server.cjs，打开 localhost:8765 | — | — | Claude Fable 5.2 |
+| 羽球研究室 · Claude Fable 5.2; GPT-6.3 Astra | [emilyduet/threejs-badminton](https://github.com/emilyduet/threejs-badminton#readme) | JavaScript | Three.js | 无构建 | 按 README 运行 node tools/play_server.cjs，打开 localhost:8765 | — | — | Claude Fable 5.2; GPT-6.3 Astra |
 | KanaVulo · GPT-6.3 Astra | [ahsunahmed/kanavulo](https://github.com/ahsunahmed/kanavulo#readme) | JavaScript | WebGL | 无构建 | 按 README 操作；用静态服务器打开 index.html | — | — | GPT-6.3 Astra |
 | Dawn Balloon 3D · GPT-6.3 Astra | [duchangyu/dawn-balloon-3d](https://github.com/duchangyu/dawn-balloon-3d#readme) | JavaScript | Three.js | 无构建 | python3 -m http.server 8000 后打开 localhost:8000 | — | — | GPT-6.3 Astra |
 | Tiny God · GPT-6.3 Astra | [duchangyu/tiny-god](https://github.com/duchangyu/tiny-god#readme) | JavaScript | Three.js | 无构建 | python3 -m http.server 8000 后打开 localhost:8000 | — | — | GPT-6.3 Astra |
@@ -1023,6 +1025,56 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Mistlefoe · Claude Opus 5.6 | [ewancrowle/mistlefoe](https://github.com/ewancrowle/mistlefoe#readme) | C++ / Elixir | bgfx / WebGL 2 | CMake | 浏览器试玩或下载 Release；本地构建见 README | — | — | Claude Opus 5.6 |
 | Palewind · Claude Opus 5.6 | [r1tvic/palewind](https://github.com/r1tvic/palewind#readme) | JavaScript | Three.js | 无构建 | python -m http.server 8000 | — | — | Claude Opus 5.6 |
 | Dragonsmoke · Claude Opus 5.6 | [mxffld/dragonsmoke](https://github.com/mxffld/dragonsmoke#readme) | JavaScript | Canvas / WebGL | 无构建 | 打开 index.html | — | — | Claude Opus 5.6 |
+| Escape-V · Claude Fable 5.2 | [chuckjonas/escape-v-eval](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/claude-fable-5.2--claude-code--max/index.html) | HTML / JavaScript | HTML / Canvas | 无构建 | 打开对应目录的 index.html | — | — | Claude Fable 5.2 |
+| Vyber 5 · High · Claude Fable 5.2 | [baleboy/robobench](https://github.com/baleboy/robobench/tree/HEAD/fable52-high/game) | JavaScript | 浏览器 | 无构建 | 打开对应目录的 game/index.html | — | — | Claude Fable 5.2 |
+| The 37th View · GPT-6.3 Astra | [zkrausman/the-37th-view](https://github.com/zkrausman/the-37th-view#readme) | JavaScript | Three.js / WebGL 2 | 无构建 | 打开 index.html | — | — | GPT-6.3 Astra |
+| 言葉の魔法使いフィン（Beyond） · GPT-6.3 Astra; Claude Opus 5.6 | [shioa2006-game/finn_the_word_mage](https://github.com/shioa2006-game/finn_the_word_mage#readme) | JavaScript | 浏览器 | 无构建 | 打开 index.html | — | — | GPT-6.3 Astra; Claude Opus 5.6 |
+| Escape-V · GPT-6.3 Astra | [chuckjonas/escape-v-eval](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/gpt-6.3-astra--codex--medium/index.html) | HTML / JavaScript | HTML / Canvas | 无构建 | 打开对应目录的 index.html | — | — | GPT-6.3 Astra |
+| FrostRun: Midnight Chase · GPT-6.3 Astra | [edvardho/frostrun-midnight-chase](https://github.com/edvardho/frostrun-midnight-chase#readme) | JavaScript | Three.js | npm | npm ci && npm run chase:en，打开 chase-en.html | — | — | GPT-6.3 Astra |
+| Moon Cleaning Mission · GPT-6.3 Astra | [ahmad40896-eng/moon-cleaning-project-](https://github.com/ahmad40896-eng/moon-cleaning-project-/blob/HEAD/moon_cleaning_mission_english%20%281%29.html) | JavaScript | 浏览器 | 无构建 | 下载并打开 moon_cleaning_mission_english (1).html | — | — | GPT-6.3 Astra |
+| EVENT HORIZON – 12 Lights of Astra · GPT-6.3 Astra | [mevlanayalcin/astra-horizon](https://github.com/mevlanayalcin/astra-horizon#readme) | JavaScript | WebGL 2 | 无构建 | 打开 index.html | — | — | GPT-6.3 Astra |
+| 猫躲外卖车 B · GPT-6.3 Astra | [bitailab/cat-dodge-games](https://github.com/bitailab/cat-dodge-games/blob/HEAD/b3.html) | JavaScript | 浏览器 | 无构建 | 下载并打开 b3.html | — | — | GPT-6.3 Astra |
+| Kinetica · GPT-6.3 Astra | [panharo/z-benchmark-game-source](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/marble/gpt-6-3-astra) | JavaScript | 浏览器 | 见子目录 | 进入对应目录，按 README 构建并打开网页 | — | — | GPT-6.3 Astra |
+| One Prompt, Six Theme Parks · GPT-6.3 Astra | [liwang2013/super-nintendo](https://github.com/liwang2013/super-nintendo/blob/HEAD/gpt-6.3-astra.html) | JavaScript | Three.js | 无构建 | 下载并打开 gpt-6.3-astra.html | — | — | GPT-6.3 Astra |
+| Whale World · 潮汐手账 · GPT-6.3 Astra | [yowane-hakudesu/whaleworld-tidebook](https://github.com/yowane-hakudesu/whaleworld-tidebook#readme) | Java / JavaScript | 2D | 见 BUILD.md | 下载 Windows 或 Android 版本；源码构建见 BUILD.md | — | — | GPT-6.3 Astra |
+| Escape-V · Gemini 4 Carbon | [chuckjonas/escape-v-eval](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/gemini-carbon--antigravity--high/index.html) | HTML / JavaScript | HTML / Canvas | 无构建 | 打开对应目录的 index.html | — | — | Gemini 4 Carbon |
+| Vyber 5 · High · Gemini 4 Carbon | [baleboy/robobench](https://github.com/baleboy/robobench/tree/HEAD/carbon-high/game) | JavaScript | 浏览器 | 无构建 | 打开对应目录的 game/index.html | — | — | Gemini 4 Carbon |
+| Escape-V · Gemini 4 Neon | [chuckjonas/escape-v-eval](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/gemini-neon--antigravity--xhigh/index.html) | HTML / JavaScript | HTML / Canvas | 无构建 | 打开对应目录的 index.html | — | — | Gemini 4 Neon |
+| Vyber 5 · High · Gemini 4 Neon | [baleboy/robobench](https://github.com/baleboy/robobench/tree/HEAD/gemini-4-neon-high/game) | JavaScript | 浏览器 | 无构建 | 打开对应目录的 game/index.html | — | — | Gemini 4 Neon |
+| Tic-Tac-Rogue · Gemini 4 Neon | [jc2048/ttr-publish](https://github.com/jc2048/ttr-publish#readme) | TypeScript | Nuxt | Bun / Vite | 安装 Bun 后按 README 和 package.json 启动 Nuxt | — | — | Gemini 4 Neon |
+| Chronos IV · Gemini 4 Neon | [panharo/z-benchmark-game-source](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/marble/gemini-4-neon) | JavaScript | 浏览器 | 见子目录 | 进入对应目录，按 README 构建并打开网页 | — | — | Gemini 4 Neon |
+| Gloomwick · GLM-5.4; Claude Sonnet 5.6 | [balibabu/gloomwick](https://github.com/balibabu/gloomwick#readme) | GDScript | Godot | Godot | 用 Godot 4.7 打开 project.godot 或运行 godot --path . | — | — | GLM-5.4; Claude Sonnet 5.6 |
+| Escape-V · Claude Opus 5.6 | [chuckjonas/escape-v-eval](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/claude-opus-5.6--claude-code--xhigh/index.html) | HTML / JavaScript | HTML / Canvas | 无构建 | 打开对应目录的 index.html | — | — | Claude Opus 5.6 |
+| Opus 5.6 Football · Claude Opus 5.6 | [az9713/opus-5.6-football-game](https://github.com/az9713/opus-5.6-football-game#readme) | JavaScript | Three.js | npm | npm install && npm start | — | — | Claude Opus 5.6 |
+| Devil’s Corner: Marilaque · Claude Opus 5.6 | [gerardreyes/devils-corner-marilaque](https://github.com/gerardreyes/devils-corner-marilaque#readme) | JavaScript | 浏览器 | 无构建 | 打开 index.html | — | — | Claude Opus 5.6 |
+| Kamote Express · Claude Opus 5.6 | [gerardreyes/kamote-express](https://github.com/gerardreyes/kamote-express#readme) | JavaScript | 浏览器 | 无构建 | 打开 index.html | — | — | Claude Opus 5.6 |
+| Sol Zero · Claude Opus 5.6 | [mxffld/solzero](https://github.com/mxffld/solzero#readme) | JavaScript | Three.js | 无构建 | 打开 index.html | — | — | Claude Opus 5.6 |
+| Beat Me · Claude Opus 5.6 | [yashpatel-py/beat-me](https://github.com/yashpatel-py/beat-me#readme) | JavaScript | Canvas | 无构建 | 打开 level1.html，随后打开 level2.html 和 level3.html | — | — | Claude Opus 5.6 |
+| Turbo Rumble · Claude Opus 5.6; GPT-6.1 Sol | [dziksu/turbo-rumble](https://github.com/dziksu/turbo-rumble#readme) | TypeScript | 浏览器 | npm | npm ci && npm run dev | — | — | Claude Opus 5.6; GPT-6.1 Sol |
+| Touchline 27 · Claude Opus 5.6 | [promptbubble/touchline-27](https://github.com/promptbubble/touchline-27/tree/HEAD/final) | HTML / JavaScript | 浏览器 | 无构建 | 打开 final/index.html | — | — | Claude Opus 5.6 |
+| Super Eleven 27 · Claude Opus 5.6 | [promptbubble/touchline-27](https://github.com/promptbubble/touchline-27/tree/HEAD/low) | HTML / JavaScript | 浏览器 | 无构建 | 打开 low/index.html | — | — | Claude Opus 5.6 |
+| Pocket Isles · Claude Opus 5.6; Claude Sonnet 5.6 | [jpb896/pocketisles](https://github.com/jpb896/pocketisles#readme) | GDScript | Godot | Godot | 用 Godot 4.8 导入 project.godot 后运行 | — | — | Claude Opus 5.6; Claude Sonnet 5.6 |
+| 節氣 · Claude Opus 5.6 | [ammosu/opus56-paddy-season](https://github.com/ammosu/opus56-paddy-season#readme) | JavaScript | Three.js | Vite | npm install && npm run dev | — | — | Claude Opus 5.6 |
+| Desert Raider · Claude Opus 5.6; Claude Sonnet 5.6 | [ascentek-info/desert-raider](https://github.com/ascentek-info/desert-raider#readme) | JavaScript | Three.js | 无构建 | 用静态服务器打开 game.html | — | — | Claude Opus 5.6; Claude Sonnet 5.6 |
+| Chase · Claude Opus 5.6 | [skmail/chase](https://github.com/skmail/chase#readme) | TypeScript | WebGPU / WGSL | Vite | bun install && bun run dev | — | — | Claude Opus 5.6 |
+| The 13th Floor · Claude Opus 5.6 | [adityajoshibeast-pixel/the-13th-floor](https://github.com/adityajoshibeast-pixel/the-13th-floor#readme) | TypeScript | Three.js | npm | npm install && npm run dev | — | — | Claude Opus 5.6 |
+| AIslop: Port Mirage · Claude Opus 5.6 | [aeoliumthegreater/aislop](https://github.com/aeoliumthegreater/aislop#readme) | JavaScript | WebGL 2 | 无构建 | python3 -m http.server | — | — | Claude Opus 5.6 |
+| 等高線ラリー · Claude Opus 5.6 | [yud0uhu/contour-rally](https://github.com/yud0uhu/contour-rally#readme) | JavaScript | Three.js | Hono / Workers | npm install && npm run dev | — | — | Claude Opus 5.6 |
+| Limerick Visit by a Grey · Claude Opus 5.6; Claude Fable 5.2 | [ruariobrien/limerick-visit-by-a-grey](https://github.com/ruariobrien/limerick-visit-by-a-grey#readme) | JavaScript | Three.js | npm | python3 -m http.server 8123 | — | — | Claude Opus 5.6; Claude Fable 5.2 |
+| Dumb and Dumber · 网页版 · Claude Opus 5.6 | [mycetist/dumb-and-dumber](https://github.com/mycetist/dumb-and-dumber/tree/web-port) | TypeScript | 浏览器 | 网页移植 | 切换 web-port 分支并按说明运行 | — | — | Claude Opus 5.6 |
+| After the Answer v2b · Claude Opus 5.6 | [viiika/after-the-answer](https://github.com/viiika/after-the-answer/tree/main/v2) | JavaScript | 浏览器 | 无构建 | python3 -m http.server 8000 | — | — | Claude Opus 5.6 |
+| After the Answer v2c · Claude Opus 5.6 | [viiika/after-the-answer](https://github.com/viiika/after-the-answer/tree/main/v2c) | JavaScript | 浏览器 | 无构建 | python3 -m http.server 8000 | — | — | Claude Opus 5.6 |
+| Vyber 5 · High · Claude Opus 5.6 | [baleboy/robobench](https://github.com/baleboy/robobench/tree/HEAD/opus56-high/game) | JavaScript | 浏览器 | 无构建 | 打开对应目录的 game/index.html | — | — | Claude Opus 5.6 |
+| Downspout · Claude Opus 5.6 | [igorsurz/downspout](https://github.com/igorsurz/downspout#readme) | JavaScript | WebGL 2 | npm | npm install && npm run schema:local && npm run dev | — | — | Claude Opus 5.6 |
+| Coldlight · Claude Opus 5.6 | [ooropuloo/mf-aigame](https://github.com/ooropuloo/mf-aigame/tree/HEAD/coldlight) | JavaScript | WebGL | npm | 在 coldlight 目录执行 npm ci && npm run dev | — | — | Claude Opus 5.6 |
+| 猫躲外卖车 A · Claude Opus 5.6 | [bitailab/cat-dodge-games](https://github.com/bitailab/cat-dodge-games/blob/HEAD/a3.html) | JavaScript | 浏览器 | 无构建 | 下载并打开 a3.html | — | — | Claude Opus 5.6 |
+| Perihelion · Claude Opus 5.6 | [aihubmix/made-in-cloud](https://github.com/aihubmix/made-in-cloud/tree/HEAD/games/perihelion) | JavaScript | 浏览器 | 见子目录 | npm run dev | — | — | Claude Opus 5.6 |
+| Moonwade · Claude Opus 5.6 | [aihubmix/made-in-cloud](https://github.com/aihubmix/made-in-cloud/tree/HEAD/games/moonwade) | JavaScript | 浏览器 | 见子目录 | 打开 index.html | — | — | Claude Opus 5.6 |
+| Gary vs. Gravity · Claude Opus 5.6 | [aihubmix/made-in-cloud](https://github.com/aihubmix/made-in-cloud/tree/HEAD/games/gary-vs-gravity) | JavaScript | 浏览器 | 见子目录 | npm install && npm run build 后打开 index.html | — | — | Claude Opus 5.6 |
+| Marble Machine · Claude Opus 5.6 | [panharo/z-benchmark-game-source](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/marble/claude-opus-5-6) | JavaScript | 浏览器 | 见子目录 | 进入对应目录，按 README 构建并打开网页 | — | — | Claude Opus 5.6 |
+| Touchdown · Claude Opus 5.6 | [panharo/z-benchmark-game-source](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/tornado/claude-opus-5-6) | JavaScript | 浏览器 | 见子目录 | 进入对应目录，按 README 构建并打开网页 | — | — | Claude Opus 5.6 |
+| 霧のバス · Claude Opus 5.6 | [satsuki-c6s/ai-made-games](https://github.com/satsuki-c6s/ai-made-games/tree/HEAD/bus/opus) | JavaScript | 浏览器 | 无构建 | 打开 bus/opus/index.html | — | — | Claude Opus 5.6 |
+
 
 ## 交付形态与平台
 

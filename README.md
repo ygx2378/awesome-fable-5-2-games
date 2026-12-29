@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**982 款游戏与交互体验 · 682 款有浏览器试玩链接 · 附录另有 81 款**
+**983 款游戏与交互体验 · 683 款有浏览器试玩链接 · 附录另有 81 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,7 +12,7 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（133 款）](#五claude-fable-52-新作133-款)
+- [五、Claude Fable 5.2 新作（134 款）](#五claude-fable-52-新作134-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
 - [七、GPT-6.3 Astra 作品（282 款）](#七gpt-63-astra-作品282-款)
@@ -152,7 +152,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（133 款）
+## 五、Claude Fable 5.2 新作（134 款）
 
 ### 开放世界与恐怖对照
 
@@ -374,6 +374,7 @@
 | 934 · **Escape-V · Claude Fable 5.2** | 驾驶飞船完成二维太空逃脱挑战；该版本由作者按模型单独保存。 | [源码](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/claude-fable-5.2--claude-code--max/index.html) · 打开对应目录的 index.html |
 | 935 · **Vyber 5 · High · Claude Fable 5.2** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [源码](https://github.com/baleboy/robobench/tree/HEAD/fable52-high/game) · 打开对应目录的 game/index.html |
 | 969 · **Limerick Visit by a Grey · Claude Opus 5.6; Claude Fable 5.2** | 扮演外星访客探索利默里克，完成新增章节后驾驶飞船离开；Opus 指导，Fable 编写后续章节。 | [源码](https://github.com/ruariobrien/limerick-visit-by-a-grey#readme) · python3 -m http.server 8123 |
+| 983 · **The Long Indoors · Claude Fable 5.2; Claude Opus 5.5** | 在一座太阳系大小、仍在生长的巨型建筑里第一人称步行探索，乘电梯穿越相隔数十亿层的楼层，阅读记录、拼出六条故事线。全部几何、材质与声音均为程序生成；Fable 编写游戏，Opus 后续优化性能。 | [试玩](https://play.multiversegames.ai/the-long-indoors/) · 源码未公开 |
 
 
 ## 六、GPT-6.2 Astra 作品（46 款）

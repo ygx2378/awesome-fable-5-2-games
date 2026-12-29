@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**1039 款游戏与交互体验 · 708 款有浏览器试玩链接 · 附录另有 81 款**
+**1039 款游戏与交互体验 · 715 款有浏览器试玩链接 · 附录另有 84 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（21 款）](#十glm-54-作品21-款)
 - [十一、Claude Opus 5.6 作品（339 款）](#十一claude-opus-56-作品339-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（81 款）](#附录站上还有这-81-款)
+- [附录（84 款）](#附录站上还有这-84-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -372,7 +372,7 @@
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
 | 934 · **Escape-V · Claude Fable 5.2** | 驾驶飞船完成二维太空逃脱挑战；该版本由作者按模型单独保存。 | [源码](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/claude-fable-5.2--claude-code--max/index.html) · 打开对应目录的 index.html |
-| 935 · **Vyber 5 · High · Claude Fable 5.2** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [源码](https://github.com/baleboy/robobench/tree/HEAD/fable52-high/game) · 打开对应目录的 game/index.html |
+| 935 · **Vyber 5 · High · Claude Fable 5.2** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [试玩](https://aiarcade.games/play/vyber-5-fable52-high) · [源码](https://github.com/baleboy/robobench/tree/HEAD/fable52-high/game) · 打开对应目录的 game/index.html |
 | 969 · **Limerick Visit by a Grey · Claude Opus 5.6; Claude Fable 5.2** | 扮演外星访客探索利默里克，完成新增章节后驾驶飞船离开；Opus 指导，Fable 编写后续章节。 | [源码](https://github.com/ruariobrien/limerick-visit-by-a-grey#readme) · python3 -m http.server 8123 |
 
 ### 2026-12-30 新增
@@ -799,7 +799,7 @@
 | 939 · **FrostRun: Midnight Chase · GPT-6.3 Astra** | 操纵角色穿越冬日赛道，挑战三维跑酷路线。 | [试玩](https://frostrun-midnight-chase.richardharris394284.chatgpt.site/) · [源码](https://github.com/edvardho/frostrun-midnight-chase#readme) |
 | 940 · **Moon Cleaning Mission · GPT-6.3 Astra** | 在月面清理岩石与尘土，收集有价值的物品。 | [试玩](https://ahmad40896-eng.github.io/Moon-cleaning-project-/) · [源码](https://github.com/ahmad40896-eng/moon-cleaning-project-/blob/HEAD/moon_cleaning_mission_english%20%281%29.html) |
 | 941 · **EVENT HORIZON – 12 Lights of Astra · GPT-6.3 Astra** | 驾驶光帆艇绕黑洞飞行，收集十二盏轨道灯。 | [试玩](https://mevlanayalcin.github.io/astra-horizon/) · [源码](https://github.com/mevlanayalcin/astra-horizon#readme) |
-| 942 · **猫躲外卖车 B · GPT-6.3 Astra** | 操纵猫咪闪避外卖车，争取更高分数。 | [源码](https://github.com/bitailab/cat-dodge-games/blob/HEAD/b3.html) · 下载并打开 b3.html |
+| 942 · **猫躲外卖车 B · GPT-6.3 Astra** | 操纵猫咪闪避外卖车，争取更高分数。 | [试玩](https://aiarcade.games/play/cat-dodge-b-astra) · [源码](https://github.com/bitailab/cat-dodge-games/blob/HEAD/b3.html) · 下载并打开 b3.html |
 | 943 · **Kinetica · GPT-6.3 Astra** | 在同题对照中完成弹珠主题挑战。 | [源码](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/marble/gpt-6-3-astra) · 进入对应目录，按 README 构建并打开网页 |
 | 944 · **One Prompt, Six Theme Parks · GPT-6.3 Astra** | 在程序生成的三维主题公园里跳跃探索，完成平台挑战。 | [试玩](https://liwang2013.github.io/super-nintendo/gpt-6.3-astra.html) · [源码](https://github.com/liwang2013/super-nintendo/blob/HEAD/gpt-6.3-astra.html) |
 | 945 · **Whale World · 潮汐手账 · GPT-6.3 Astra** | 陪伴溟月探索潮汐小镇，与居民往来并记录日常。 | [源码](https://github.com/yowane-hakudesu/whaleworld-tidebook#readme) · 下载 Windows 或 Android 版本；源码构建见 BUILD.md |
@@ -901,7 +901,7 @@
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
 | 946 · **Escape-V · Gemini 4 Carbon** | 驾驶飞船完成二维太空逃脱挑战；该版本由作者按模型单独保存。 | [源码](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/gemini-carbon--antigravity--high/index.html) · 打开对应目录的 index.html |
-| 947 · **Vyber 5 · High · Gemini 4 Carbon** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [源码](https://github.com/baleboy/robobench/tree/HEAD/carbon-high/game) · 打开对应目录的 game/index.html |
+| 947 · **Vyber 5 · High · Gemini 4 Carbon** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [试玩](https://aiarcade.games/play/vyber-5-carbon-high) · [源码](https://github.com/baleboy/robobench/tree/HEAD/carbon-high/game) · 打开对应目录的 game/index.html |
 
 
 ## 九、Gemini 4 Neon 作品（81 款）
@@ -1031,8 +1031,8 @@
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
 | 948 · **Escape-V · Gemini 4 Neon** | 驾驶飞船完成二维太空逃脱挑战；该版本由作者按模型单独保存。 | [源码](https://github.com/chuckjonas/escape-v-eval/blob/HEAD/games/gemini-neon--antigravity--xhigh/index.html) · 打开对应目录的 index.html |
-| 949 · **Vyber 5 · High · Gemini 4 Neon** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [源码](https://github.com/baleboy/robobench/tree/HEAD/gemini-4-neon-high/game) · 打开对应目录的 game/index.html |
-| 950 · **Tic-Tac-Rogue · Gemini 4 Neon** | 在井字棋棋盘上组建牌组，进行肉鸽式闯关。 | [源码](https://github.com/jc2048/ttr-publish#readme) · 安装 Bun 后按 README 和 package.json 启动 Nuxt |
+| 949 · **Vyber 5 · High · Gemini 4 Neon** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [试玩](https://aiarcade.games/play/vyber-5-neon-high) · [源码](https://github.com/baleboy/robobench/tree/HEAD/gemini-4-neon-high/game) · 打开对应目录的 game/index.html |
+| 950 · **Tic-Tac-Rogue · Gemini 4 Neon** | 在井字棋棋盘上组建牌组，进行肉鸽式闯关。 | [试玩](https://aiarcade.games/play/tic-tac-rogue) · [源码](https://github.com/jc2048/ttr-publish#readme) · 安装 Bun 后按 README 和 package.json 启动 Nuxt |
 | 951 · **Chronos IV · Gemini 4 Neon** | 在同题对照中完成弹珠主题挑战。 | [源码](https://github.com/panharo/z-benchmark-game-source/tree/HEAD/marble/gemini-4-neon) · 进入对应目录，按 README 构建并打开网页 |
 
 ### 2026-12-30 新增
@@ -1437,10 +1437,10 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | 970 · **Dumb and Dumber · 网页版 · Claude Opus 5.6** | 用语音指挥第二名角色，利用彼此踩踏通过平台关卡；Opus 5.6 重写网页移植版。 | [试玩](https://mycetist.github.io/dumb-and-dumber/) · [源码](https://github.com/mycetist/dumb-and-dumber/tree/web-port) |
 | 971 · **After the Answer v2b · Claude Opus 5.6** | 在八章跑酷中体验时间与选择的故事。 | [试玩](https://viiika.github.io/after-the-answer/v2/) · [源码](https://github.com/viiika/after-the-answer/tree/main/v2) |
 | 972 · **After the Answer v2c · Claude Opus 5.6** | 在悉尼和里约反复倒回一分钟，每次只触碰一件物品改变剧情。 | [试玩](https://viiika.github.io/after-the-answer/v2c/) · [源码](https://github.com/viiika/after-the-answer/tree/main/v2c) |
-| 973 · **Vyber 5 · High · Claude Opus 5.6** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [源码](https://github.com/baleboy/robobench/tree/HEAD/opus56-high/game) · 打开对应目录的 game/index.html |
+| 973 · **Vyber 5 · High · Claude Opus 5.6** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [试玩](https://aiarcade.games/play/vyber-5-opus56-high) · [源码](https://github.com/baleboy/robobench/tree/HEAD/opus56-high/game) · 打开对应目录的 game/index.html |
 | 974 · **Downspout · Claude Opus 5.6** | 驾驶纸船沿雨水槽前进，收集萤火虫并躲避障碍。 | [试玩](https://downspout.pages.dev) · [源码](https://github.com/igorsurz/downspout#readme) |
 | 975 · **Coldlight · Claude Opus 5.6** | 在四章第一人称射击关卡中闯关，也可合作守点。 | [试玩](https://coldlight-mfai.pages.dev) · [源码](https://github.com/ooropuloo/mf-aigame/tree/HEAD/coldlight) |
-| 976 · **猫躲外卖车 A · Claude Opus 5.6** | 操纵猫咪闪避外卖车，争取更高分数。 | [源码](https://github.com/bitailab/cat-dodge-games/blob/HEAD/a3.html) · 下载并打开 a3.html |
+| 976 · **猫躲外卖车 A · Claude Opus 5.6** | 操纵猫咪闪避外卖车，争取更高分数。 | [试玩](https://aiarcade.games/play/cat-dodge-a-opus56) · [源码](https://github.com/bitailab/cat-dodge-games/blob/HEAD/a3.html) · 下载并打开 a3.html |
 | 977 · **Perihelion · Claude Opus 5.6** | 驾驶太空战机穿行舰队战场。 | [试玩](https://aihubmix.github.io/made-in-cloud/games/perihelion/) · [源码](https://github.com/aihubmix/made-in-cloud/tree/HEAD/games/perihelion) |
 | 978 · **Moonwade · Claude Opus 5.6** | 在月面环境中操纵角色穿越地形。 | [试玩](https://aihubmix.github.io/made-in-cloud/games/moonwade/) · [源码](https://github.com/aihubmix/made-in-cloud/tree/HEAD/games/moonwade) |
 | 979 · **Gary vs. Gravity · Claude Opus 5.6** | 控制角色利用舌头摆荡，挑战重力。 | [试玩](https://aihubmix.github.io/made-in-cloud/games/gary-vs-gravity/) · [源码](https://github.com/aihubmix/made-in-cloud/tree/HEAD/games/gary-vs-gravity) |
@@ -1494,7 +1494,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 81 款
+## 附录：站上还有这 84 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -1579,6 +1579,9 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Jackpot Diner · 대박 식당（Claude Opus 5.5）** | 拉杆摇出三种食材，把随机的料理端给饥饿的怪物，连续经营十二天。 | [试玩](https://aiarcade.games/play/jackpot-diner) |
 | **雾野 · 狩猎手记 — Mistwood Hunting Journal（Seele02-Flash）** | 在雾气弥漫的三维森林里追踪鹿、兔与赤狐，谨慎开枪并在八分钟内带手记返回营地。 | [试玩](https://aiarcade.games/play/mistwood-hunting-journal-jt729s) |
 | **Strada Passo Sera（GPT-6.3 Astra）** | 驾驶三辆意式跑车穿越 24 公里黄昏山路，挑战幽灵计时、六车竞速与拍照模式。 | [试玩](https://aiarcade.games/play/strada-passo-sera-iyzn0n) |
+| **Nine Waves: Save the Sandcastle（Claude Opus 5.6）** | 在沙滩上推沙筑墙，守住九波涨潮，至少保住一座沙堡塔。 | [试玩](https://aiarcade.games/play/nine-waves-save-the-sandcastle-1jxe10) |
+| **Stuck Up（Claude Opus 5.6）** | 把软糖熊弹向高墙顶端的蛋糕，粘住的熊变成下一跳的台阶。 | [试玩](https://aiarcade.games/play/stuck-up-zhc04v) |
+| **Turtle Spa: Barnacle Removal（Claude Opus 5.6）** | 给老海龟刮藤壶、刷洗龟壳并抛光，三轮清理后显露隐藏花纹。 | [试玩](https://aiarcade.games/play/turtle-spa-barnacle-removal-sx2p5t) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -1834,5 +1837,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-23 复查站点 335 个在线试玩页，新增 33 页中 #433《STAR-X 7》、#448《Hide and Seek · Room B》、#472《Hide and Seek · Room C》三款属于清单待补作品（页内标题、作者与仓库一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 398 → 401；其余 28 页为清单内已有试玩链接作品的镜像，2 页为站点独占新作（《Jackpot Diner · 대박 식당》Claude Opus 5.5、《雾野 · 狩猎手记 — Mistwood Hunting Journal》Seele02-Flash），已列入附录，链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-25 复查站点 372 个在线试玩页，新增 28 页中 #602《盒里有个镇 · 星夜长卷》属于清单待补作品（页内 `codeRepository` 为 ayi-ai/box-starlight-town，标题与玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 501 → 502；其余 27 页中 26 页为清单内已有试玩链接作品的镜像页，1 页为站点独占新作《Strada Passo Sera》（GPT-6.3 Astra，Leon Lin and Strada contributors，作者站托管、无公开源码），已列入附录，链接实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-26 复查站点 406 个在线试玩页，新增 34 页中 15 页对应清单待补作品（#688、#704–#707、#709–#710、#717、#741、#743–#748，页内 `codeRepository` 与模型/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 574 → 589；其余 19 页均为清单内已有试玩链接作品的镜像页，附录无新增。
+- **aiarcade 巡检**：2026-12-30 复查站点 462 个在线试玩页，新增 29 页中 7 页对应清单待补作品（#935、#942、#947、#949、#950、#973、#976，页内 `codeRepository`、`modelVersion` 与标题/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 708 → 715；其余 19 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的站点独占作品（nervousmachine 三款 itch.io 游戏，Claude Opus 5.6 编写、Claude Sonnet 5.6 辅助测试与文案），已列入附录（81 → 84），10 个新写入链接均实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

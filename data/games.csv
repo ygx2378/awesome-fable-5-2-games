@@ -981,3 +981,5 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 980,Marble Machine · Claude Opus 5.6,panharo/z-benchmark-game-source,Claude Opus 5.6,,https://github.com/panharo/z-benchmark-game-source/tree/HEAD/marble/claude-opus-5-6,浏览器,见子目录,进入对应目录，按 README 构建并打开网页,JavaScript,0,街机,2026-12-29
 981,Touchdown · Claude Opus 5.6,panharo/z-benchmark-game-source,Claude Opus 5.6,,https://github.com/panharo/z-benchmark-game-source/tree/HEAD/tornado/claude-opus-5-6,浏览器,见子目录,进入对应目录，按 README 构建并打开网页,JavaScript,0,街机,2026-12-29
 982,霧のバス · Claude Opus 5.6,satsuki-c6s/ai-made-games,Claude Opus 5.6,https://satsuki-c6s.github.io/ai-made-games/bus/opus/,https://github.com/satsuki-c6s/ai-made-games/tree/HEAD/bus/opus,浏览器,无构建,打开 bus/opus/index.html,JavaScript,0,模拟,2026-12-29
+
+983,The Long Indoors,,Claude Fable 5.2; Claude Opus 5.5,https://play.multiversegames.ai/the-long-indoors/,,three.js 0.170 + Vite 8,Vite,站点（源码未公开）,JavaScript,0,探索,2026-12-28

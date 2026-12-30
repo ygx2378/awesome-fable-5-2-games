@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**1089 款游戏与交互体验 · 749 款有浏览器试玩链接 · 附录另有 84 款**
+**1089 款游戏与交互体验 · 749 款有浏览器试玩链接 · 附录另有 89 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（21 款）](#十glm-54-作品21-款)
 - [十一、Claude Opus 5.6 作品（375 款）](#十一claude-opus-56-作品375-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（84 款）](#附录站上还有这-84-款)
+- [附录（89 款）](#附录站上还有这-89-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -1582,7 +1582,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 84 款
+## 附录：站上还有这 89 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -1670,6 +1670,11 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Nine Waves: Save the Sandcastle（Claude Opus 5.6）** | 在沙滩上推沙筑墙，守住九波涨潮，至少保住一座沙堡塔。 | [试玩](https://aiarcade.games/play/nine-waves-save-the-sandcastle-1jxe10) |
 | **Stuck Up（Claude Opus 5.6）** | 把软糖熊弹向高墙顶端的蛋糕，粘住的熊变成下一跳的台阶。 | [试玩](https://aiarcade.games/play/stuck-up-zhc04v) |
 | **Turtle Spa: Barnacle Removal（Claude Opus 5.6）** | 给老海龟刮藤壶、刷洗龟壳并抛光，三轮清理后显露隐藏花纹。 | [试玩](https://aiarcade.games/play/turtle-spa-barnacle-removal-sx2p5t) |
+| **Foam Face（Claude Opus 5.6）** | 在十秒倒计时内把牛奶倒进咖啡，拉出客人想要的动物图案并赚取爱心。 | [试玩](https://aiarcade.games/play/foam-face-alsfux) |
+| **Get Well, Bear（Claude Opus 5.6）** | 来回拖动针线缝合五只撕裂的毛绒玩具，赶在十秒内别让填充棉漏光。 | [试玩](https://aiarcade.games/play/get-well-bear-iod8ok) |
+| **Sheep Spa: Sheep Shearing（Claude Opus 5.6）** | 给毛长得过分的绵羊剪毛、拔苍耳、洗泥巴，再把羊毛做成毛衣、云朵或沙发。 | [试玩](https://aiarcade.games/play/sheep-spa-sheep-shearing-cjx0k4) |
+| **Ten-Second Cat（Claude Opus 5.6）** | 倒好牛奶并在十秒内把杯子推给等着的猫，挑战六种越来越难的柜台尺寸。 | [试玩](https://aiarcade.games/play/ten-second-cat-pfs9o4) |
+| **Wind-Up Penguins（Claude Opus 5.6）** | 为发条企鹅画路线，十秒内让它们敲响铃铛，睡着的企鹅可当桥、配重或挡块。 | [试玩](https://aiarcade.games/play/wind-up-penguins-bgd6qw) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -1938,5 +1943,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-25 复查站点 372 个在线试玩页，新增 28 页中 #602《盒里有个镇 · 星夜长卷》属于清单待补作品（页内 `codeRepository` 为 ayi-ai/box-starlight-town，标题与玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 501 → 502；其余 27 页中 26 页为清单内已有试玩链接作品的镜像页，1 页为站点独占新作《Strada Passo Sera》（GPT-6.3 Astra，Leon Lin and Strada contributors，作者站托管、无公开源码），已列入附录，链接实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-26 复查站点 406 个在线试玩页，新增 34 页中 15 页对应清单待补作品（#688、#704–#707、#709–#710、#717、#741、#743–#748，页内 `codeRepository` 与模型/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 574 → 589；其余 19 页均为清单内已有试玩链接作品的镜像页，附录无新增。
 - **aiarcade 巡检**：2026-12-30 复查站点 462 个在线试玩页，新增 29 页中 7 页对应清单待补作品（#935、#942、#947、#949、#950、#973、#976，页内 `codeRepository`、`modelVersion` 与标题/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 708 → 715；其余 19 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的站点独占作品（nervousmachine 三款 itch.io 游戏，Claude Opus 5.6 编写、Claude Sonnet 5.6 辅助测试与文案），已列入附录（81 → 84），10 个新写入链接均实测 HTTP 200。
+- **aiarcade 巡检**：2026-12-31 复查站点 467 个在线试玩页，新增 5 页均不属于清单任何条目（均为 nervousmachine 的 itch.io 托管作品，页内标注 Claude Opus 5.6，无公开源码），主榜试玩链接数 749 不变，5 款站点独占作品已列入附录（84 → 89），5 个新链接均实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**1089 款游戏与交互体验 · 749 款有浏览器试玩链接 · 附录另有 89 款**
+**1123 款游戏与交互体验 · 762 款有浏览器试玩链接 · 附录另有 89 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -12,14 +12,14 @@
 - [二、第一人称射击（8 款）](#二第一人称射击8-款)
 - [三、视觉效果与探索（14 款）](#三视觉效果与探索14-款)
 - [四、体育、竞速与其他（56 款）](#四体育竞速与其他56-款)
-- [五、Claude Fable 5.2 新作（139 款）](#五claude-fable-52-新作139-款)
+- [五、Claude Fable 5.2 新作（141 款）](#五claude-fable-52-新作141-款)
 - [Claude Opus 5.5 同款对照（6 款）](#附同款对照中的-claude-opus-55-版本6-款)
 - [六、GPT-6.2 Astra 作品（46 款）](#六gpt-62-astra-作品46-款)
-- [七、GPT-6.3 Astra 作品（322 款）](#七gpt-63-astra-作品322-款)
+- [七、GPT-6.3 Astra 作品（338 款）](#七gpt-63-astra-作品338-款)
 - [八、Gemini 4 Carbon 作品（25 款）](#八gemini-4-carbon-作品25-款)
-- [九、Gemini 4 Neon 作品（82 款）](#九gemini-4-neon-作品82-款)
-- [十、GLM-5.4 作品（21 款）](#十glm-54-作品21-款)
-- [十一、Claude Opus 5.6 作品（375 款）](#十一claude-opus-56-作品375-款)
+- [九、Gemini 4 Neon 作品（83 款）](#九gemini-4-neon-作品83-款)
+- [十、GLM-5.4 作品（22 款）](#十glm-54-作品22-款)
+- [十一、Claude Opus 5.6 作品（394 款）](#十一claude-opus-56-作品394-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
 - [附录（89 款）](#附录站上还有这-89-款)
 
@@ -152,7 +152,7 @@
 | 80 · **清潮（第 2 期）** | 带领自动开火的小队清理怪潮，沿途捡道具强化队伍。 | [试玩](https://zhgarylu.github.io/everyday-game/tide/) · [源码](https://github.com/zhgarylu/everyday-game) |
 | 81 · **晶塔守卫（第 1 期）** | 沿道路布置防御塔并释放大招，守住四张地图。 | [试玩](https://zhgarylu.github.io/everyday-game/td/) · [源码](https://github.com/zhgarylu/everyday-game) |
 
-## 五、Claude Fable 5.2 新作（139 款）
+## 五、Claude Fable 5.2 新作（141 款）
 
 ### 开放世界与恐怖对照
 
@@ -391,6 +391,18 @@
 | 1042 · **Valley Ride · Claude Fable 5.2; Claude Opus 5.5** | 骑马沿山谷小径经过灯笼，赶在日落时抵达山顶营火；Fable 负责骑手。 | [试玩](https://starknightt.github.io/valley-ride/) · [源码](https://github.com/starknightt/valley-ride#readme) |
 | 1043 · **God Save the Phone · Claude Fable 5.2; Claude Opus 5.5; Claude Opus 5.6** | 骑车穿行伦敦街区，收集手机并摆脱巡逻队。 | [试玩](https://zenycat.co.uk/god-save-the-phone/) · [源码](https://github.com/jcobjai/god-save-the-phone#readme) |
 
+### 2027-01-02 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 1108 · **Lucky Dice · Claude Fable 5.2** | 掷骰改变伤害，购买升级并尽可能长时间生存。 | [源码](https://github.com/not-Lucifer/Lucky-Dice#readme) · 用 Unity 6000.7.1f1 打开项目，运行 Assets/Scenes/MainMenuScene.unity |
+
+### 2027-01-02 协作作品索引
+
+以下沿用主目录编号，目录总数不重复计算。
+
+- 1101 · **Canyon Crossing** · GPT-6.3 Astra; Claude Fable 5.2 · [源码](https://github.com/Renaissance-AI-Solutions/canyon-crossing#readme)
+
 ## 六、GPT-6.2 Astra 作品（46 款）
 
 ### 冒险、动作与竞速
@@ -464,7 +476,7 @@
 | --- | --- | --- |
 | 248 · **Feline havoc** | 限时闯过四棵分形圣诞树，摘下挂饰、剪断电线并击碎最终 Boss。 | [试玩](https://p.migdal.pl/advent-of-slop-09-feline-havoc/) · [源码与模型说明](https://github.com/stared/advent-of-slop-09-feline-havoc#readme) |
 
-## 七、GPT-6.3 Astra 作品（322 款）
+## 七、GPT-6.3 Astra 作品（338 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -869,6 +881,32 @@
 - 1052 · **Yarnaut** · Claude Opus 5.6; GPT-6.3 Astra · [源码](https://github.com/kyisaiah47/yarnaut#readme)
 - 1054 · **Sitting Up** · Claude Opus 5.6; GPT-6.3 Astra · [源码](https://github.com/RezAIT00/sitting-up#readme)
 
+### 2027-01-02 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 1090 · **Iron Tide Exclusion · 铁潮禁区 · GPT-6.3 Astra** | 在深海站投出磁盘，调整位置后召回并击中目标。 | [源码](https://github.com/niukewyw/astra-games/tree/HEAD/games/iron-tide-exclusion) · 按 docs/BUILDING.md 还原素材，用 Unity 打开 Arena.unity；Windows 版见 Releases |
+| 1091 · **Undertow · 沉潮线 · GPT-6.3 Astra** | 驾驶机甲在海浪中保护渡船，抵御海怪。 | [源码](https://github.com/niukewyw/astra-games/tree/HEAD/games/undertow) · 按 docs/BUILDING.md 还原素材并打开 Unreal 工程；Windows 版见 Releases |
+| 1092 · **Tidebreak · 掠潮 · GPT-6.3 Astra** | 贴近海面恢复加速，在 55 秒内穿过 24 道门。 | [源码](https://github.com/niukewyw/astra-games/tree/HEAD/games/tidebreak) · 在 games/tidebreak 执行 npm ci && npm run build；也可从 Releases 下载 HTML |
+| 1093 · **Windbell Isle · 风铃屿 · GPT-6.3 Astra** | 借上升气流滑过岛上屋顶，带回三段回声。 | [源码](https://github.com/niukewyw/astra-games/tree/HEAD/games/windbell-isle) · 在 games/windbell-isle 执行 npm ci && npm run build；也可从 Releases 下载 HTML |
+| 1094 · **My Advisor Uses AI · 导师又在 AI 我！ · GPT-6.3 Astra** | 在十四天内推进论文、管理压力并争取导师签字。 | [源码](https://github.com/niukewyw/my-advisor-uses-ai#readme) · 打开 index.html，或运行 node tools/build.cjs 构建单文件 |
+| 1095 · **Paanch Minute · GPT-6.3 Astra** | 攀上五十层高塔，追赶带走弟弟的 Lucky。 | [试玩](https://chahaliop.github.io/paanch-minute/) · [源码](https://github.com/Chahaliop/paanch-minute#readme) |
+| 1096 · **Rime Run · GPT-6.3 Astra** | 驾驶雪橇参加下山比赛，赢回被 Kai 拿走的围巾。 | [试玩](https://chahaliop.github.io/rime-run/) · [源码](https://github.com/Chahaliop/rime-run#readme) |
+| 1097 · **NEGATIVE — Hotel Vesper · GPT-6.3 Astra** | 在诡异酒店用摄影冻结失踪客人，调查记录并选择结局。 | [试玩](https://rajaryan2731.github.io/negative-hotel-vesper-game-/) · [源码](https://github.com/rajaryan2731/negative-hotel-vesper-game-#readme) |
+| 1098 · **DIHEI · GPT-6.3 Astra** | 在瑞士安排一年生活与工作，管理预算并前往伯尔尼。 | [试玩](https://dihei-365.peter897262.chatgpt.site/) · [源码](https://github.com/chilu18/dihei#readme) |
+| 1099 · **Wrong Way Radio · GPT-6.3 Astra** | 逐拍调整交通信号，让三辆夜班出租车抵达各自终点；GPT 参与本版机制与求解器。 | [源码](https://github.com/elidot007/Wrong-Way-Radio#readme) · 打开 Wrong-Way-Radio.html，或解压 Wrong-Way-Radio.zip 后打开 index.html |
+| 1100 · **Bellwake — The Flooded Belfry · GPT-6.3 Astra** | 拖曳雾钟穿过淹没的塔楼，用钟声照亮路线并敲响大钟。 | [试玩](https://belfry.tiiny.site/) · [源码](https://github.com/udirobert/belfry#readme) |
+| 1101 · **Canyon Crossing · GPT-6.3 Astra; Claude Fable 5.2** | 在预算内设计机器人跨越峡谷，按距离、速度和成本计分；Fable 编写运行器并调整规则。 | [试玩](https://renaissanceai.solutions/play/canyon-crossing/index.html) · [源码](https://github.com/Renaissance-AI-Solutions/canyon-crossing#readme) |
+| 1103 · **FINAL NOTICE · GPT-6.3 Astra; Claude Opus 5.6** | 扮演老板迎战学会适应攻击的员工；Opus 负责后续整理。 | [试玩](https://imaginativeprompting.com/boss/final-notice/cleaned-up/) · [源码](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/final-notice) |
+| 1106 · **Westwood · GPT-6.3 Astra** | 在 UCLA 主题六边形棋盘上交换资源、建设并争取胜利；GPT 负责音效。 | [源码](https://github.com/ethanuser/catan_ucla#readme) · npm ci && npm run dev，打开 localhost:8787；公开站点需密码 |
+| 1107 · **Bread and Bolts · GPT-6.3 Astra; Claude Opus 5.6; Claude Opus 5.5; GPT-6.2 Sol** | 组队防守竞技场，管理弩箭、塔楼和战斗资源。 | [试玩](https://breadandbolts.dmytrokrasun.com/) · [源码](https://github.com/krasun/breadandbolts#readme) |
+
+### 2027-01-02 协作作品索引
+
+以下沿用主目录编号，目录总数不重复计算。
+
+- 1105 · **TerraWar: Hero Defense** · GLM-5.4; GPT-6.3 Astra · [源码](https://github.com/futureman19/terrawar#readme)
+
 ## 八、Gemini 4 Carbon 作品（25 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
@@ -940,7 +978,7 @@
 | 947 · **Vyber 5 · High · Gemini 4 Carbon** | 驾驶巨型机器人出击，完成发射、合体与回合制战斗。 | [试玩](https://aiarcade.games/play/vyber-5-carbon-high) · [源码](https://github.com/baleboy/robobench/tree/HEAD/carbon-high/game) · 打开对应目录的 game/index.html |
 
 
-## 九、Gemini 4 Neon 作品（82 款）
+## 九、Gemini 4 Neon 作品（83 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -1084,7 +1122,13 @@
 
 - 1061 · **A Terminal Case of Staircase Wit** · Claude Opus 5.6; Gemini 4 Neon · [源码](https://github.com/istaivan/terminal-case-of-staircase-wit#readme)
 
-## 十、GLM-5.4 作品（21 款）
+### 2027-01-02 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 1104 · **OVERCLOCKED: THE LAST ALL-HANDS · Gemini 4 Neon; Claude Opus 5.6** | 在全员追击中扮演首领战斗；Opus 负责后续整理。 | [试玩](https://imaginativeprompting.com/boss/neon/cleaned-up/) · [源码](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/overclocked) |
+
+## 十、GLM-5.4 作品（22 款）
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
@@ -1141,7 +1185,13 @@
 | 952 · **Gloomwick · GLM-5.4; Claude Sonnet 5.6** | 在被浓雾吞没的小镇与钟楼地下墓穴中找回光明；作者注明 GLM-5.4 与 Sonnet 5.6 参与指导。 | [源码](https://github.com/balibabu/gloomwick#readme) · 用 Godot 4.7 打开 project.godot 或运行 godot --path . |
 
 
-## 十一、Claude Opus 5.6 作品（375 款）
+### 2027-01-02 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 1105 · **TerraWar: Hero Defense · GLM-5.4; GPT-6.3 Astra** | 操纵英雄并部署部队，完成八阶段即时战略战役；GLM 编写核心，GPT 负责多个玩法系统。 | [试玩](https://terrawar.vercel.app/) · [源码](https://github.com/futureman19/terrawar#readme) |
+
+## 十一、Claude Opus 5.6 作品（394 款）
 
 Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claude/model-deprecations)截至 2026-12-09 尚未列出 Claude Opus 5.6；本条依据作者 README 对测试路由的明确自述标注，不等同于官方发布确认。
 
@@ -1573,6 +1623,35 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - 1045 · **Montréal Vice** · GPT-6.3 Astra; Claude Opus 5.6 · [源码](https://github.com/fbellame/montreal-vice#readme)
 - 1047 · **The Last Supper** · GPT-6.3 Astra; Claude Opus 5.6 · [源码](https://github.com/novagwamrtx-hub/the-last-supper#readme)
 
+### 2027-01-02 新增
+
+| 游戏 | 一句话玩法 | 试玩与源码 |
+| --- | --- | --- |
+| 1102 · **END TASK · Claude Opus 5.6** | 扮演裁员后遭员工追击的老板，利用办公椅完成首领战。 | [试玩](https://imaginativeprompting.com/boss/end-task/cleaned-up/) · [源码](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/end-task) |
+| 1109 · **烬夜燃灯人 · The Emberlight Keeper · Claude Opus 5.6** | 点亮雾河沿岸的灯，在十二关中驱散夜祟并挑战首领。 | [源码](https://github.com/hengne/four-games/tree/HEAD/games/ember) · 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML |
+| 1110 · **西行棍影 · Staff of the Westward Road · Claude Opus 5.6** | 用棍法、定身和分身穿越八回故事，挑战首领。 | [源码](https://github.com/hengne/four-games/tree/HEAD/games/xiyou) · 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML |
+| 1111 · **大观园诗事 · A Year of Verses in the Garden · Claude Opus 5.6** | 在十二个月中对对联、经营园中事务，走向不同结局。 | [源码](https://github.com/hengne/four-games/tree/HEAD/games/honglou) · 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML |
+| 1112 · **逐鹿三分 · Three Banners, One Realm · Claude Opus 5.6** | 在二十四座城之间调度，单人或联机完成回合策略对局。 | [源码](https://github.com/hengne/four-games/tree/HEAD/games/sanguo) · 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML |
+| 1113 · **Bridge Mason · Claude Opus 5.6** | 一笔画出石拱，观察撤去支架后桥梁能否承重。 | [源码](https://github.com/SamG-Coder/bridge-mason/tree/HEAD/game-src) · 根目录运行 python3 -m http.server 8000 --directory game-src，打开 localhost:8000 |
+| 1114 · **Dyer’s Yard 1407 · Claude Opus 5.6** | 在布里斯托尔染坊调配染料，按订单匹配布料颜色。 | [源码](https://github.com/SamG-Coder/dyers-yard-1407/tree/HEAD/game) · 根目录运行 python3 -m http.server 8000 --directory game，打开 localhost:8000 |
+| 1115 · **Glassfall · Claude Opus 5.6** | 瞄准坠落的玻璃，用光束使其破裂。 | [源码](https://github.com/SamG-Coder/glassfall/tree/HEAD/glass) · 根目录运行 python3 -m http.server 8000 --directory glass，打开 localhost:8000 |
+| 1116 · **Kenilworth 1266 · Claude Opus 5.6** | 在围城期间操作投石机，拦截来袭船只与石块。 | [源码](https://github.com/SamG-Coder/kenilworth-1266/tree/HEAD/kenilworth) · 根目录运行 python3 -m http.server 8000 --directory kenilworth，打开 localhost:8000 |
+| 1117 · **Planet Forest · Claude Opus 5.6** | 在旋转星球上投下种子，种满森林后点亮夜景。 | [源码](https://github.com/SamG-Coder/planet-forest/tree/HEAD/game-src) · 根目录运行 python3 -m http.server 8000 --directory game-src，打开 localhost:8000 |
+| 1118 · **Penguin Slide · Claude Opus 5.6** | 让企鹅跳过岩石、接住鱼，在北极熊追赶下抵达冰屋。 | [源码](https://github.com/artdanish88/aivza-penguin-slide/blob/HEAD/penguin-slide.html) · 打开 penguin-slide.html |
+| 1119 · **Alien Escape · Claude Opus 5.6** | 驾驶飞碟从城市穿过云层和行星，抵达黑洞。 | [试玩](https://ronpicard.github.io/alien-escape-game-websim/) · [源码](https://github.com/ronpicard/alien-escape-game-websim#readme) |
+| 1120 · **Shelter · Claude Opus 5.6** | 在火星建立殖民地、恢复通讯并探索周边定居点；Opus 参与迁移后的开发。 | [试玩](https://ronaldrpruitt.github.io/shelter/) · [源码](https://github.com/ronaldrpruitt/shelter#readme) |
+| 1121 · **Endless World · Claude Opus 5.6** | 探索由 Opus 生成地图与交互机制的山谷，穿越动态加载的区域。 | [源码](https://github.com/alextitonis/endless-world#readme) · 按 README 安装 Blood 和 LLVM 后运行 powershell -File play.ps1 -Offline；联网模式需 OpenRouter 密钥 |
+| 1122 · **Pong AI Overdrive · Claude Opus 5.6** | 操纵球拍挑战具有不同规则的二十多位对手，收集卡片并挑战首领。 | [源码](https://github.com/alphaziod/pong-ai-overdrive#readme) · 用 Godot 4.8 打开 project.godot 后按 F5 |
+| 1123 · **One Acorn Too Far · Claude Opus 5.6** | 供二至六人打印游玩的桌游，在日落前收集远近不同的宝物。 | [源码](https://github.com/linkoinsight/acorn/tree/HEAD/source) · 打印仓库根目录 A4 或 Letter PDF 的第 3–6 页；规则见前两页 |
+
+### 2027-01-02 协作作品索引
+
+以下沿用主目录编号，目录总数不重复计算。
+
+- 1103 · **FINAL NOTICE** · GPT-6.3 Astra; Claude Opus 5.6 · [源码](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/final-notice)
+- 1104 · **OVERCLOCKED: THE LAST ALL-HANDS** · Gemini 4 Neon; Claude Opus 5.6 · [源码](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/overclocked)
+- 1107 · **Bread and Bolts** · GPT-6.3 Astra; Claude Opus 5.6; Claude Opus 5.5; GPT-6.2 Sol · [源码](https://github.com/krasun/breadandbolts#readme)
+
 ## 十二、值得收藏的社区合集
 
 | 合集 | 内容 |
@@ -1766,6 +1845,17 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - 同提示词的不同模型版本分别收录，多模型协作按作者披露标注。
 
 ## 收录与核验
+
+**2027-01-02 检索记录（Asia/Taipei）**。六组从 12/31 02:54:55 检查点续查。GitHub 创建与推送查询覆盖 12/29 UTC 至本轮，回溯超过 48 小时；另复核 25 份社区合集、原作者 README、源码及运行说明。
+
+- Claude Fable 5.2：02:43:57 完成来源复核，新增 2 条。
+- GPT-6.3 Astra：02:43:57 完成来源复核，新增 16 条。
+- Gemini 4 Carbon：02:43:57 完成来源复核，新增 0 条。
+- Gemini 4 Neon：02:43:57 完成来源复核，新增 1 条。
+- GLM-5.4：02:43:57 完成来源复核，新增 1 条。覆盖 GLM-5.4、GLM 5.4、GLM5.4。
+- Claude Opus 5.6：02:43:57 完成来源复核，新增 19 条。[Anthropic 官方公告](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)与[模型目录](https://platform.claude.com/docs/en/models/overview)仍列出已发布版本。
+
+本轮新增 34 条、26 个新仓库；协作作品按披露模型分别计入上方检查结果。源码与试玩入口仅核验 HTTP 可访问性，未逐款完整游玩。目录现有 1123 条、782 个仓库、762 条浏览器试玩链接。
 
 **2026-12-31 检索记录（Asia/Taipei）**。六组从 12/30 02:59:08 检查点续查。GitHub 创建与推送查询覆盖 12/27 UTC 至本轮，超过 48 小时；另复核 25 份社区合集、原作者 README、About、源码与运行说明。
 

@@ -1,6 +1,6 @@
 # Claude Fable 5.2、GPT-6.2 Astra、GPT-6.3 Astra、Gemini 4、GLM-5.4 与 Claude Opus 5.6 游戏技术栈对比
 
-当前收录 756 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
+当前收录 782 个游戏仓库的横向拆解。原有条目数据抓取于 **2026-11-12**；《潮汐战线》和 5 款游戏于 **2026-11-14** 核验；**2026-11-16** 新增 32 款、23 个仓库，并更新 Last Return；**2026-11-17** 新增 21 款、9 个仓库（含《回声游戏厅》13 款）；**2026-11-18** 新增 3 款、2 个仓库，并为 88 款作品补充模型归属；**2026-11-19** 新增 19 款、10 个仓库，并替换 3 款自然灾害体验的失效源码地址；**2026-11-20** 新增 15 款、11 个仓库（3 款 Fable 单模型、11 款 GPT-6.2 Astra、1 款多模型协作），并增加 10 条在线试玩；**2026-11-21** 新增 6 款、6 个仓库（Fable 独立作品 1 款、Fable/Opus 协作 1 款、Gemini 4 Carbon 1 款及 Carbon/GPT-6 Astra 未注明版本协作 1 款、Gemini 4 Neon 2 款），新增 4 个浏览器试玩地址。**2026-11-23** 新增 14 款、9 个新仓库（Fable 3 款、GPT-6.2 Astra 1 款、Gemini 4 Carbon 1 款、Gemini 4 Neon 8 款、Claude Opus 5.5 对照版 1 款），并在既有《回声游戏厅》仓库补录第 14 期；13 个浏览器试玩网址返回 HTTP 200，未逐款完整游玩。《霜谷铲雪社》仅提供源码与本地启动方式。多模型协作的范围按作者披露注明。语言参考 GitHub API 与游戏子目录，Star 来自 GitHub API，构建方式、交付形态、素材来源、生成成本来自各仓库 README 原文或项目说明，未做推测填充，未知项标 `—`。
 
 **2026-12-20 新增 21 款、18 个新仓库（Asia/Taipei）**。源码入口与 10 个试玩地址通过 HTTP HEAD 检查，未逐款完整游玩。各模型检查点见 [README](README.md#收录与核验)。
 
@@ -54,6 +54,8 @@ GitHub 创建与推送日期查询覆盖 12/13 UTC 至本轮检查，回溯超�
 **2026-12-09 检索记录（Asia/Taipei）**：Claude Fable 5.2 与 GPT-6.2 Astra 于 03:49:29–03:58:54 检索，覆盖 2026-12-06 12:33 至 12-09 03:58:54；Gemini 4 Carbon 与 Gemini 4 Neon 于约 03:34–03:46:18 检索，GitHub 创建日期覆盖 12/03–12/09、更新日期覆盖 12/01–12/09，并复扫 12/06–12/09；GLM-5.4、Claude Opus 5.6 与 8848 于 03:34:48–04:03:03 检索，GitHub 创建/更新时间覆盖 12/06–12/09（比上一成功检查点早 52 小时 33 分）。六个模型组均完成检查；Gemini 4 Carbon 与 Gemini 4 Neon 零新增，GLM-5.4 新增 3 款，Claude Opus 5.6 按作者对测试路由的明确自述收录 1 款。
 
 ## 一览
+
+**2027-01-02 新增 34 条、26 个新仓库**。链接仅核验 HTTP 可访问性，未逐款完整游玩。各模型检查点见 [README](README.md#收录与核验)。
 
 **2026-12-31 新增 50 条、39 个新仓库**。链接仅核验 HTTP 可访问性，未逐款完整游玩。各模型检查点见 [README](README.md#收录与核验)。
 
@@ -1191,6 +1193,45 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | Turbo Tides · Claude Opus 5.6 | [michaelcrosato/my-geco56](https://github.com/michaelcrosato/my-geco56/tree/HEAD/eval/results/f2/source/turbo-tides) | TypeScript | geco / WebGPU | Node.js | 根目录运行 ./setup 后执行 ./geco build eval/results/f2/source/turbo-tides --out turbo-tides.html | — | — | Claude Opus 5.6 |
 | Sumo Skies · Claude Opus 5.6 | [michaelcrosato/my-geco56](https://github.com/michaelcrosato/my-geco56/tree/HEAD/eval/results/f2/source/sumo) | TypeScript | geco / WebGPU | Node.js | 根目录运行 ./setup 后执行 ./geco build eval/results/f2/source/sumo --out sumo.html | — | — | Claude Opus 5.6 |
 | Emberfall · Claude Opus 5.6 | [michaelcrosato/my-geco56](https://github.com/michaelcrosato/my-geco56/tree/HEAD/eval/results/f2/source/emberfall) | TypeScript | geco / WebGPU | Node.js | 根目录运行 ./setup 后执行 ./geco build eval/results/f2/source/emberfall --out emberfall.html | — | — | Claude Opus 5.6 |
+
+### 2027-01-02 新增
+
+| 作品 | 仓库 | 主语言 | 渲染 / 框架 | 构建 | 交付形态 | 素材来源 | 生成规模与成本 | 模型归属 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Iron Tide Exclusion · 铁潮禁区 · GPT-6.3 Astra | [niukewyw/astra-games](https://github.com/niukewyw/astra-games/tree/HEAD/games/iron-tide-exclusion) | C# | Unity | Unity 6000.6.12f1 | 按 docs/BUILDING.md 还原素材，用 Unity 打开 Arena.unity；Windows 版见 Releases | — | — | GPT-6.3 Astra |
+| Undertow · 沉潮线 · GPT-6.3 Astra | [niukewyw/astra-games](https://github.com/niukewyw/astra-games/tree/HEAD/games/undertow) | C++ | Unreal Engine | Unreal Engine | 按 docs/BUILDING.md 还原素材并打开 Unreal 工程；Windows 版见 Releases | — | — | GPT-6.3 Astra |
+| Tidebreak · 掠潮 · GPT-6.3 Astra | [niukewyw/astra-games](https://github.com/niukewyw/astra-games/tree/HEAD/games/tidebreak) | TypeScript | Three.js | npm | 在 games/tidebreak 执行 npm ci && npm run build；也可从 Releases 下载 HTML | — | — | GPT-6.3 Astra |
+| Windbell Isle · 风铃屿 · GPT-6.3 Astra | [niukewyw/astra-games](https://github.com/niukewyw/astra-games/tree/HEAD/games/windbell-isle) | TypeScript | Three.js | npm | 在 games/windbell-isle 执行 npm ci && npm run build；也可从 Releases 下载 HTML | — | — | GPT-6.3 Astra |
+| My Advisor Uses AI · 导师又在 AI 我！ · GPT-6.3 Astra | [niukewyw/my-advisor-uses-ai](https://github.com/niukewyw/my-advisor-uses-ai#readme) | HTML / JavaScript | 浏览器 | 无构建 | 打开 index.html，或运行 node tools/build.cjs 构建单文件 | — | — | GPT-6.3 Astra |
+| Paanch Minute · GPT-6.3 Astra | [Chahaliop/paanch-minute](https://github.com/Chahaliop/paanch-minute#readme) | HTML / JavaScript | 浏览器 | 无构建 | 打开 index.html | — | — | GPT-6.3 Astra |
+| Rime Run · GPT-6.3 Astra | [Chahaliop/rime-run](https://github.com/Chahaliop/rime-run#readme) | HTML / JavaScript | 浏览器 | 无构建 | 打开 index.html | — | — | GPT-6.3 Astra |
+| NEGATIVE — Hotel Vesper · GPT-6.3 Astra | [rajaryan2731/negative-hotel-vesper-game-](https://github.com/rajaryan2731/negative-hotel-vesper-game-#readme) | HTML / JavaScript | Three.js | 无构建 | 打开 index.html | — | — | GPT-6.3 Astra |
+| DIHEI · GPT-6.3 Astra | [chilu18/dihei](https://github.com/chilu18/dihei#readme) | JavaScript / Python | Three.js | Python | 运行 python3 serve.py 后打开 localhost:8080 | — | — | GPT-6.3 Astra |
+| Wrong Way Radio · GPT-6.3 Astra | [elidot007/Wrong-Way-Radio](https://github.com/elidot007/Wrong-Way-Radio#readme) | JavaScript | 浏览器 | 无构建 | 打开 Wrong-Way-Radio.html，或解压 Wrong-Way-Radio.zip 后打开 index.html | — | — | GPT-6.3 Astra |
+| Bellwake — The Flooded Belfry · GPT-6.3 Astra | [udirobert/belfry](https://github.com/udirobert/belfry#readme) | HTML / JavaScript | Three.js | 无构建 | 运行 python3 -m http.server 8791 后打开 localhost:8791 | — | — | GPT-6.3 Astra |
+| Canyon Crossing · GPT-6.3 Astra; Claude Fable 5.2 | [Renaissance-AI-Solutions/canyon-crossing](https://github.com/Renaissance-AI-Solutions/canyon-crossing#readme) | JavaScript / Python | Three.js | 无构建 | 打开 Workshop.html；命令行需 Node 22 运行 node tools/run.mjs brief | — | — | GPT-6.3 Astra; Claude Fable 5.2 |
+| END TASK · Claude Opus 5.6 | [Imaginative-Prompting/you-are-the-boss](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/end-task) | HTML / JavaScript | Three.js | Python | 仓库根目录运行 python3 play.py，打开 localhost:8000/end-task/cleaned-up/ | — | — | Claude Opus 5.6 |
+| FINAL NOTICE · GPT-6.3 Astra; Claude Opus 5.6 | [Imaginative-Prompting/you-are-the-boss](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/final-notice) | HTML / JavaScript | Three.js | Python | 仓库根目录运行 python3 play.py，打开 localhost:8000/final-notice/cleaned-up/ | — | — | GPT-6.3 Astra; Claude Opus 5.6 |
+| OVERCLOCKED: THE LAST ALL-HANDS · Gemini 4 Neon; Claude Opus 5.6 | [Imaginative-Prompting/you-are-the-boss](https://github.com/Imaginative-Prompting/you-are-the-boss/tree/HEAD/overclocked) | HTML / JavaScript | Three.js | Python | 仓库根目录运行 python3 play.py，打开 localhost:8000/overclocked/cleaned-up/ | — | — | Gemini 4 Neon; Claude Opus 5.6 |
+| TerraWar: Hero Defense · GLM-5.4; GPT-6.3 Astra | [futureman19/terrawar](https://github.com/futureman19/terrawar#readme) | TypeScript | Three.js | Vite / npm | npm ci && npm run dev | — | — | GLM-5.4; GPT-6.3 Astra |
+| Westwood · GPT-6.3 Astra | [ethanuser/catan_ucla](https://github.com/ethanuser/catan_ucla#readme) | JavaScript | 浏览器 | npm / Wrangler | npm ci && npm run dev，打开 localhost:8787；公开站点需密码 | — | — | GPT-6.3 Astra |
+| Bread and Bolts · GPT-6.3 Astra; Claude Opus 5.6; Claude Opus 5.5; GPT-6.2 Sol | [krasun/breadandbolts](https://github.com/krasun/breadandbolts#readme) | TypeScript | WebGL 2 | npm | npm ci && npm run build，打开 bread-and-bolts.html | — | — | GPT-6.3 Astra; Claude Opus 5.6; Claude Opus 5.5; GPT-6.2 Sol |
+| Lucky Dice · Claude Fable 5.2 | [not-Lucifer/Lucky-Dice](https://github.com/not-Lucifer/Lucky-Dice#readme) | C# | Unity URP | Unity 6000.7.1f1 | 用 Unity 6000.7.1f1 打开项目，运行 Assets/Scenes/MainMenuScene.unity | — | — | Claude Fable 5.2 |
+| 烬夜燃灯人 · The Emberlight Keeper · Claude Opus 5.6 | [hengne/four-games](https://github.com/hengne/four-games/tree/HEAD/games/ember) | TypeScript | 浏览器 | pnpm | 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML | — | — | Claude Opus 5.6 |
+| 西行棍影 · Staff of the Westward Road · Claude Opus 5.6 | [hengne/four-games](https://github.com/hengne/four-games/tree/HEAD/games/xiyou) | TypeScript | 浏览器 | pnpm | 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML | — | — | Claude Opus 5.6 |
+| 大观园诗事 · A Year of Verses in the Garden · Claude Opus 5.6 | [hengne/four-games](https://github.com/hengne/four-games/tree/HEAD/games/honglou) | TypeScript | 浏览器 | pnpm | 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML | — | — | Claude Opus 5.6 |
+| 逐鹿三分 · Three Banners, One Realm · Claude Opus 5.6 | [hengne/four-games](https://github.com/hengne/four-games/tree/HEAD/games/sanguo) | TypeScript | 浏览器 | pnpm | 根目录运行 pnpm install && node tools/build_single.mjs，打开 dist/single/ 中对应 HTML | — | — | Claude Opus 5.6 |
+| Bridge Mason · Claude Opus 5.6 | [SamG-Coder/bridge-mason](https://github.com/SamG-Coder/bridge-mason/tree/HEAD/game-src) | JavaScript | Canvas | 无构建 | 根目录运行 python3 -m http.server 8000 --directory game-src，打开 localhost:8000 | — | — | Claude Opus 5.6 |
+| Dyer’s Yard 1407 · Claude Opus 5.6 | [SamG-Coder/dyers-yard-1407](https://github.com/SamG-Coder/dyers-yard-1407/tree/HEAD/game) | JavaScript | Three.js | 无构建 | 根目录运行 python3 -m http.server 8000 --directory game，打开 localhost:8000 | — | — | Claude Opus 5.6 |
+| Glassfall · Claude Opus 5.6 | [SamG-Coder/glassfall](https://github.com/SamG-Coder/glassfall/tree/HEAD/glass) | JavaScript | Canvas | 无构建 | 根目录运行 python3 -m http.server 8000 --directory glass，打开 localhost:8000 | — | — | Claude Opus 5.6 |
+| Kenilworth 1266 · Claude Opus 5.6 | [SamG-Coder/kenilworth-1266](https://github.com/SamG-Coder/kenilworth-1266/tree/HEAD/kenilworth) | JavaScript | Canvas | 无构建 | 根目录运行 python3 -m http.server 8000 --directory kenilworth，打开 localhost:8000 | — | — | Claude Opus 5.6 |
+| Planet Forest · Claude Opus 5.6 | [SamG-Coder/planet-forest](https://github.com/SamG-Coder/planet-forest/tree/HEAD/game-src) | JavaScript | Canvas | 无构建 | 根目录运行 python3 -m http.server 8000 --directory game-src，打开 localhost:8000 | — | — | Claude Opus 5.6 |
+| Penguin Slide · Claude Opus 5.6 | [artdanish88/aivza-penguin-slide](https://github.com/artdanish88/aivza-penguin-slide/blob/HEAD/penguin-slide.html) | HTML / JavaScript | 浏览器 | 无构建 | 打开 penguin-slide.html | — | — | Claude Opus 5.6 |
+| Alien Escape · Claude Opus 5.6 | [ronpicard/alien-escape-game-websim](https://github.com/ronpicard/alien-escape-game-websim#readme) | JavaScript | Three.js | npm | npm ci && npm start | — | — | Claude Opus 5.6 |
+| Shelter · Claude Opus 5.6 | [ronaldrpruitt/shelter](https://github.com/ronaldrpruitt/shelter#readme) | JavaScript / C# | Three.js | Vite / npm / .NET 8 | 安装 Node 22 与 .NET 8 SDK，在 web 执行 npm install && npm run sim && npm run dev | — | — | Claude Opus 5.6 |
+| Endless World · Claude Opus 5.6 | [alextitonis/endless-world](https://github.com/alextitonis/endless-world#readme) | Blood / C / Python | Blood / OpenGL | Windows / LLVM | 按 README 安装 Blood 和 LLVM 后运行 powershell -File play.ps1 -Offline；联网模式需 OpenRouter 密钥 | — | — | Claude Opus 5.6 |
+| Pong AI Overdrive · Claude Opus 5.6 | [alphaziod/pong-ai-overdrive](https://github.com/alphaziod/pong-ai-overdrive#readme) | GDScript | Godot | Godot 4.8 | 用 Godot 4.8 打开 project.godot 后按 F5 | — | — | Claude Opus 5.6 |
+| One Acorn Too Far · Claude Opus 5.6 | [linkoinsight/acorn](https://github.com/linkoinsight/acorn/tree/HEAD/source) | Python | 纸面桌游 | Python / Chrome | 打印仓库根目录 A4 或 Letter PDF 的第 3–6 页；规则见前两页 | — | — | Claude Opus 5.6 |
 
 ## 交付形态与平台
 

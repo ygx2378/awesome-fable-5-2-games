@@ -1,6 +1,6 @@
 # Claude Fable 5.2 / GPT-6.2 Astra / GPT-6.3 Astra / Gemini 4 / GLM-5.4 / Claude Opus 5.6 游戏合集
 
-**1123 款游戏与交互体验 · 762 款有浏览器试玩链接 · 附录另有 89 款**
+**1123 款游戏与交互体验 · 764 款有浏览器试玩链接 · 附录另有 100 款**
 
 按玩法和模型查找游戏，点「试玩」打开网页版，或点「源码」查看项目。
 
@@ -21,7 +21,7 @@
 - [十、GLM-5.4 作品（22 款）](#十glm-54-作品22-款)
 - [十一、Claude Opus 5.6 作品（394 款）](#十一claude-opus-56-作品394-款)
 - [十二、值得收藏的社区合集](#十二值得收藏的社区合集)
-- [附录（89 款）](#附录站上还有这-89-款)
+- [附录（100 款）](#附录站上还有这-100-款)
 
 ## 一、开放世界与动作（9 款）
 
@@ -386,7 +386,7 @@
 
 | 游戏 | 一句话玩法 | 试玩与源码 |
 | --- | --- | --- |
-| 1040 · **Windharbor Keepers · Claude Fable 5.2** | 组建牌组，在五个棋盘格位上与电脑对战。 | [源码](https://github.com/ssttmkkw-hue/fable-hearth-1230#readme) · 运行 python3 -m http.server 8765 后打开 localhost:8765 |
+| 1040 · **Windharbor Keepers · Claude Fable 5.2** | 组建牌组，在五个棋盘格位上与电脑对战。 | [试玩](https://aiarcade.games/play/windharbor-keepers) · [源码](https://github.com/ssttmkkw-hue/fable-hearth-1230#readme) · 运行 python3 -m http.server 8765 后打开 localhost:8765 |
 | 1041 · **Brickfray · Claude Fable 5.2** | 在积木风格竞技场选择英雄，参加多人对战或单人波次挑战。 | [试玩](https://brickfray.layerwise.site) · [源码](https://github.com/layerwise-app/brickfray#readme) |
 | 1042 · **Valley Ride · Claude Fable 5.2; Claude Opus 5.5** | 骑马沿山谷小径经过灯笼，赶在日落时抵达山顶营火；Fable 负责骑手。 | [试玩](https://starknightt.github.io/valley-ride/) · [源码](https://github.com/starknightt/valley-ride#readme) |
 | 1043 · **God Save the Phone · Claude Fable 5.2; Claude Opus 5.5; Claude Opus 5.6** | 骑车穿行伦敦街区，收集手机并摆脱巡逻队。 | [试玩](https://zenycat.co.uk/god-save-the-phone/) · [源码](https://github.com/jcobjai/god-save-the-phone#readme) |
@@ -1555,7 +1555,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | 998 · **生化战场 · Claude Opus 5.6** | 在离线生化射击战中与电脑队友并肩对抗敌人。 | [源码](https://github.com/doctorfff/biohazard-battlefield#readme) · 用 Chrome 打开 game/CF_Biohazard.html |
 | 999 · **Fox Islands · Claude Opus 5.6** | 操纵狐狸在浮岛之间跳跃，利用二段跳穿越关卡。 | [试玩](https://siubie.github.io/platformer-demo/) · [源码](https://github.com/siubie/platformer-demo#readme) |
 | 1000 · **Chowrastha · Claude Opus 5.6** | 在海得拉巴街道驾驶摩托车，限时抵达目的地或自由漫游。 | [源码](https://github.com/manishadithya/manacity#readme) · 下载 Releases 中的 Windows 版；源码构建见 README |
-| 1001 · **28 Pipes · Claude Opus 5.6** | 操纵小鸟穿过二十八根音符管道，完整通关即可奏出旋律。 | [源码](https://github.com/m1loexe/28-pipes#readme) · 用静态服务器打开 index.html |
+| 1001 · **28 Pipes · Claude Opus 5.6** | 操纵小鸟穿过二十八根音符管道，完整通关即可奏出旋律。 | [试玩](https://aiarcade.games/play/28-pipes) · [源码](https://github.com/m1loexe/28-pipes#readme) · 用静态服务器打开 index.html |
 | 1002 · **Little Red Car · Claude Opus 5.6** | 驾驶发条小车在玩具房里比赛。 | [试玩](https://linkoinsight.github.io/little-red-car/) · [源码](https://github.com/linkoinsight/little-red-car#readme) |
 | 1003 · **Fourteen Degrees · Claude Opus 5.6** | 在湿润的海岛公路上与五名对手竞速三圈。 | [试玩](https://fourteen-degrees.vercel.app) · [源码](https://github.com/u7ana/fourteen-degrees#readme) |
 | 1004 · **Egg Snatch · Claude Opus 5.6; Claude Sonnet 5.6** | 趁守卫睡着时偷运蛋，孵化并训练自己的生物。 | [源码](https://github.com/jpb896/eggsnatch#readme) · 用 Godot 4.8 打开 project.godot 后按 F5 |
@@ -1661,7 +1661,7 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | [ummydev/awesome-claude-fable-games](https://github.com/ummydev/awesome-claude-fable-games) | 精选 22 款 Fable 游戏，提供试玩、截图和提示词。 |
 | [MiaAI-Lab/Claude-Fable-5.2-HTML-Files](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files) | 收录 76 个 HTML 作品，附截图和原始提示词。 |
 
-## 附录：站上还有这 89 款
+## 附录：站上还有这 100 款
 
 | 游戏 | 一句话玩法 | 试玩 |
 | --- | --- | --- |
@@ -1754,6 +1754,17 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 | **Sheep Spa: Sheep Shearing（Claude Opus 5.6）** | 给毛长得过分的绵羊剪毛、拔苍耳、洗泥巴，再把羊毛做成毛衣、云朵或沙发。 | [试玩](https://aiarcade.games/play/sheep-spa-sheep-shearing-cjx0k4) |
 | **Ten-Second Cat（Claude Opus 5.6）** | 倒好牛奶并在十秒内把杯子推给等着的猫，挑战六种越来越难的柜台尺寸。 | [试玩](https://aiarcade.games/play/ten-second-cat-pfs9o4) |
 | **Wind-Up Penguins（Claude Opus 5.6）** | 为发条企鹅画路线，十秒内让它们敲响铃铛，睡着的企鹅可当桥、配重或挡块。 | [试玩](https://aiarcade.games/play/wind-up-penguins-bgd6qw) |
+| **Almost Untied（Claude Opus 5.6）** | 从十二股线缠成的结里抽出没有打结的箭头，再数一遍线数，谜题却似乎没有尽头。 | [试玩](https://aiarcade.games/play/almost-untied-wrkwkg) |
+| **Arrow Knot（Claude Opus 5.6）** | 按正确顺序抽出彩色线绳，逐步显出缝出的图案，共 300 道箭头谜题。 | [试玩](https://aiarcade.games/play/arrow-knot-l4ffnj) |
+| **Don't Crack It（Claude Opus 5.6）** | 揭下三枚脆弱蛋壳上的泥、霜与冰晶而不弄裂，再抚摸孵出的幼崽。 | [试玩](https://aiarcade.games/play/dont-crack-it-xs0hcf) |
+| **Husky Shedding: Make a Friend（Claude Opus 5.6）** | 梳下哈士奇的冬日浮毛，贴到小毛球上做出六位不同的朋友。 | [试玩](https://aiarcade.games/play/husky-shedding-make-a-friend-naxwpc) |
+| **Paper Blocks（Claude Opus 5.6）** | 把折纸块嵌进棋盘空隙，凑满整行整列消除，救出困在盘上的小风筝。 | [试玩](https://aiarcade.games/play/paper-blocks-xrneen) |
+| **Price Tag Peeler（Claude Opus 5.6）** | 一次性完整撕下十二件日用品上的顽固价签，纸面发白时就得放慢手速。 | [试玩](https://aiarcade.games/play/price-tag-peeler-rnuevo) |
+| **Snow Slab: Roof Snow Removal（Claude Opus 5.6）** | 划开屋顶积雪，把每块雪板准确丢进目标点，闯过十一个雪夜谜题。 | [试玩](https://aiarcade.games/play/snow-slab-roof-snow-removal-vmh1ok) |
+| **Ten-Second Yeti（Claude Opus 5.6）** | 每次十秒给雪人剃毛，解锁工具，赶在毛发长回去之前清完五种毛色。 | [试玩](https://aiarcade.games/play/ten-second-yeti-qim5cd) |
+| **Tiny AI God: Rocket Run（GPT-6.3 Astra）** | 唤醒小 AI，投币给机器人造火箭，飞向月球摘下十二颗星。 | [试玩](https://aiarcade.games/play/tiny-ai-god-rocket-run-fyybgu) |
+| **Trunk Full of Friends: Elephant Game（Claude Opus 5.6）** | 用象鼻吸起对应物品再喷给伙伴，跨越三个世界共十二关。 | [试玩](https://aiarcade.games/play/trunk-full-of-friends-elephant-game-zcxwet) |
+| **Untie 2027（Claude Opus 5.6）** | 解开二十团缠绕的箭头点亮 2027，再把新年愿望藏进谜题送给朋友。 | [试玩](https://aiarcade.games/play/untie-2027-my5loq) |
 
 <details>
 <summary>本地运行补充与作者资料</summary>
@@ -2034,5 +2045,6 @@ Anthropic [官方模型状态表](https://docs.anthropic.com/en/docs/about-claud
 - **aiarcade 巡检**：2026-12-26 复查站点 406 个在线试玩页，新增 34 页中 15 页对应清单待补作品（#688、#704–#707、#709–#710、#717、#741、#743–#748，页内 `codeRepository` 与模型/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 574 → 589；其余 19 页均为清单内已有试玩链接作品的镜像页，附录无新增。
 - **aiarcade 巡检**：2026-12-30 复查站点 462 个在线试玩页，新增 29 页中 7 页对应清单待补作品（#935、#942、#947、#949、#950、#973、#976，页内 `codeRepository`、`modelVersion` 与标题/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 708 → 715；其余 19 页为清单内已有试玩链接作品的镜像页，3 页为不属于清单任何条目的站点独占作品（nervousmachine 三款 itch.io 游戏，Claude Opus 5.6 编写、Claude Sonnet 5.6 辅助测试与文案），已列入附录（81 → 84），10 个新写入链接均实测 HTTP 200。
 - **aiarcade 巡检**：2026-12-31 复查站点 467 个在线试玩页，新增 5 页均不属于清单任何条目（均为 nervousmachine 的 itch.io 托管作品，页内标注 Claude Opus 5.6，无公开源码），主榜试玩链接数 749 不变，5 款站点独占作品已列入附录（84 → 89），5 个新链接均实测 HTTP 200。
+- **aiarcade 巡检**：2027-01-02 复查站点 505 个在线试玩页，新增 38 页中 2 页对应清单待补作品（#1001《28 Pipes · Claude Opus 5.6》、#1040《Windharbor Keepers · Claude Fable 5.2》，页内 `codeRepository`、`modelVersion` 与标题/玩法一致），已补入试玩链接并实测 HTTP 200，主榜试玩链接数 762 → 764；其余 36 页中 25 页为清单内已有试玩链接作品的镜像页，11 页为不属于清单任何条目的站点独占作品（Volimbo 与 nervousmachine 各 5 款、MKO Games Dev 1 款），已列入附录（89 → 100），13 个新写入链接均实测 HTTP 200。
 
 MIT License · 索引内容可自由转载，请保留各作品作者署名。

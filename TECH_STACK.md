@@ -1099,7 +1099,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 | 生化战场 · Claude Opus 5.6 | [doctorfff/biohazard-battlefield](https://github.com/doctorfff/biohazard-battlefield#readme) | JavaScript | Three.js | 无构建 | 用 Chrome 打开 game/CF_Biohazard.html | — | — | Claude Opus 5.6 |
 | Fox Islands · Claude Opus 5.6 | [siubie/platformer-demo](https://github.com/siubie/platformer-demo#readme) | JavaScript | Three.js | 无构建 | python3 -m http.server 后打开 localhost:8000 | — | — | Claude Opus 5.6 |
 | Chowrastha · Claude Opus 5.6 | [manishadithya/manacity](https://github.com/manishadithya/manacity#readme) | C# | Unity 6 | Unity | 下载 Releases 中的 Windows 版；源码构建见 README | — | — | Claude Opus 5.6 |
-| 28 Pipes · Claude Opus 5.6 | [m1loexe/28-pipes](https://github.com/m1loexe/28-pipes#readme) | JavaScript | Three.js | 无构建 | 用静态服务器打开 index.html | — | — | Claude Opus 5.6 |
+| 28 Pipes · Claude Opus 5.6 | [m1loexe/28-pipes](https://github.com/m1loexe/28-pipes#readme) | JavaScript | Three.js | 无构建 | [🎮 试玩](https://aiarcade.games/play/28-pipes)；本地用静态服务器打开 index.html | — | — | Claude Opus 5.6 |
 | Little Red Car · Claude Opus 5.6 | [linkoinsight/little-red-car](https://github.com/linkoinsight/little-red-car#readme) | JavaScript | Three.js | 无构建 | 打开 index.html | — | — | Claude Opus 5.6 |
 | Fourteen Degrees · Claude Opus 5.6 | [u7ana/fourteen-degrees](https://github.com/u7ana/fourteen-degrees#readme) | JavaScript | Three.js | 无构建 | 打开 index.html | — | — | Claude Opus 5.6 |
 | Egg Snatch · Claude Opus 5.6; Claude Sonnet 5.6 | [jpb896/eggsnatch](https://github.com/jpb896/eggsnatch#readme) | GDScript | Godot 4.8 | Godot | 用 Godot 4.8 打开 project.godot 后按 F5 | — | — | Claude Opus 5.6; Claude Sonnet 5.6 |
@@ -1143,7 +1143,7 @@ GLM-5.4 从 12/12 02:44:58 checkpoint 续查，覆盖 12/09–12/13 UTC，检索
 
 | 作品 | 仓库 | 主语言 | 渲染 / 框架 | 构建 | 交付形态 | 素材来源 | 生成规模与成本 | 模型归属 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Windharbor Keepers · Claude Fable 5.2 | [ssttmkkw-hue/fable-hearth-1230](https://github.com/ssttmkkw-hue/fable-hearth-1230#readme) | JavaScript | 浏览器 | 无构建 | 运行 python3 -m http.server 8765 后打开 localhost:8765 | — | — | Claude Fable 5.2 |
+| Windharbor Keepers · Claude Fable 5.2 | [ssttmkkw-hue/fable-hearth-1230](https://github.com/ssttmkkw-hue/fable-hearth-1230#readme) | JavaScript | 浏览器 | 无构建 | [🎮 试玩](https://aiarcade.games/play/windharbor-keepers)；本地运行 python3 -m http.server 8765 后打开 localhost:8765 | — | — | Claude Fable 5.2 |
 | Brickfray · Claude Fable 5.2 | [layerwise-app/brickfray](https://github.com/layerwise-app/brickfray#readme) | TypeScript | 浏览器 | pnpm | pnpm install && pnpm dev | — | — | Claude Fable 5.2 |
 | Valley Ride · Claude Fable 5.2; Claude Opus 5.5 | [starknightt/valley-ride](https://github.com/starknightt/valley-ride#readme) | TypeScript | Three.js | Vite / pnpm | pnpm install && pnpm dev | — | — | Claude Fable 5.2; Claude Opus 5.5 |
 | God Save the Phone · Claude Fable 5.2; Claude Opus 5.5; Claude Opus 5.6 | [jcobjai/god-save-the-phone](https://github.com/jcobjai/god-save-the-phone#readme) | TypeScript | 浏览器 | npm | npm install && npm run dev | — | — | Claude Fable 5.2; Claude Opus 5.5; Claude Opus 5.6 |

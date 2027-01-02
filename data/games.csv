@@ -999,7 +999,7 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 998,生化战场 · Claude Opus 5.6,doctorfff/biohazard-battlefield,Claude Opus 5.6,,,Three.js,无构建,用 Chrome 打开 game/CF_Biohazard.html,JavaScript,0,第一人称射击,2026-12-30
 999,Fox Islands · Claude Opus 5.6,siubie/platformer-demo,Claude Opus 5.6,https://siubie.github.io/platformer-demo/,,Three.js,无构建,python3 -m http.server 后打开 localhost:8000,JavaScript,0,动作冒险,2026-12-30
 1000,Chowrastha · Claude Opus 5.6,manishadithya/manacity,Claude Opus 5.6,,,Unity 6,Unity,下载 Releases 中的 Windows 版；源码构建见 README,C#,0,体育竞速,2026-12-30
-1001,28 Pipes · Claude Opus 5.6,m1loexe/28-pipes,Claude Opus 5.6,,,Three.js,无构建,用静态服务器打开 index.html,JavaScript,0,街机,2026-12-30
+1001,28 Pipes · Claude Opus 5.6,m1loexe/28-pipes,Claude Opus 5.6,https://aiarcade.games/play/28-pipes,,Three.js,无构建,用静态服务器打开 index.html,JavaScript,0,街机,2026-12-30
 1002,Little Red Car · Claude Opus 5.6,linkoinsight/little-red-car,Claude Opus 5.6,https://linkoinsight.github.io/little-red-car/,,Three.js,无构建,打开 index.html,JavaScript,0,体育竞速,2026-12-30
 1003,Fourteen Degrees · Claude Opus 5.6,u7ana/fourteen-degrees,Claude Opus 5.6,https://fourteen-degrees.vercel.app,,Three.js,无构建,打开 index.html,JavaScript,0,体育竞速,2026-12-30
 1004,Egg Snatch · Claude Opus 5.6; Claude Sonnet 5.6,jpb896/eggsnatch,Claude Opus 5.6; Claude Sonnet 5.6,,,Godot 4.8,Godot,用 Godot 4.8 打开 project.godot 后按 F5,GDScript,0,动作冒险,2026-12-30
@@ -1038,7 +1038,7 @@ id,name,repo,model,play_url,author_demo,render,build,delivery,language,stars,cat
 1037,Costa Dorada GP · Gemini 4 Neon,bielxdh3/frontiers-models,Gemini 4 Neon,https://racing-gemini-4-neon.biel.dev.br/,https://github.com/bielxdh3/frontiers-models/tree/HEAD/benchmarks/racing/runs/gemini-4-neon-v3.5/source,Three.js,Vite,进入源码目录执行 npm ci && npm run dev,TypeScript,2,体育竞速,2026-12-30
 1038,Porto Lume · GPT-6.3 Astra,bielxdh3/frontiers-models,GPT-6.3 Astra,https://racing-gpt-6.3-astra-max.biel.dev.br/,https://github.com/bielxdh3/frontiers-models/tree/HEAD/benchmarks/racing/runs/gpt-6.3-astra-max-v4/source,Three.js,npm,进入源码目录执行 npm start,JavaScript,2,体育竞速,2026-12-30
 1039,ALBA STRADA · Cala d’Oro · GPT-6.3 Astra,bielxdh3/frontiers-models,GPT-6.3 Astra,,https://github.com/bielxdh3/frontiers-models/tree/HEAD/benchmarks/racing/runs/gpt-6.3-astra-persistent-v4/source,Three.js,npm,进入源码目录执行 npm start,TypeScript,2,体育竞速,2026-12-30
-1040,Windharbor Keepers · Claude Fable 5.2,ssttmkkw-hue/fable-hearth-1230,Claude Fable 5.2,,,浏览器,无构建,运行 python3 -m http.server 8765 后打开 localhost:8765,JavaScript,0,卡牌策略,2026-12-31
+1040,Windharbor Keepers · Claude Fable 5.2,ssttmkkw-hue/fable-hearth-1230,Claude Fable 5.2,https://aiarcade.games/play/windharbor-keepers,,浏览器,无构建,运行 python3 -m http.server 8765 后打开 localhost:8765,JavaScript,0,卡牌策略,2026-12-31
 1041,Brickfray · Claude Fable 5.2,layerwise-app/brickfray,Claude Fable 5.2,https://brickfray.layerwise.site,,浏览器,pnpm,pnpm install && pnpm dev,TypeScript,0,第一人称射击,2026-12-31
 1042,Valley Ride · Claude Fable 5.2; Claude Opus 5.5,starknightt/valley-ride,Claude Fable 5.2; Claude Opus 5.5,https://starknightt.github.io/valley-ride/,,Three.js,Vite / pnpm,pnpm install && pnpm dev,TypeScript,7,探索冒险,2026-12-31
 1043,God Save the Phone · Claude Fable 5.2; Claude Opus 5.5; Claude Opus 5.6,jcobjai/god-save-the-phone,Claude Fable 5.2; Claude Opus 5.5; Claude Opus 5.6,https://zenycat.co.uk/god-save-the-phone/,,浏览器,npm,npm install && npm run dev,TypeScript,0,开放世界,2026-12-31
